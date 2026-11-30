@@ -47,7 +47,7 @@
     "tests/dcfbench/tax_losses.py": "5383d8d89b2611d1dfe64508f30ecbfd63ecfec3aa5eb89853c9ccb49e66234e",
     "tests/dcfbench/valuation.py": "17a27d69b0f12a1b0263f8e940b4d4a47e6c00554b858c685d62702757ca1fa5",
     "tests/dcfbench/workbook_bindings.py": "310ad7841a3dc501e8fd30e7465672ca1bad4058ada716961df6724f28a496c3",
-    "tests/dcfbench/workbook_scoring.py": "d121ac7a001b9f270dd9aa1d1574ca29470b0adef2886f0eb63c1f84848812a4",
+    "tests/dcfbench/workbook_scoring.py": "9f17540940c41fd0c962ea3756d93ca5ab7faebf60153495d511e531428f4d0f",
     "tests/input_snapshot/client_inputs.csv": "a500889c7142c8f51dad968b5d1fc5348a63dad7fa13b8dfb484c6f5cab84d73",
     "tests/input_snapshot/instruction.md": "eae8b32139f5aa4fb46aa3619931f831e479886184dffeb6c779be191b91ea64",
     "tests/input_snapshot/required_inputs.csv": "95cd9d15934d998f198ac3da5e12bc8f7adc2f39a029025a430dea1688878d09",
