@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="DCF 智能体评测系统技术汇报页" />
-  <title>DCF 智能体评测系统 · 技术汇报</title>
+  <meta name="description" content="DCF 工作簿建模评测的系统架构、案例设计与评测结果" />
+  <title>DCF 工作簿建模评测</title>
   <style>
     :root {
       --ink: #142231;
@@ -88,10 +88,8 @@
     main { padding: 64px 0 90px; }
     section { scroll-margin-top: 90px; margin-bottom: 82px; }
     .section-head { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 28px; }
-    .section-kicker { color: var(--teal); font-size: 12px; font-weight: 760; letter-spacing: .12em; text-transform: uppercase; }
-    h2 { margin: 8px 0 0; font-size: clamp(27px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -.045em; }
+    h2 { margin: 0; font-size: clamp(27px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -.045em; }
     .section-intro { max-width: 560px; margin: 0; color: var(--muted); }
-    .signal { border-left: 4px solid var(--teal); padding: 16px 18px; background: var(--teal-soft); border-radius: 0 12px 12px 0; color: #154d49; font-weight: 650; }
 
     .architecture { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .arch-step { position: relative; padding: 24px 17px 26px; min-height: 148px; border-right: 1px solid var(--line); cursor: pointer; transition: background .2s ease; }
@@ -105,8 +103,7 @@
 
     .systems { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .system { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 23px; min-height: 218px; box-shadow: 0 5px 22px rgba(20,34,49,.03); }
-    .system-number { color: var(--teal); font-weight: 760; font-size: 12px; }
-    .system h3 { margin: 25px 0 9px; font-size: 18px; }
+    .system h3 { margin: 0 0 9px; font-size: 18px; }
     .system p { color: var(--muted); font-size: 14px; margin: 0; }
     .system code { color: var(--blue); font-size: 12px; }
 
@@ -122,7 +119,6 @@
     .case-toggle { width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--teal); cursor: pointer; font-weight: 800; }
     .case-detail { grid-column: 2 / -1; display: none; padding: 4px 0 18px; color: var(--muted); font-size: 14px; }
     .case-detail.open { display: block; animation: reveal .22s ease both; }
-    .case-detail strong { color: var(--ink); }
     @keyframes reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
 
     .result-layout { display: grid; grid-template-columns: .86fr 1.14fr; gap: 18px; align-items: stretch; }
@@ -152,7 +148,6 @@
     .evidence-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .evidence { display: flex; flex-direction: column; gap: 12px; padding: 21px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
     .evidence:hover { transform: translateY(-3px); border-color: var(--teal); }
-    .evidence-type { color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     .evidence h3 { margin: 0; font-size: 16px; }
     .evidence p { margin: 0; color: var(--muted); font-size: 13px; }
     .evidence-arrow { margin-top: auto; color: var(--teal); font-weight: 800; }
@@ -205,12 +200,12 @@
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="#top" aria-label="返回页面顶部"><span class="brand-mark" aria-hidden="true"></span><span>DCF / Agent Evaluation</span></a>
+      <a class="brand" href="#top" aria-label="返回页面顶部"><span class="brand-mark" aria-hidden="true"></span><span>DCF 建模评测</span></a>
       <nav class="nav" aria-label="页面导航">
-        <a href="#architecture">运行结构</a>
+        <a href="#architecture">评测流程</a>
         <a href="#cases">案例设计</a>
-        <a href="#results">运行结果</a>
-        <a href="#limits">适用边界</a>
+        <a href="#results">评测结果</a>
+        <a href="#limits">结果解读</a>
       </nav>
     </div>
   </header>
@@ -218,27 +213,27 @@
   <div id="top" class="hero">
     <div class="wrap hero-content">
       <div>
-        <div class="eyebrow">Technical overview · v1.2.0</div>
-        <h1>让一套财务模型<br />真正可验证。</h1>
-        <p class="hero-copy">这是一套让金融智能体从原始披露和客户条件建立可重算 DCF 工作簿的评测系统。页面把系统如何构建、如何运行、如何判定和当前结果放在一条可检查的链路上。</p>
+        <div class="eyebrow">v1.2.0</div>
+        <h1>DCF 工作簿<br />建模评测</h1>
+        <p class="hero-copy">金融智能体根据原始财务披露和给定假设，从空白工作簿建立现金流折现（DCF）模型。评分器分别使用基准输入和调整后的输入重算工作簿，逐项核对输出。</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#architecture">查看运行结构 <span>↓</span></a>
-          <a class="btn" href="#results">查看结果</a>
+          <a class="btn primary" href="#architecture">评测流程 <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="#results">评测结果</a>
         </div>
       </div>
       <div class="hero-side">
-        <p><strong>可观察的核心行为</strong>从空白工作簿开始，读取资料，建立公式依赖，修改输入后重新计算，并在独立环境中逐项验证。</p>
-        <p><strong>判断口径</strong>Oracle 证明验证链路可运行；模型运行证明系统能暴露能力差异；两者共同构成工程证据。</p>
+        <p><strong>建模输出</strong>智能体自定工作表和公式布局，提交估值工作簿和输入单元格清单。</p>
+        <p><strong>参考解验证（Oracle）</strong>将参考工作簿交给同一评分器，检查其在基准和输入变化条件下的计算结果。</p>
       </div>
     </div>
   </div>
 
   <div class="metric-strip" aria-label="关键指标">
     <div class="wrap metrics">
-      <div class="metric"><div class="metric-value">12</div><div class="metric-label">可运行案例</div><div class="metric-note">四个能力族</div></div>
-      <div class="metric"><div class="metric-value">1,616</div><div class="metric-label">输入变化条件</div><div class="metric-note">逐场景重新计算</div></div>
-      <div class="metric"><div class="metric-value">12/12</div><div class="metric-label">参考结果通过</div><div class="metric-note">593,652 个检查位置</div></div>
-      <div class="metric"><div class="metric-value">8/12</div><div class="metric-label">主模型官方 reward</div><div class="metric-note">完整结束率 6/12</div></div>
+      <div class="metric"><div class="metric-value">12</div><div class="metric-label">估值案例</div><div class="metric-note">四个案例组</div></div>
+      <div class="metric"><div class="metric-value">1,616</div><div class="metric-label">验证场景</div><div class="metric-note">含基准和输入变化</div></div>
+      <div class="metric"><div class="metric-value">12/12</div><div class="metric-label">参考解通过</div><div class="metric-note">593,652 次字段检查</div></div>
+      <div class="metric"><div class="metric-value">8/12</div><div class="metric-label">主模型评分为 1.0</div><div class="metric-note">完整通过 6/12</div></div>
     </div>
   </div>
 
@@ -246,39 +241,39 @@
     <div class="wrap">
       <section id="architecture">
         <div class="section-head">
-          <div><div class="section-kicker">01 · How it runs</div><h2>一条从资料到证据的运行链</h2></div>
-          <p class="section-intro">每一层都有明确输入和输出。点击节点，查看它在系统中负责什么。</p>
+          <h2>评测流程</h2>
+          <p class="section-intro">选择任一环节，查看该环节处理的材料和输出。</p>
         </div>
-        <div class="architecture" role="tablist" aria-label="运行结构">
-          <button class="arch-step active" data-detail="source" role="tab" aria-selected="true"><span class="arch-index">01</span><h3>原始资料</h3><p>披露、期间、单位和定位</p></button>
-          <button class="arch-step" data-detail="generation" role="tab" aria-selected="false"><span class="arch-index">02</span><h3>条件生成</h3><p>客户委托和财务政策</p></button>
+        <div class="architecture" role="tablist" aria-label="评测流程">
+          <button class="arch-step active" data-detail="source" role="tab" aria-selected="true"><span class="arch-index">01</span><h3>财务披露</h3><p>原件、会计期间和单位</p></button>
+          <button class="arch-step" data-detail="generation" role="tab" aria-selected="false"><span class="arch-index">02</span><h3>案例生成</h3><p>披露数据和估值假设</p></button>
           <button class="arch-step" data-detail="packet" role="tab" aria-selected="false"><span class="arch-index">03</span><h3>案例材料</h3><p>公开输入和输出规范</p></button>
           <button class="arch-step" data-detail="agent" role="tab" aria-selected="false"><span class="arch-index">04</span><h3>智能体建模</h3><p>空白工作簿和自由布局</p></button>
-          <button class="arch-step" data-detail="recalc" role="tab" aria-selected="false"><span class="arch-index">05</span><h3>独立重算</h3><p>输入变化和真实引擎</p></button>
-          <button class="arch-step" data-detail="evidence" role="tab" aria-selected="false"><span class="arch-index">06</span><h3>结果证据</h3><p>字段、场景、reward 和诊断</p></button>
+          <button class="arch-step" data-detail="recalc" role="tab" aria-selected="false"><span class="arch-index">05</span><h3>工作簿重算</h3><p>输入替换和 LibreOffice</p></button>
+          <button class="arch-step" data-detail="evidence" role="tab" aria-selected="false"><span class="arch-index">06</span><h3>评分记录</h3><p>场景结果、失败字段和异常</p></button>
         </div>
-        <div id="arch-detail" class="arch-detail">原始披露被固定成带来源、期间、单位和摘要的资料包；后续生成和验证都使用这份可核查输入。</div>
+        <div id="arch-detail" class="arch-detail">资料包保存财务披露原件和文件校验值，记录各项数据的会计期间、单位和原文位置。生成器与评分器使用同一版本的资料。</div>
       </section>
 
       <section id="system">
         <div class="section-head">
-          <div><div class="section-kicker">02 · System design</div><h2>四个职责层，组成一套完整系统</h2></div>
-          <p class="section-intro">财务规则、案例生成、工作簿验证和运行证据彼此分离，又通过明确接口连接。</p>
+          <h2>系统架构</h2>
+          <p class="section-intro">生成器调用财务规则编制参考结果。Harbor 运行案例，由评分器重算工作簿并核对输出。</p>
         </div>
         <div class="systems">
-          <article class="system"><div class="system-number">01 / DOMAIN</div><h3>财务规则</h3><p>预测现金流、折现、终值、税损结转、业务价值和权益桥接。规则接收明确条件，不读取工作簿。</p><p><code>financial_policies · tax_losses · valuation</code></p></article>
-          <article class="system"><div class="system-number">02 / GENERATION</div><h3>案例生成</h3><p>把来源事实和客户委托组合成公开材料、输入清单、输出合同、参考计算和干预条件。</p><p><code>task_generation · task_build · task_packaging</code></p></article>
-          <article class="system"><div class="system-number">03 / WORKBOOK</div><h3>工作簿验证</h3><p>读取候选输入登记，修改输入，使用真实计算引擎重算，并接受满足同一经济条件的等价布局。</p><p><code>workbook_bindings · native_workbook · scoring</code></p></article>
-          <article class="system"><div class="system-number">04 / EVIDENCE</div><h3>运行与证据</h3><p>Harbor 提供隔离运行环境，CI 和运行档案保存版本、条件、异常和逐题结果。</p><p><code>harbor_verifier · Actions · Releases</code></p></article>
+          <article class="system"><h3>财务计算</h3><p>根据披露数据和估值假设，计算预测现金流、折现、终值和税损结转，并将业务价值调整为股权价值。</p><p><code>financial_policies · tax_losses · valuation</code></p></article>
+          <article class="system"><h3>案例生成</h3><p>读取来源资料和案例配置，批量生成建模说明、输入清单、输出规范、参考解和验证条件。</p><p><code>task_generation · task_build · task_packaging</code></p></article>
+          <article class="system"><h3>工作簿验证</h3><p>按提交的单元格清单替换输入，通过 LibreOffice 重算，再按统一的输出字段和容差评分。</p><p><code>workbook_bindings · native_workbook · workbook_scoring</code></p></article>
+          <article class="system"><h3>执行环境与记录</h3><p>Harbor 分别运行智能体和评分器。持续集成记录代码检查，运行档案保存版本、逐题结果和异常。</p><p><code>harbor_verifier · Actions · Releases</code></p></article>
         </div>
       </section>
 
       <section id="cases">
         <div class="section-head">
-          <div><div class="section-kicker">03 · Case design</div><h2>案例不是堆数量，而是控制变化</h2></div>
-          <p class="section-intro">同一资料族内逐步增加财务机制，让结果可以解释模型在哪个能力环节出现变化。</p>
+          <h2>案例设计</h2>
+          <p class="section-intro">部分案例共用财务披露，通过调整股份分配、独立税组和资本需求，考察对应的建模步骤。</p>
         </div>
-        <div class="case-tools" role="toolbar" aria-label="筛选案例族">
+        <div class="case-tools" role="toolbar" aria-label="按案例分组筛选">
           <button class="filter active" data-filter="all">全部 12</button>
           <button class="filter" data-filter="usd">美元平台 G01–G03</button>
           <button class="filter" data-filter="siemens">Siemens 组合 G04–G06</button>
@@ -290,17 +285,17 @@
 
       <section id="results">
         <div class="section-head">
-          <div><div class="section-kicker">04 · Evidence</div><h2>结果显示能力差异，也显示运行边界</h2></div>
-          <p class="section-intro">reward 和完整结束率分开报告，避免把超时、有效工作簿和财务错误混成一个数字。</p>
+          <h2>评测结果</h2>
+          <p class="section-intro">Harbor 的评分（reward）为 1.0 表示工作簿通过全部验证场景。完整通过还要求智能体在时限内正常结束。</p>
         </div>
         <div class="result-layout">
           <div class="result-panel">
-            <h3>主实验状态</h3>
-            <div class="bar-row"><span class="bar-label">官方 reward</span><span class="bar-track"><span class="bar-fill" style="width:66.67%"></span></span><strong class="bar-value">8/12</strong></div>
-            <div class="bar-row"><span class="bar-label">完整结束</span><span class="bar-track"><span class="bar-fill" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
-            <div class="bar-row"><span class="bar-label">超时</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
-            <div class="bar-row"><span class="bar-label">参考结果</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><strong class="bar-value">12/12</strong></div>
-            <p class="mini-note">参考结果的 1,616 个条件和 593,652 个检查位置全部通过。模型结果保留一次运行、零自动重试和完整分母。</p>
+            <h3>主实验与参考解</h3>
+            <div class="bar-row"><span class="bar-label">主模型评分为 1.0</span><span class="bar-track"><span class="bar-fill" style="width:66.67%"></span></span><strong class="bar-value">8/12</strong></div>
+            <div class="bar-row"><span class="bar-label">主模型完整通过</span><span class="bar-track"><span class="bar-fill" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
+            <div class="bar-row"><span class="bar-label">主模型超时</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
+            <div class="bar-row"><span class="bar-label">参考解通过</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><strong class="bar-value">12/12</strong></div>
+            <p class="mini-note">参考解在 1,616 个场景中通过 593,652 次字段检查。每个模型与案例组合运行一次，自动重试为零。超时计入总数。</p>
           </div>
           <div class="result-panel">
             <h3>逐题运行结果</h3>
@@ -310,59 +305,56 @@
               <button class="filter" data-model="gpt-6-astra">gpt-6-astra</button>
               <button class="filter" data-model="gpt-6.2-sol">gpt-6.2-sol</button>
             </div>
-            <div class="result-table-wrap"><table><thead><tr><th>模型 / 案例</th><th>reward</th><th>完整</th><th>场景</th><th>诊断</th></tr></thead><tbody id="result-body"></tbody></table></div>
+            <div class="result-table-wrap"><table><thead><tr><th>模型 / 案例</th><th>reward</th><th>运行状态</th><th>场景通过数</th><th>验证记录</th></tr></thead><tbody id="result-body"></tbody></table></div>
           </div>
         </div>
       </section>
 
       <section id="evidence">
         <div class="section-head">
-          <div><div class="section-kicker">05 · Inspectable proof</div><h2>每个结论都有可进入的证据入口</h2></div>
-          <p class="section-intro">页面只展示判断所需信息，详细运行记录通过稳定链接展开。</p>
+          <h2>技术文档与运行记录</h2>
         </div>
         <div class="evidence-grid">
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval" target="_blank" rel="noreferrer"><span class="evidence-type">SYSTEM</span><h3>系统入口</h3><p>查看说明、数据定义、运行方式和当前版本。</p><span class="evidence-arrow">打开 →</span></a>
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/blob/master/docs/generated_dcfeval.md" target="_blank" rel="noreferrer"><span class="evidence-type">BUILD</span><h3>生成与运行说明</h3><p>查看案例生成、参考工作簿和运行协议。</p><span class="evidence-arrow">打开 →</span></a>
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46108882443" target="_blank" rel="noreferrer"><span class="evidence-type">ORACLE</span><h3>参考结果记录</h3><p>12 道案例全部 reward=1.0 的官方运行。</p><span class="evidence-arrow">打开 →</span></a>
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46265248262" target="_blank" rel="noreferrer"><span class="evidence-type">CI</span><h3>持续集成记录</h3><p>核心财务、生成、评分和运行合同检查。</p><span class="evidence-arrow">打开 →</span></a>
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-oracle-20261129" target="_blank" rel="noreferrer"><span class="evidence-type">ARCHIVE</span><h3>参考证据归档</h3><p>原始运行附件和恢复核验记录。</p><span class="evidence-arrow">打开 →</span></a>
-          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-models-20261129" target="_blank" rel="noreferrer"><span class="evidence-type">MODELS</span><h3>模型结果归档</h3><p>主实验、补充实验和逐题运行记录。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval" target="_blank" rel="noreferrer"><h3>项目说明</h3><p>数据定义、运行命令和版本说明。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/blob/master/docs/generated_dcfeval.md" target="_blank" rel="noreferrer"><h3>生成与运行说明</h3><p>案例生成、参考工作簿编制和运行协议。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46108882443" target="_blank" rel="noreferrer"><h3>参考解验证记录</h3><p>12 道案例的 Harbor 记录，reward 均为 1.0。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46265248262" target="_blank" rel="noreferrer"><h3>持续集成记录</h3><p>财务计算、案例生成和评分程序的自动测试。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-oracle-20261129" target="_blank" rel="noreferrer"><h3>参考解运行档案</h3><p>原始运行附件和归档恢复校验记录。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-models-20261129" target="_blank" rel="noreferrer"><h3>模型运行档案</h3><p>主实验和补充实验的逐题运行记录。</p><span class="evidence-arrow">打开 →</span></a>
         </div>
       </section>
 
       <section id="limits">
         <div class="section-head">
-          <div><div class="section-kicker">06 · Decision boundary</div><h2>当前结果应该怎样被解释</h2></div>
-          <p class="section-intro">把已证实的工程事实、初步能力证据和仍需验证的范围分开。</p>
+          <h2>结果解读与后续验证</h2>
         </div>
         <div class="limits">
-          <article class="limit verified"><h3>已经证实</h3><p>案例包能够运行；参考工作簿通过全部声明条件；真实引擎能够重算；评分器能够定位输入、输出和场景级错误；运行记录可恢复。</p></article>
-          <article class="limit early"><h3>已有初步证据</h3><p>模型在基础估值、股份分配、独立税组、金融资本和税损结转上的表现出现差异；错误集中在可解释的财务和运行环节。</p></article>
-          <article class="limit open"><h3>仍需验证</h3><p>留出公司泛化、重复运行稳定性、人工建模基线、独立财务复核和更广泛的模型比较。</p></article>
+          <article class="limit verified"><h3>参考解验证</h3><p>参考工作簿经 LibreOffice 重算后通过全部预设场景。原始运行记录已从归档恢复并核验。</p></article>
+          <article class="limit early"><h3>模型提交分析</h3><p>G09 的 SFS 债务输入不一致。G10 在一个输入组合下未通过数值检查。G06 和 G12 的主模型提交通过工作簿检查，但运行超时。</p></article>
+          <article class="limit open"><h3>后续验证</h3><p>使用未纳入本批案例的公司披露检验适用范围。重复运行可估计结果波动，人工建模可提供比较基线。参考解仍需独立财务复核。</p></article>
         </div>
-        <div class="signal" style="margin-top:18px">当前最准确的判断：系统已经具备可运行、可复核和可继续扩展的工程能力；模型分数仍应理解为当前模型、当前资源和当前运行协议下的观察结果。</div>
       </section>
     </div>
   </main>
 
   <footer>
-    <div class="wrap footer-line"><span>DCF Agent Evaluation · Technical overview · v1.2.0</span><a href="#top">回到顶部 ↑</a></div>
+    <div class="wrap footer-line"><span>DCF 工作簿建模评测 · v1.2.0</span><a href="#top">回到顶部 ↑</a></div>
   </footer>
 
   <script>
     const cases = [
-      {id:'G01', family:'usd', familyLabel:'美元双公司平台', title:'美元持股平台完整估值', focus:'Microsoft + Amazon · 经营现金流 · 权益桥接', detail:'基础组合案例。模型需要处理两个财年、不同现金流政策、持股比例、平台现金与债务，并输出母公司权益价值和每股价值。'},
-      {id:'G02', family:'usd', familyLabel:'美元双公司平台', title:'Microsoft 股份分配', focus:'G01 + Microsoft 15% 分配事件', detail:'在基础平台估值上增加 Microsoft 股份分配和交易费用，检查模型能否抽取业务权益并完成分配后的平台与原股东价值计算。'},
-      {id:'G03', family:'usd', familyLabel:'美元双公司平台', title:'Amazon 股份分配', focus:'G01 + Amazon 10% 分配事件', detail:'与 G02 保持同一基础估值，改变分配目标和条件，检查模型是否使用业务标识驱动计算，而不是复用固定结果。'},
-      {id:'G04', family:'siemens', familyLabel:'Siemens 多业务', title:'欧元工业与金融业务完整估值', focus:'四个工业业务 + SFS + 集团权益桥接', detail:'集团组合基础案例。工业业务、金融业务和其他经营活动采用不同估值政策，集团债务、现金、养老金和外部股东权益需要分别处理。'},
-      {id:'G05', family:'siemens', familyLabel:'Siemens 多业务', title:'Healthineers 股份分配', focus:'G04 + Healthineers 30% 分配事件', detail:'在集团估值基础上增加 Healthineers 分配，检查模型能否从集团价值中抽取目标业务的权益价值并计算分配后的价值。'},
-      {id:'G06', family:'siemens', familyLabel:'Siemens 多业务', title:'SFS 股份分配', focus:'G04 + SFS 20% 分配事件', detail:'分配对象换成金融业务 SFS，要求同时保持金融业务资本估值和分配后的权益计算一致。'},
-      {id:'G07', family:'controls', familyLabel:'税组与资本', title:'工业亏损与独立税组', focus:'Digital Industries 独立税组 · 中央费用分配', detail:'把工业业务拆成独立税组，要求处理亏损期现金税、中央费用分配和不同税组的估值边界。'},
-      {id:'G08', family:'controls', familyLabel:'税组与资本', title:'独立税组下的 Healthineers 分配', focus:'G07 + Healthineers 分配事件', detail:'把独立税组和业务权益分配组合起来，测试复杂依赖下的业务归属和母公司桥接。'},
-      {id:'G09', family:'controls', familyLabel:'税组与资本', title:'金融资本补充', focus:'SFS 所需权益资本 · 资本回报率', detail:'金融业务使用所需权益资本和资本回报率路径估值，不能直接套用工业企业现金流公式。'},
-      {id:'G10', family:'controls', familyLabel:'税组与资本', title:'资本补充条件下的 SFS 分配', focus:'G09 + SFS 20% 分配事件', detail:'组合金融资本补充和股份分配，观察模型能否同时保持资本需求、业务权益和分配费用的依赖关系。'},
-      {id:'G11', family:'loss', familyLabel:'税损结转', title:'Moderna 经营恢复与亏损结转', focus:'六年预算 · 80% 抵扣上限 · 末期税损价值', detail:'要求逐年计算新增亏损、使用亏损、现金税和剩余税损，并把税损价值连接到企业价值和普通股权益。'},
-      {id:'G12', family:'loss', familyLabel:'税损结转', title:'Roblox 预收资金与亏损结转', focus:'负营运资本 · 双类别股份 · 票据和合资债务', detail:'在同一税损政策上加入不同公司的营运资本、股份和权益请求权结构，检查能力是否能迁移到另一套披露口径。'}
+      {id:'G01', family:'usd', familyLabel:'美元持股平台', title:'美元持股平台估值', focus:'Microsoft 和 Amazon 的现金流及持股价值', detail:'按各自财年和现金流口径估值。按持股比例汇总两家公司的股权价值，再计入平台现金和债务，计算平台权益价值及每股价值。'},
+      {id:'G02', family:'usd', familyLabel:'美元持股平台', title:'Microsoft 股份分配', focus:'G01 加入 15% 的 Microsoft 股份分配', detail:'按 Microsoft 的普通股价值计算分配额。将交易费用计入平台估值，分别列示分配后的平台价值和原股东所得。'},
+      {id:'G03', family:'usd', familyLabel:'美元持股平台', title:'Amazon 股份分配', focus:'G01 加入 10% 的 Amazon 股份分配', detail:'沿用双公司估值，按 Amazon 的普通股价值、分配比例和交易费用重新计算平台价值和原股东所得。'},
+      {id:'G04', family:'siemens', familyLabel:'Siemens 多业务', title:'欧元工业与金融业务估值', focus:'四个工业业务、SFS 和集团权益调整', detail:'分别估值工业业务、金融业务和其他经营活动，再计入集团债务、现金、养老金和外部股东权益。'},
+      {id:'G05', family:'siemens', familyLabel:'Siemens 多业务', title:'Healthineers 股份分配', focus:'G04 加入 30% 的 Healthineers 股份分配', detail:'从集团估值中单列 Healthineers 的普通股价值，计算分配后的集团权益和原股东所得。'},
+      {id:'G06', family:'siemens', familyLabel:'Siemens 多业务', title:'SFS 股份分配', focus:'G04 加入 20% 的 SFS 股份分配', detail:'先按金融业务的资本需求计算 SFS 的股权价值，再据此计算股份分配后的集团权益和原股东所得。'},
+      {id:'G07', family:'controls', familyLabel:'税组与资本', title:'工业亏损与独立税组', focus:'Digital Industries 独立纳税与集团费用分摊', detail:'将 Digital Industries 单列为一个税组。按收入分摊集团费用，分别计算各税组的经营利润和现金税。'},
+      {id:'G08', family:'controls', familyLabel:'税组与资本', title:'独立税组下的 Healthineers 股份分配', focus:'G07 加入 Healthineers 股份分配', detail:'沿用独立税组的费用和税款计算，再按 Healthineers 股权价值计算分配额及分配后的集团权益。'},
+      {id:'G09', family:'controls', familyLabel:'税组与资本', title:'SFS 权益资本补充', focus:'SFS 所需权益资本及资本回报率', detail:'用所需权益资本和资本回报率预测 SFS 利润，扣除新增资本需求后得到股权现金流，再按股权资本成本折现。'},
+      {id:'G10', family:'controls', familyLabel:'税组与资本', title:'资本补充条件下的 SFS 股份分配', focus:'G09 加入 20% 的 SFS 股份分配', detail:'先按资本补充条件计算 SFS 股权价值，再计入股份分配及交易费用，确定分配后的集团权益和原股东所得。'},
+      {id:'G11', family:'loss', familyLabel:'税损结转', title:'Moderna 经营恢复与亏损结转', focus:'六年预算、80% 抵扣上限及剩余税损价值', detail:'逐年计算新增亏损、已抵扣亏损、现金税和剩余税损。将预测期末剩余税损带来的未来节税额折现后计入估值。'},
+      {id:'G12', family:'loss', familyLabel:'税损结转', title:'Roblox 预收资金与亏损结转', focus:'负营运资本、双类别股份、票据及合资公司债务', detail:'沿用税损结转规则，按含预收款的营运资本口径估算现金流。计算每股价值时，分别处理各类债权和其他权益请求权，并合计两类普通股股数。'}
     ];
 
     const results = [
@@ -371,26 +363,26 @@
       ['gpt-6.2-astra','G03','1.0','通过','129/129','无失败','pass'],
       ['gpt-6.2-astra','G04','1.0','通过','160/160','无失败','pass'],
       ['gpt-6.2-astra','G05','1.0','通过','162/162','无失败','pass'],
-      ['gpt-6.2-astra','G06','1.0','超时','162/162','工作簿通过，AgentTimeoutError','warn'],
+      ['gpt-6.2-astra','G06','1.0','超时','162/162','工作簿通过全部场景','warn'],
       ['gpt-6.2-astra','G07','1.0','通过','161/161','无失败','pass'],
-      ['gpt-6.2-astra','G08','0.0','超时','0/163','other_operations 价值链数值失败','fail'],
-      ['gpt-6.2-astra','G09','0.0','超时','0/160','sfs_debt 输入不一致，多个业务输出失败','fail'],
-      ['gpt-6.2-astra','G10','0.0','超时','161/162','1 个组合条件数值失败','fail'],
+      ['gpt-6.2-astra','G08','0.0','超时','0/163','其他经营活动（other_operations）的估值结果不符','fail'],
+      ['gpt-6.2-astra','G09','0.0','超时','0/160','SFS 债务输入（sfs_debt）不一致，多个业务结果不符','fail'],
+      ['gpt-6.2-astra','G10','0.0','超时','161/162','1 个输入组合未通过数值检查','fail'],
       ['gpt-6.2-astra','G11','0.0','超时','0/0','无有效提交','fail'],
-      ['gpt-6.2-astra','G12','1.0','超时','53/53','工作簿通过，AgentTimeoutError','warn'],
+      ['gpt-6.2-astra','G12','1.0','超时','53/53','工作簿通过全部场景','warn'],
       ['gpt-6-astra','G11','1.0','通过','48/48','无失败','pass'],
       ['gpt-6-astra','G12','1.0','通过','53/53','无失败','pass'],
-      ['gpt-6.2-sol','G11','0.0','超时','0/48','税损、现金税和现金流数值失败','fail'],
-      ['gpt-6.2-sol','G12','1.0','超时','53/53','工作簿通过，AgentTimeoutError','warn']
+      ['gpt-6.2-sol','G11','0.0','超时','0/48','税损、现金税和现金流结果不符','fail'],
+      ['gpt-6.2-sol','G12','1.0','超时','53/53','工作簿通过全部场景','warn']
     ];
 
     const archDetails = {
-      source:'原始披露被固定成带来源、期间、单位和摘要的资料包；后续生成和验证都使用这份可核查输入。',
-      generation:'委托配置选择资料家族、预测政策、税务条件和权益事件；统一生成器把这些条件编译成可验证的计算规范。',
-      packet:'公开材料包含原始文件、客户条件、输入字段和输出规范；参考工作簿和私有验证合同只进入独立验证区域。',
-      agent:'智能体从空白工作簿开始，自由组织工作表和公式，并提交工作簿与输入位置登记。',
-      recalc:'验证器修改登记输入，使用真实计算引擎重算，检查公式依赖、有限数值、终值、权益桥接和允许的等价表达。',
-      evidence:'每道案例产生 reward、场景级通过状态、字段级失败记录、异常类型和运行档案，结果可以回到具体验证条件。'
+      source:'资料包保存财务披露原件和文件校验值，记录各项数据的会计期间、单位和原文位置。生成器与评分器使用同一版本的资料。',
+      generation:'配置指定所用披露、预测假设、税务规则和股份分配条件。生成器据此编制建模材料、参考解和评分条件。',
+      packet:'智能体收到原始披露、估值假设、输入清单和指定输出位置。参考工作簿和评分条件保存在独立的验证环境。',
+      agent:'智能体自定工作表和公式，提交 output.xlsx 和 bindings.json。后者记录各项输入所在的单元格。',
+      recalc:'评分器修改已登记的输入，用 LibreOffice 重新计算。各场景的输出按字段与参考值比较，工作表布局和公式写法可以不同。',
+      evidence:'Harbor 记录每道案例的 reward 和运行状态。验证日志标明未通过的场景和字段，并区分运行异常与数值不符。'
     };
 
     function renderCases(filter='all') {
@@ -402,7 +394,7 @@
           <div><div class="case-title">${item.title}</div><div class="case-family">${item.familyLabel}</div></div>
           <div class="case-focus">${item.focus}</div>
           <button class="case-toggle" aria-label="展开 ${item.id} 详情" aria-expanded="false">+</button>
-          <div class="case-detail"><strong>它在测什么：</strong>${item.detail}</div>
+          <div class="case-detail">${item.detail}</div>
         </div>`).join('');
       list.querySelectorAll('.case-toggle').forEach(button => button.addEventListener('click', () => {
         const detail = button.parentElement.querySelector('.case-detail');
