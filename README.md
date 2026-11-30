@@ -1,6 +1,6 @@
 ## 项目汇报
 
-[打开交互式项目汇报](./index.html)
+[打开交互式项目汇报](https://bread-lxy.github.io/DCFEval-delivery/)
 
 # DCFEval
 
