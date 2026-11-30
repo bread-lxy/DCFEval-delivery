@@ -2,6 +2,8 @@
 
 DCFEval 评估代理从空白工作簿建立现金流折现（DCF）模型的能力。1.2.0 版包含 12 道 [Harbor 任务](DCFEval/)，每道题给出原始财务披露、资料截止日和建模假设。代理从披露中提取历史数据，自行组织工作表和公式，将指定结果写入 `output.xlsx`，并在 `bindings.json` 中登记各项输入所在的单元格。
 
+## 项目汇报
+
 [打开交互式项目汇报](https://bread-lxy.github.io/DCFEval-delivery/)
 
 ## 任务
