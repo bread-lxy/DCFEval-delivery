@@ -1,3 +1,7 @@
+## 项目汇报
+
+[打开交互式项目汇报](./index.html)
+
 # DCFEval
 
 DCFEval 是一套使用 Harbor 运行的现金流折现（DCF）工作簿评测集。每道任务要求代理从空白工作簿开始，阅读随附的原始披露和客户条件，建立可重算的估值模型，并交付 `output.xlsx` 与 `bindings.json`。
