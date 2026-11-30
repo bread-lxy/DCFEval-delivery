@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "commissions": [
+    {
+      "task_id": "G01",
+      "title": "美元持股平台完整现金估值",
+      "profile": "usd_dual_calendar"
+    },
+    {
+      "task_id": "G02",
+      "title": "美元持股平台与Microsoft股份分配",
+      "profile": "usd_dual_calendar",
+      "distribution": {"business_id": "msft", "fraction": ".15", "fee": "35"}
+    },
+    {
+      "task_id": "G03",
+      "title": "美元持股平台与Amazon股份分配",
+      "profile": "usd_dual_calendar",
+      "distribution": {"business_id": "amazon", "fraction": ".10", "fee": "25"}
+    },
+    {
+      "task_id": "G04",
+      "title": "欧元工业与金融业务完整估值",
+      "profile": "eur_standard"
+    },
+    {
+      "task_id": "G05",
+      "title": "欧元业务组合与Healthineers股份分配",
+      "profile": "eur_standard",
+      "distribution": {"business_id": "healthineers", "fraction": ".30", "fee": "40"}
+    },
+    {
+      "task_id": "G06",
+      "title": "欧元业务组合与SFS股份分配",
+      "profile": "eur_standard",
+      "distribution": {"business_id": "sfs", "fraction": ".20", "fee": "15"}
+    },
+    {
+      "task_id": "G07",
+      "title": "欧元业务组合的工业亏损与独立税组",
+      "profile": "eur_industrial_loss"
+    },
+    {
+      "task_id": "G08",
+      "title": "独立税组下的Healthineers股份分配",
+      "profile": "eur_industrial_loss",
+      "distribution": {"business_id": "healthineers", "fraction": ".30", "fee": "40"}
+    },
+    {
+      "task_id": "G09",
+      "title": "欧元业务组合的金融资本补充",
+      "profile": "eur_financial_capital"
+    },
+    {
+      "task_id": "G10",
+      "title": "资本补充条件下的SFS股份分配",
+      "profile": "eur_financial_capital",
+      "distribution": {"business_id": "sfs", "fraction": ".20", "fee": "15"}
+    }
+  ]
+}

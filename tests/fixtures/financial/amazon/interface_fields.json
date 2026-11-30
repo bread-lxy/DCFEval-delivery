@@ -1,0 +1,797 @@
+{
+  "version": 1,
+  "inputs": {
+    "facts.revenue_fy2023": {
+      "unit": "USD million"
+    },
+    "facts.revenue_9m2023": {
+      "unit": "USD million"
+    },
+    "facts.revenue_9m2024": {
+      "unit": "USD million"
+    },
+    "facts.operating_income_9m2024": {
+      "unit": "USD million"
+    },
+    "facts.revenue_fy2024": {
+      "unit": "USD million"
+    },
+    "facts.operating_income_fy2024": {
+      "unit": "USD million"
+    },
+    "facts.ppe_depreciation_fy2024": {
+      "unit": "USD million"
+    },
+    "facts.cash": {
+      "unit": "USD million"
+    },
+    "facts.marketable_securities": {
+      "unit": "USD million"
+    },
+    "facts.short_term_borrowings": {
+      "unit": "USD million"
+    },
+    "facts.current_long_term_debt": {
+      "unit": "USD million"
+    },
+    "facts.noncurrent_long_term_debt": {
+      "unit": "USD million"
+    },
+    "facts.current_finance_leases": {
+      "unit": "USD million"
+    },
+    "facts.noncurrent_finance_leases": {
+      "unit": "USD million"
+    },
+    "facts.current_financing_obligations": {
+      "unit": "USD million"
+    },
+    "facts.noncurrent_financing_obligations": {
+      "unit": "USD million"
+    },
+    "facts.shares": {
+      "unit": "individual shares"
+    },
+    "parameters.old_q4_revenue_growth": {
+      "unit": "decimal fraction"
+    },
+    "parameters.old_ppe_depreciation_ratio": {
+      "unit": "decimal fraction"
+    },
+    "parameters.base_working_capital_ratio": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_tax_rate": {
+      "unit": "decimal fraction"
+    },
+    "parameters.wacc": {
+      "unit": "decimal fraction"
+    },
+    "parameters.terminal_growth": {
+      "unit": "decimal fraction"
+    },
+    "parameters.terminal_cash_operating_margin": {
+      "unit": "decimal fraction"
+    },
+    "parameters.terminal_tax_depreciation_ratio": {
+      "unit": "decimal fraction"
+    },
+    "parameters.terminal_net_economic_investment_ratio": {
+      "unit": "decimal fraction"
+    },
+    "parameters.terminal_working_capital_ratio": {
+      "unit": "decimal fraction"
+    },
+    "parameters.required_operating_cash": {
+      "unit": "USD million"
+    },
+    "parameters.nonmarketable_nonoperating_assets": {
+      "unit": "USD million"
+    },
+    "parameters.opening_capital_payables": {
+      "unit": "USD million"
+    },
+    "parameters.existing_awards_net_claim": {
+      "unit": "USD million"
+    },
+    "parameters.revenue_growth.FY2025": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2026": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2027": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2028": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2029": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2030": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2031": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2032": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2033": {
+      "unit": "decimal fraction"
+    },
+    "parameters.revenue_growth.FY2034": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2025": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2026": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2027": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2028": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2029": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2030": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2031": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2032": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2033": {
+      "unit": "decimal fraction"
+    },
+    "parameters.cash_operating_margin.FY2034": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2025": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2026": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2027": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2028": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2029": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2030": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2031": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2032": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2033": {
+      "unit": "decimal fraction"
+    },
+    "parameters.tax_depreciation_ratio.FY2034": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2025": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2026": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2027": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2028": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2029": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2030": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2031": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2032": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2033": {
+      "unit": "decimal fraction"
+    },
+    "parameters.net_economic_investment_ratio.FY2034": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2025": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2026": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2027": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2028": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2029": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2030": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2031": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2032": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2033": {
+      "unit": "decimal fraction"
+    },
+    "parameters.working_capital_ratio.FY2034": {
+      "unit": "decimal fraction"
+    }
+  },
+  "outputs": {
+    "history.revenue_fy2024": {
+      "unit": "USD million"
+    },
+    "history.operating_income_fy2024": {
+      "unit": "USD million"
+    },
+    "history.ppe_depreciation_fy2024": {
+      "unit": "USD million"
+    },
+    "history.normalized_nwc_fy2024": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2025.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2025.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2025.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2025.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2026.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2026.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2026.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2026.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2027.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2027.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2027.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2027.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2028.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2028.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2028.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2028.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2029.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2029.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2029.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2029.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2030.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2030.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2030.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2030.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2031.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2031.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2031.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2031.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2032.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2032.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2032.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2032.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2033.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2033.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2033.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2033.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_revenue": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_tax_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_cash_tax": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_economic_investment": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.period_fraction": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2034.opening_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.closing_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.change_nwc": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.fcff": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.discount_years": {
+      "unit": "years"
+    },
+    "forecast.FY2034.discount_factor": {
+      "unit": "decimal fraction"
+    },
+    "forecast.FY2034.present_value": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_ppe_depreciation": {
+      "unit": "USD million"
+    },
+    "forecast.FY2034.annual_operating_profit_proxy": {
+      "unit": "USD million"
+    },
+    "terminal.revenue": {
+      "unit": "USD million"
+    },
+    "terminal.cash_operating_profit": {
+      "unit": "USD million"
+    },
+    "terminal.tax_depreciation": {
+      "unit": "USD million"
+    },
+    "terminal.cash_tax": {
+      "unit": "USD million"
+    },
+    "terminal.economic_investment": {
+      "unit": "USD million"
+    },
+    "terminal.closing_nwc": {
+      "unit": "USD million"
+    },
+    "terminal.change_nwc": {
+      "unit": "USD million"
+    },
+    "terminal.fcff": {
+      "unit": "USD million"
+    },
+    "terminal.value": {
+      "unit": "USD million"
+    },
+    "terminal.present_value": {
+      "unit": "USD million"
+    },
+    "valuation.forecast_present_value": {
+      "unit": "USD million"
+    },
+    "valuation.enterprise_value": {
+      "unit": "USD million"
+    },
+    "valuation.excess_cash": {
+      "unit": "USD million"
+    },
+    "valuation.marketable_securities": {
+      "unit": "USD million"
+    },
+    "valuation.nonmarketable_assets": {
+      "unit": "USD million"
+    },
+    "valuation.borrowings": {
+      "unit": "USD million"
+    },
+    "valuation.finance_leases": {
+      "unit": "USD million"
+    },
+    "valuation.financing_obligations": {
+      "unit": "USD million"
+    },
+    "valuation.capital_payables": {
+      "unit": "USD million"
+    },
+    "valuation.existing_awards_net_claim": {
+      "unit": "USD million"
+    },
+    "valuation.equity_value": {
+      "unit": "USD million"
+    },
+    "valuation.shares": {
+      "unit": "individual shares"
+    },
+    "valuation.price_per_share": {
+      "unit": "USD per share"
+    }
+  },
+  "binding_example": {
+    "version": 1,
+    "inputs": {
+      "facts.cash": {
+        "sheet": "Inputs",
+        "cell": "B8"
+      }
+    },
+    "outputs": {
+      "valuation.price_per_share": {
+        "sheet": "Valuation",
+        "cell": "B20"
+      }
+    }
+  },
+  "example_is_partial": true
+}

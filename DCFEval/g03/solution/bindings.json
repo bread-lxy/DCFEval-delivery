@@ -1,0 +1,509 @@
+{
+  "version": 2,
+  "inputs": {
+    "client.amazon.base_nwc": {
+      "sheet": "Inputs",
+      "cell": "D8"
+    },
+    "client.amazon.capital_payables": {
+      "sheet": "Inputs",
+      "cell": "D9"
+    },
+    "client.amazon.cash_tax": {
+      "sheet": "Inputs",
+      "cell": "D10"
+    },
+    "client.amazon.existing_awards": {
+      "sheet": "Inputs",
+      "cell": "D11"
+    },
+    "client.amazon.growth.2025": {
+      "sheet": "Inputs",
+      "cell": "D12"
+    },
+    "client.amazon.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D13"
+    },
+    "client.amazon.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D14"
+    },
+    "client.amazon.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D15"
+    },
+    "client.amazon.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D16"
+    },
+    "client.amazon.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D17"
+    },
+    "client.amazon.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D18"
+    },
+    "client.amazon.growth.2032": {
+      "sheet": "Inputs",
+      "cell": "D19"
+    },
+    "client.amazon.growth.2033": {
+      "sheet": "Inputs",
+      "cell": "D20"
+    },
+    "client.amazon.growth.2034": {
+      "sheet": "Inputs",
+      "cell": "D21"
+    },
+    "client.amazon.investment.2025": {
+      "sheet": "Inputs",
+      "cell": "D22"
+    },
+    "client.amazon.investment.2026": {
+      "sheet": "Inputs",
+      "cell": "D23"
+    },
+    "client.amazon.investment.2027": {
+      "sheet": "Inputs",
+      "cell": "D24"
+    },
+    "client.amazon.investment.2028": {
+      "sheet": "Inputs",
+      "cell": "D25"
+    },
+    "client.amazon.investment.2029": {
+      "sheet": "Inputs",
+      "cell": "D26"
+    },
+    "client.amazon.investment.2030": {
+      "sheet": "Inputs",
+      "cell": "D27"
+    },
+    "client.amazon.investment.2031": {
+      "sheet": "Inputs",
+      "cell": "D28"
+    },
+    "client.amazon.investment.2032": {
+      "sheet": "Inputs",
+      "cell": "D29"
+    },
+    "client.amazon.investment.2033": {
+      "sheet": "Inputs",
+      "cell": "D30"
+    },
+    "client.amazon.investment.2034": {
+      "sheet": "Inputs",
+      "cell": "D31"
+    },
+    "client.amazon.margin.2025": {
+      "sheet": "Inputs",
+      "cell": "D32"
+    },
+    "client.amazon.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D33"
+    },
+    "client.amazon.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D34"
+    },
+    "client.amazon.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D35"
+    },
+    "client.amazon.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D36"
+    },
+    "client.amazon.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D37"
+    },
+    "client.amazon.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D38"
+    },
+    "client.amazon.margin.2032": {
+      "sheet": "Inputs",
+      "cell": "D39"
+    },
+    "client.amazon.margin.2033": {
+      "sheet": "Inputs",
+      "cell": "D40"
+    },
+    "client.amazon.margin.2034": {
+      "sheet": "Inputs",
+      "cell": "D41"
+    },
+    "client.amazon.nonmarketable": {
+      "sheet": "Inputs",
+      "cell": "D42"
+    },
+    "client.amazon.nwc.2025": {
+      "sheet": "Inputs",
+      "cell": "D43"
+    },
+    "client.amazon.nwc.2026": {
+      "sheet": "Inputs",
+      "cell": "D44"
+    },
+    "client.amazon.nwc.2027": {
+      "sheet": "Inputs",
+      "cell": "D45"
+    },
+    "client.amazon.nwc.2028": {
+      "sheet": "Inputs",
+      "cell": "D46"
+    },
+    "client.amazon.nwc.2029": {
+      "sheet": "Inputs",
+      "cell": "D47"
+    },
+    "client.amazon.nwc.2030": {
+      "sheet": "Inputs",
+      "cell": "D48"
+    },
+    "client.amazon.nwc.2031": {
+      "sheet": "Inputs",
+      "cell": "D49"
+    },
+    "client.amazon.nwc.2032": {
+      "sheet": "Inputs",
+      "cell": "D50"
+    },
+    "client.amazon.nwc.2033": {
+      "sheet": "Inputs",
+      "cell": "D51"
+    },
+    "client.amazon.nwc.2034": {
+      "sheet": "Inputs",
+      "cell": "D52"
+    },
+    "client.amazon.operating_cash": {
+      "sheet": "Inputs",
+      "cell": "D53"
+    },
+    "client.amazon.tax_da.2025": {
+      "sheet": "Inputs",
+      "cell": "D54"
+    },
+    "client.amazon.tax_da.2026": {
+      "sheet": "Inputs",
+      "cell": "D55"
+    },
+    "client.amazon.tax_da.2027": {
+      "sheet": "Inputs",
+      "cell": "D56"
+    },
+    "client.amazon.tax_da.2028": {
+      "sheet": "Inputs",
+      "cell": "D57"
+    },
+    "client.amazon.tax_da.2029": {
+      "sheet": "Inputs",
+      "cell": "D58"
+    },
+    "client.amazon.tax_da.2030": {
+      "sheet": "Inputs",
+      "cell": "D59"
+    },
+    "client.amazon.tax_da.2031": {
+      "sheet": "Inputs",
+      "cell": "D60"
+    },
+    "client.amazon.tax_da.2032": {
+      "sheet": "Inputs",
+      "cell": "D61"
+    },
+    "client.amazon.tax_da.2033": {
+      "sheet": "Inputs",
+      "cell": "D62"
+    },
+    "client.amazon.tax_da.2034": {
+      "sheet": "Inputs",
+      "cell": "D63"
+    },
+    "client.amazon.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D64"
+    },
+    "client.amazon.terminal_investment": {
+      "sheet": "Inputs",
+      "cell": "D65"
+    },
+    "client.amazon.terminal_margin": {
+      "sheet": "Inputs",
+      "cell": "D66"
+    },
+    "client.amazon.terminal_tax_da": {
+      "sheet": "Inputs",
+      "cell": "D67"
+    },
+    "client.amazon.wacc": {
+      "sheet": "Inputs",
+      "cell": "D68"
+    },
+    "client.distribution.fee": {
+      "sheet": "Inputs",
+      "cell": "D69"
+    },
+    "client.distribution.fraction": {
+      "sheet": "Inputs",
+      "cell": "D70"
+    },
+    "client.msft.cash_tax": {
+      "sheet": "Inputs",
+      "cell": "D71"
+    },
+    "client.msft.debt_cost": {
+      "sheet": "Inputs",
+      "cell": "D72"
+    },
+    "client.msft.debt_tax_shield": {
+      "sheet": "Inputs",
+      "cell": "D73"
+    },
+    "client.msft.debt_weight": {
+      "sheet": "Inputs",
+      "cell": "D74"
+    },
+    "client.msft.equity_premium": {
+      "sheet": "Inputs",
+      "cell": "D75"
+    },
+    "client.msft.final_beta": {
+      "sheet": "Inputs",
+      "cell": "D76"
+    },
+    "client.msft.final_da": {
+      "sheet": "Inputs",
+      "cell": "D77"
+    },
+    "client.msft.final_investment": {
+      "sheet": "Inputs",
+      "cell": "D78"
+    },
+    "client.msft.final_margin": {
+      "sheet": "Inputs",
+      "cell": "D79"
+    },
+    "client.msft.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D80"
+    },
+    "client.msft.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D81"
+    },
+    "client.msft.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D82"
+    },
+    "client.msft.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D83"
+    },
+    "client.msft.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D84"
+    },
+    "client.msft.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D85"
+    },
+    "client.msft.growth.2032": {
+      "sheet": "Inputs",
+      "cell": "D86"
+    },
+    "client.msft.growth.2033": {
+      "sheet": "Inputs",
+      "cell": "D87"
+    },
+    "client.msft.growth.2034": {
+      "sheet": "Inputs",
+      "cell": "D88"
+    },
+    "client.msft.growth.2035": {
+      "sheet": "Inputs",
+      "cell": "D89"
+    },
+    "client.msft.initial_beta": {
+      "sheet": "Inputs",
+      "cell": "D90"
+    },
+    "client.msft.risk_free": {
+      "sheet": "Inputs",
+      "cell": "D91"
+    },
+    "client.msft.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D92"
+    },
+    "client.msft.terminal_roic": {
+      "sheet": "Inputs",
+      "cell": "D93"
+    },
+    "client.parent.amazon_ownership": {
+      "sheet": "Inputs",
+      "cell": "D94"
+    },
+    "client.parent.cash": {
+      "sheet": "Inputs",
+      "cell": "D95"
+    },
+    "client.parent.debt": {
+      "sheet": "Inputs",
+      "cell": "D96"
+    },
+    "client.parent.issued_shares": {
+      "sheet": "Inputs",
+      "cell": "D97"
+    },
+    "client.parent.msft_ownership": {
+      "sheet": "Inputs",
+      "cell": "D98"
+    },
+    "client.parent.treasury_shares": {
+      "sheet": "Inputs",
+      "cell": "D99"
+    },
+    "facts.amazon.cash": {
+      "sheet": "Inputs",
+      "cell": "D100"
+    },
+    "facts.amazon.debt_current": {
+      "sheet": "Inputs",
+      "cell": "D101"
+    },
+    "facts.amazon.debt_long": {
+      "sheet": "Inputs",
+      "cell": "D102"
+    },
+    "facts.amazon.finance_lease_current": {
+      "sheet": "Inputs",
+      "cell": "D103"
+    },
+    "facts.amazon.finance_lease_long": {
+      "sheet": "Inputs",
+      "cell": "D104"
+    },
+    "facts.amazon.financing_current": {
+      "sheet": "Inputs",
+      "cell": "D105"
+    },
+    "facts.amazon.financing_long": {
+      "sheet": "Inputs",
+      "cell": "D106"
+    },
+    "facts.amazon.revenue": {
+      "sheet": "Inputs",
+      "cell": "D107"
+    },
+    "facts.amazon.securities": {
+      "sheet": "Inputs",
+      "cell": "D108"
+    },
+    "facts.amazon.short_debt": {
+      "sheet": "Inputs",
+      "cell": "D109"
+    },
+    "facts.msft.amortization": {
+      "sheet": "Inputs",
+      "cell": "D110"
+    },
+    "facts.msft.capital_payables": {
+      "sheet": "Inputs",
+      "cell": "D111"
+    },
+    "facts.msft.cash": {
+      "sheet": "Inputs",
+      "cell": "D112"
+    },
+    "facts.msft.cash_ppe": {
+      "sheet": "Inputs",
+      "cell": "D113"
+    },
+    "facts.msft.compensation": {
+      "sheet": "Inputs",
+      "cell": "D114"
+    },
+    "facts.msft.debt_current": {
+      "sheet": "Inputs",
+      "cell": "D115"
+    },
+    "facts.msft.debt_long": {
+      "sheet": "Inputs",
+      "cell": "D116"
+    },
+    "facts.msft.depreciation": {
+      "sheet": "Inputs",
+      "cell": "D117"
+    },
+    "facts.msft.finance_lease_current": {
+      "sheet": "Inputs",
+      "cell": "D118"
+    },
+    "facts.msft.finance_lease_long": {
+      "sheet": "Inputs",
+      "cell": "D119"
+    },
+    "facts.msft.inventory": {
+      "sheet": "Inputs",
+      "cell": "D120"
+    },
+    "facts.msft.new_finance_lease": {
+      "sheet": "Inputs",
+      "cell": "D121"
+    },
+    "facts.msft.operating_lease_current": {
+      "sheet": "Inputs",
+      "cell": "D122"
+    },
+    "facts.msft.other_current_assets": {
+      "sheet": "Inputs",
+      "cell": "D123"
+    },
+    "facts.msft.other_current_liabilities": {
+      "sheet": "Inputs",
+      "cell": "D124"
+    },
+    "facts.msft.other_investments": {
+      "sheet": "Inputs",
+      "cell": "D125"
+    },
+    "facts.msft.payables": {
+      "sheet": "Inputs",
+      "cell": "D126"
+    },
+    "facts.msft.prior_capital_payables": {
+      "sheet": "Inputs",
+      "cell": "D127"
+    },
+    "facts.msft.profit": {
+      "sheet": "Inputs",
+      "cell": "D128"
+    },
+    "facts.msft.receivables": {
+      "sheet": "Inputs",
+      "cell": "D129"
+    },
+    "facts.msft.revenue": {
+      "sheet": "Inputs",
+      "cell": "D130"
+    },
+    "facts.msft.securities": {
+      "sheet": "Inputs",
+      "cell": "D131"
+    },
+    "facts.msft.short_debt": {
+      "sheet": "Inputs",
+      "cell": "D132"
+    },
+    "facts.msft.unearned": {
+      "sheet": "Inputs",
+      "cell": "D133"
+    }
+  }
+}

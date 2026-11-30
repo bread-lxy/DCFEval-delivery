@@ -1,0 +1,134 @@
+﻿input_id,含义,数值,单位,期间或时点,客户条件说明
+client.bridge.core_nci,核心及其余经营范围外部股东权益,1500,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.bridge.h_cash,H超额现金,3000,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.bridge.h_debt,H全部融资债权,12000,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.bridge.h_subsidiary_nci,H合并子公司外部股东权益,300,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.bridge.other_assets,其余非经营权益净值,600,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.bridge.sfs_cash,SFS经营现金分配,2000,EUR million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2026,中央现金费用增长率 FY2026,0,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2027,中央现金费用增长率 FY2027,0.02,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2028,中央现金费用增长率 FY2028,0.02,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2029,中央现金费用增长率 FY2029,0.02,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2030,中央现金费用增长率 FY2030,0.025,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.central.growth.2031,中央现金费用增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.core.tax,核心工业现金税率,0.28,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.core.terminal_growth,核心工业及中央费用稳定增长率,0.025,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.core.wacc,核心工业企业现金流折现率,0.085,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.da,Digital Industries 可加回折旧摊销率,0.018,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2026,Digital Industries 年度化收入增长率 FY2026,0.08,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2027,Digital Industries 年度化收入增长率 FY2027,0.07,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2028,Digital Industries 年度化收入增长率 FY2028,0.06,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2029,Digital Industries 年度化收入增长率 FY2029,0.05,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2030,Digital Industries 年度化收入增长率 FY2030,0.04,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.growth.2031,Digital Industries 年度化收入增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.investment,Digital Industries 经济资本投入率,0.025,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2026,Digital Industries 绝对经营利润率预算 FY2026,-0.05,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2027,Digital Industries 绝对经营利润率预算 FY2027,-0.02,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2028,Digital Industries 绝对经营利润率预算 FY2028,0.06,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2029,Digital Industries 绝对经营利润率预算 FY2029,0.13,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2030,Digital Industries 绝对经营利润率预算 FY2030,0.16,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.margin.2031,Digital Industries 绝对经营利润率预算 FY2031,0.17,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.di.nwc,Digital Industries 非现金经营营运资本率,0.12,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.h.tax,Healthineers现金税率,0.25,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.h.terminal_growth,Healthineers稳定增长率,0.02,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.h.wacc,Healthineers企业现金流折现率,0.08,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.da,Healthineers 可加回折旧摊销率,0.035,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2026,Healthineers 年度化收入增长率 FY2026,0.055,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2027,Healthineers 年度化收入增长率 FY2027,0.05,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2028,Healthineers 年度化收入增长率 FY2028,0.045,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2029,Healthineers 年度化收入增长率 FY2029,0.035,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2030,Healthineers 年度化收入增长率 FY2030,0.025,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.growth.2031,Healthineers 年度化收入增长率 FY2031,0.02,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.investment,Healthineers 经济资本投入率,0.042,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2026,Healthineers 相对正常化基期的利润率增量（百分点） FY2026,0,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2027,Healthineers 相对正常化基期的利润率增量（百分点） FY2027,0.0025,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2028,Healthineers 相对正常化基期的利润率增量（百分点） FY2028,0.005,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2029,Healthineers 相对正常化基期的利润率增量（百分点） FY2029,0.0075,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2030,Healthineers 相对正常化基期的利润率增量（百分点） FY2030,0.01,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.margin.2031,Healthineers 相对正常化基期的利润率增量（百分点） FY2031,0.01,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.healthineers.nwc,Healthineers 非现金经营营运资本率,0.10,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.da,Mobility 可加回折旧摊销率,0.020,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2026,Mobility 年度化收入增长率 FY2026,0.09,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2027,Mobility 年度化收入增长率 FY2027,0.08,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2028,Mobility 年度化收入增长率 FY2028,0.065,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2029,Mobility 年度化收入增长率 FY2029,0.05,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2030,Mobility 年度化收入增长率 FY2030,0.035,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.growth.2031,Mobility 年度化收入增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.investment,Mobility 经济资本投入率,0.028,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2026,Mobility 相对正常化基期的利润率增量（百分点） FY2026,0,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2027,Mobility 相对正常化基期的利润率增量（百分点） FY2027,0.0025,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2028,Mobility 相对正常化基期的利润率增量（百分点） FY2028,0.005,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2029,Mobility 相对正常化基期的利润率增量（百分点） FY2029,0.0075,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2030,Mobility 相对正常化基期的利润率增量（百分点） FY2030,0.01,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.margin.2031,Mobility 相对正常化基期的利润率增量（百分点） FY2031,0.01,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.mobility.nwc,Mobility 非现金经营营运资本率,0.08,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.base_nwc,other_operations 基期营运资本率,0.08,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.base_revenue,其余经营活动基期完整年度收入预算,2400,EUR million,FY2025客户预算口径,客户独立预算；覆盖其余中央经营单位及内部交易消除后的现金范围，排除四工业分部、SFS、Innovation和Governance；不得称为披露收入。
+client.other_operations.cash_tax,other_operations 现金税率,0.28,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2026,other_operations 全年收入增长率 FY2026,0.04,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2027,other_operations 全年收入增长率 FY2027,0.04,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2028,other_operations 全年收入增长率 FY2028,0.035,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2029,other_operations 全年收入增长率 FY2029,0.03,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2030,other_operations 全年收入增长率 FY2030,0.025,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.growth.2031,other_operations 全年收入增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2026,other_operations 经济净资本投入率 FY2026,0.035,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2027,other_operations 经济净资本投入率 FY2027,0.034,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2028,other_operations 经济净资本投入率 FY2028,0.033,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2029,other_operations 经济净资本投入率 FY2029,0.032,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2030,other_operations 经济净资本投入率 FY2030,0.03,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.investment.2031,other_operations 经济净资本投入率 FY2031,0.03,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2026,other_operations 现金经营利润率 FY2026,0.12,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2027,other_operations 现金经营利润率 FY2027,0.125,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2028,other_operations 现金经营利润率 FY2028,0.13,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2029,other_operations 现金经营利润率 FY2029,0.13,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2030,other_operations 现金经营利润率 FY2030,0.13,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.margin.2031,other_operations 现金经营利润率 FY2031,0.13,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2026,other_operations 非现金经营营运资本率 FY2026,0.08,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2027,other_operations 非现金经营营运资本率 FY2027,0.08,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2028,other_operations 非现金经营营运资本率 FY2028,0.08,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2029,other_operations 非现金经营营运资本率 FY2029,0.08,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2030,other_operations 非现金经营营运资本率 FY2030,0.08,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.nwc.2031,other_operations 非现金经营营运资本率 FY2031,0.08,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2026,other_operations 税务折旧率 FY2026,0.02,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2027,other_operations 税务折旧率 FY2027,0.02,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2028,other_operations 税务折旧率 FY2028,0.02,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2029,other_operations 税务折旧率 FY2029,0.02,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2030,other_operations 税务折旧率 FY2030,0.02,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.tax_da.2031,other_operations 税务折旧率 FY2031,0.02,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.terminal_growth,other_operations 稳定增长率,0.025,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.terminal_investment,other_operations 稳定期经济投入率,0.03,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.terminal_margin,other_operations 稳定期现金利润率,0.13,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.terminal_tax_da,other_operations 稳定期税务折旧率,0.02,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.other_operations.wacc,other_operations 企业现金流折现率,0.085,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.full_ownership,核心及其余经营活动母公司持股比例,1,fraction,客户条件：估值日及相关预测期,固定结构条件：保持100%，用于母公司集中承担相关融资债权；不作为独立变化参数。
+client.parent.sfs_ownership,SFS母公司持股比例,1,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2026,SFS所需权益增长率 FY2026,0.05,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2027,SFS所需权益增长率 FY2027,0.05,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2028,SFS所需权益增长率 FY2028,0.04,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2029,SFS所需权益增长率 FY2029,0.035,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2030,SFS所需权益增长率 FY2030,0.03,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.capital_growth.2031,SFS所需权益增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.cost_of_equity,SFS股权现金流折现率,0.105,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2026,SFS相对基期税后资本收益率的增量 FY2026,0.01,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2027,SFS相对基期税后资本收益率的增量 FY2027,0.02,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2028,SFS相对基期税后资本收益率的增量 FY2028,0.025,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2029,SFS相对基期税后资本收益率的增量 FY2029,0.03,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2030,SFS相对基期税后资本收益率的增量 FY2030,0.035,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.return_increment.2031,SFS相对基期税后资本收益率的增量 FY2031,0.04,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.tax,SFS正常化基期现金税率,0.25,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.sfs.terminal_growth,SFS稳定期资本和利润增长率,0.025,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.da,Smart Infrastructure 可加回折旧摊销率,0.016,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2026,Smart Infrastructure 年度化收入增长率 FY2026,0.07,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2027,Smart Infrastructure 年度化收入增长率 FY2027,0.065,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2028,Smart Infrastructure 年度化收入增长率 FY2028,0.055,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2029,Smart Infrastructure 年度化收入增长率 FY2029,0.045,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2030,Smart Infrastructure 年度化收入增长率 FY2030,0.035,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.growth.2031,Smart Infrastructure 年度化收入增长率 FY2031,0.025,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.investment,Smart Infrastructure 经济资本投入率,0.023,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2026,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2026,0,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2027,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2027,0.0025,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2028,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2028,0.005,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2029,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2029,0.0075,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2030,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2030,0.01,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.margin.2031,Smart Infrastructure 相对正常化基期的利润率增量（百分点） FY2031,0.01,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.si.nwc,Smart Infrastructure 非现金经营营运资本率,0.10,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。

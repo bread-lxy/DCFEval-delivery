@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+**/env/
+**/uv_cache/
+
+# Local credentials and editor files.
+.env
+.env.*
+auth.json
+credentials.json
+*.pem
+*.key
+
+# Generated task builds and temporary outputs.
+generated/
+build/
+outputs/
+tmp/
+*.log
+*.zip
+
+# Local Git metadata backups.
+.git.pre-separation-*/

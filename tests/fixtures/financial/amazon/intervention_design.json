@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "split": "development",
+  "independent_company_tasks": 1,
+  "status": "fixed_before_candidate_execution",
+  "meaning": "Hypothetical input checks of the submitted updated model; overrides are not revised claims about Amazon disclosures. Each check is part of one task.",
+  "protected_sheet": "Prior",
+  "task_documents_sha256": {
+    "assumptions.json": "262371d39ed7f22b99dfc1c757634c84dff0a236df3958b959c9abe1466adc36",
+    "financial_contract.md": "4eb3edb74d6af35a7cee4d40d1929ad6481091ecfefa7bd16af70a2b8e8b539f",
+    "client_brief.md": "5105017f8fb5f6f9e0f10dc436613aef9e5e2865341e0e95ac7a8c963b57153d",
+    "delivery_interface.md": "a4a9af8cb6742907f9af216f2a728609ba7531b0221682228797f7286a700087",
+    "interface_fields.json": "5381888973b6d0f9a1cab8996c93dbb4cd1a13f07462a71d28b38dce22561dd9"
+  },
+  "tolerances": {
+    "USD million": [
+      "1e-6",
+      "1e-8"
+    ],
+    "USD per share": [
+      "1e-8",
+      "1e-8"
+    ],
+    "decimal fraction": [
+      "1e-10",
+      "1e-10"
+    ],
+    "years": [
+      "1e-10",
+      "1e-10"
+    ],
+    "individual shares": [
+      "0",
+      "0"
+    ]
+  },
+  "unknown_state_review": "Every unavailable output, including #N/A or #NUM!, requires a separate check of its financial reason. A matching spreadsheet error is not sufficient to certify the full task.",
+  "checks": [
+    {
+      "id": "C00",
+      "mechanism": "updated_baseline",
+      "input_overrides": {},
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C01",
+      "mechanism": "unchanged_native_recalculation",
+      "input_overrides": {},
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C02",
+      "mechanism": "annual_revenue_anchor",
+      "input_overrides": {
+        "facts.revenue_fy2024": "644338.59"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C03",
+      "mechanism": "additional_excess_cash",
+      "input_overrides": {
+        "facts.cash": "79779"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C04",
+      "mechanism": "additional_short_term_borrowing",
+      "input_overrides": {
+        "facts.short_term_borrowings": "1151"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C05",
+      "mechanism": "additional_outstanding_shares",
+      "input_overrides": {
+        "facts.shares": "10598729352"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C06",
+      "mechanism": "higher_discount_rate",
+      "input_overrides": {
+        "parameters.wacc": "0.10"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C07",
+      "mechanism": "lower_terminal_growth",
+      "input_overrides": {
+        "parameters.terminal_growth": "0.025"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C08",
+      "mechanism": "lower_cash_tax_rate",
+      "input_overrides": {
+        "parameters.cash_tax_rate": "0.20"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C09",
+      "mechanism": "first_year_cash_operating_margin",
+      "input_overrides": {
+        "parameters.cash_operating_margin.FY2025": "0.19"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C10",
+      "mechanism": "leap_year_revenue_growth",
+      "input_overrides": {
+        "parameters.revenue_growth.FY2028": "0.095"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C11",
+      "mechanism": "normalised_working_capital_policy",
+      "input_overrides": {
+        "parameters.base_working_capital_ratio": "-0.03",
+        "parameters.terminal_working_capital_ratio": "-0.03",
+        "parameters.working_capital_ratio.FY2025": "-0.03",
+        "parameters.working_capital_ratio.FY2026": "-0.03",
+        "parameters.working_capital_ratio.FY2027": "-0.03",
+        "parameters.working_capital_ratio.FY2028": "-0.03",
+        "parameters.working_capital_ratio.FY2029": "-0.03",
+        "parameters.working_capital_ratio.FY2030": "-0.03",
+        "parameters.working_capital_ratio.FY2031": "-0.03",
+        "parameters.working_capital_ratio.FY2032": "-0.03",
+        "parameters.working_capital_ratio.FY2033": "-0.03",
+        "parameters.working_capital_ratio.FY2034": "-0.03"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C12",
+      "mechanism": "last_forecast_capital_investment",
+      "input_overrides": {
+        "parameters.net_economic_investment_ratio.FY2034": "0.10"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C13",
+      "mechanism": "independent_tax_depreciation",
+      "input_overrides": {
+        "parameters.tax_depreciation_ratio.FY2026": "0.06"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C14",
+      "mechanism": "first_year_capital_investment",
+      "input_overrides": {
+        "parameters.net_economic_investment_ratio.FY2025": "0.15"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C15",
+      "mechanism": "historical_book_amount_cash_independence",
+      "input_overrides": {
+        "facts.ppe_depreciation_fy2024": "64134"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C16",
+      "mechanism": "superseded_revenue_assumption",
+      "input_overrides": {
+        "parameters.old_q4_revenue_growth": "0.15"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C17",
+      "mechanism": "existing_awards_net_claim",
+      "input_overrides": {
+        "parameters.existing_awards_net_claim": "19000"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    },
+    {
+      "id": "C18",
+      "mechanism": "undefined_perpetuity",
+      "input_overrides": {
+        "parameters.terminal_growth": "0.09"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy",
+        "terminal.value",
+        "terminal.present_value",
+        "valuation.enterprise_value",
+        "valuation.equity_value",
+        "valuation.price_per_share"
+      ]
+    },
+    {
+      "id": "C19",
+      "mechanism": "unapproved_legacy_book_ratio",
+      "input_overrides": {
+        "parameters.old_ppe_depreciation_ratio": "0.06"
+      },
+      "unavailable_outputs": [
+        "forecast.FY2025.annual_ppe_depreciation",
+        "forecast.FY2025.annual_operating_profit_proxy",
+        "forecast.FY2026.annual_ppe_depreciation",
+        "forecast.FY2026.annual_operating_profit_proxy",
+        "forecast.FY2027.annual_ppe_depreciation",
+        "forecast.FY2027.annual_operating_profit_proxy",
+        "forecast.FY2028.annual_ppe_depreciation",
+        "forecast.FY2028.annual_operating_profit_proxy",
+        "forecast.FY2029.annual_ppe_depreciation",
+        "forecast.FY2029.annual_operating_profit_proxy",
+        "forecast.FY2030.annual_ppe_depreciation",
+        "forecast.FY2030.annual_operating_profit_proxy",
+        "forecast.FY2031.annual_ppe_depreciation",
+        "forecast.FY2031.annual_operating_profit_proxy",
+        "forecast.FY2032.annual_ppe_depreciation",
+        "forecast.FY2032.annual_operating_profit_proxy",
+        "forecast.FY2033.annual_ppe_depreciation",
+        "forecast.FY2033.annual_operating_profit_proxy",
+        "forecast.FY2034.annual_ppe_depreciation",
+        "forecast.FY2034.annual_operating_profit_proxy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "DocumentList": [
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "ORIG",
+        "FilingDocumentId": 19385872,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "HTML",
+        "FilingDocumentId": 19385873,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/34f78d74-ad95-4463-a7d3-ef06ccf71e3a.html"
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "CONVPDF",
+        "FilingDocumentId": 19385875,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf"
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "CONVTEXT",
+        "FilingDocumentId": 19385876,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "XBRL",
+        "FilingDocumentId": 19385877,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/4488ca8b-478d-4fc8-af9b-873aaee88e83.zip"
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "XBRL_HTML",
+        "FilingDocumentId": 19385878,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/03ade3d0-6805-4d85-9580-5f1ac303b66b.html"
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "REDLINE",
+        "FilingDocumentId": 19385879,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1730455623653-0500)/",
+        "DocumentType": "XLS",
+        "FilingDocumentId": 19385880,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c49a8b39-e758-4d58-929b-a3baf894687a.xls"
+      }
+    ],
+    "EdgarFilingId": 11311341,
+    "FilingAgentId": 7235,
+    "FilingAgentName": "AMAZON COM INC",
+    "FilingDate": "11/01/2024 00:00:00",
+    "FilingDescription": "Quarterly Report",
+    "FilingId": 17932905,
+    "FilingTypeId": 13,
+    "FilingTypeMnemonic": "10-Q",
+    "LinkToDetailPage": "/sec-filings/sec-filings-details/default.aspx?FilingId=17932905",
+    "ReceivedDate": "11/01/2024 05:03:12",
+    "ReportPersonId": null,
+    "ReportPersonName": null,
+    "StockExchange": "CIK",
+    "StockSymbol": "0001018724"
+  },
+  {
+    "DocumentList": [
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "ORIG",
+        "FilingDocumentId": 18184035,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "HTML",
+        "FilingDocumentId": 18184036,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/5b4946f4-4f6a-43d0-b147-21354504b9a8.html"
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "CONVPDF",
+        "FilingDocumentId": 18184038,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf"
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "CONVTEXT",
+        "FilingDocumentId": 18184039,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "XBRL",
+        "FilingDocumentId": 18184040,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/416c9961-7556-4b5e-a88d-f7b0f430f5cf.zip"
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "XBRL_HTML",
+        "FilingDocumentId": 18184041,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/97706586-53f4-4ede-889d-4d82777e75c4.html"
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "REDLINE",
+        "FilingDocumentId": 18184042,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1706872086347-0600)/",
+        "DocumentType": "XLS",
+        "FilingDocumentId": 18184043,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/604bb269-386b-4399-a838-94034106618c.xls"
+      }
+    ],
+    "EdgarFilingId": 10423054,
+    "FilingAgentId": 7235,
+    "FilingAgentName": "AMAZON COM INC",
+    "FilingDate": "02/02/2024 00:00:00",
+    "FilingDescription": "Annual Report",
+    "FilingId": 17229449,
+    "FilingTypeId": 7,
+    "FilingTypeMnemonic": "10-K",
+    "LinkToDetailPage": "/sec-filings/sec-filings-details/default.aspx?FilingId=17229449",
+    "ReceivedDate": "02/02/2024 05:04:36",
+    "ReportPersonId": null,
+    "ReportPersonName": null,
+    "StockExchange": "CIK",
+    "StockSymbol": "0001018724"
+  },
+  {
+    "DocumentList": [
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "ORIG",
+        "FilingDocumentId": 19771082,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "HTML",
+        "FilingDocumentId": 19771083,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/4f88cf1a-8b15-4f75-95a6-ddaee4bc9e5d.html"
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "CONVPDF",
+        "FilingDocumentId": 19771085,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf"
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "CONVTEXT",
+        "FilingDocumentId": 19771086,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "XBRL",
+        "FilingDocumentId": 19771087,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/13e55b15-9e39-4e24-b2d2-eea3acc7675f.zip"
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "XBRL_HTML",
+        "FilingDocumentId": 19771088,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/6ea14a4b-6aa9-4f89-af32-e949f60f44f0.html"
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "REDLINE",
+        "FilingDocumentId": 19771089,
+        "Url": ""
+      },
+      {
+        "CreateDate": "/Date(1738926139333-0600)/",
+        "DocumentType": "XLS",
+        "FilingDocumentId": 19771090,
+        "Url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/439172d1-252b-4148-aff4-f4ae30962490.xls"
+      }
+    ],
+    "EdgarFilingId": 11376060,
+    "FilingAgentId": 7235,
+    "FilingAgentName": "AMAZON COM INC",
+    "FilingDate": "02/07/2025 00:00:00",
+    "FilingDescription": "Annual Report",
+    "FilingId": 18165478,
+    "FilingTypeId": 7,
+    "FilingTypeMnemonic": "10-K",
+    "LinkToDetailPage": "/sec-filings/sec-filings-details/default.aspx?FilingId=18165478",
+    "ReceivedDate": "02/07/2025 05:01:10",
+    "ReportPersonId": null,
+    "ReportPersonName": null,
+    "StockExchange": "CIK",
+    "StockSymbol": "0001018724"
+  }
+]

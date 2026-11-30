@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "source_id": "msft_ar2025",
+      "title": "Microsoft 2025 Annual Report",
+      "requested_url": "https://www.microsoft.com/investor/reports/ar25/",
+      "retrieved_utc": "2026-11-26T15:03:14.194683+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.microsoft.com/investor/reports/ar25/",
+      "content_type": "text/html",
+      "status": "saved",
+      "local_path": "sources/msft_ar2025.html",
+      "bytes": 601259,
+      "sha256": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca"
+    },
+    {
+      "source_id": "msft_ar2024",
+      "title": "Microsoft 2024 Annual Report",
+      "requested_url": "https://www.microsoft.com/investor/reports/ar24/",
+      "retrieved_utc": "2026-11-26T15:03:14.194683+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.microsoft.com/investor/reports/ar24/",
+      "content_type": "text/html",
+      "status": "saved",
+      "local_path": "sources/msft_ar2024.html",
+      "bytes": 486883,
+      "sha256": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065"
+    },
+    {
+      "source_id": "msft_2025_10k_pdf",
+      "title": "Microsoft Form 10-K, filed July 30 2025",
+      "requested_url": "https://microsoft.gcs-web.com/static-files/9640e86d-a99f-4502-934d-1d3c883fa786",
+      "retrieved_utc": "2026-11-26T15:03:14.196188+00:00",
+      "http_status": 403,
+      "resolved_url": "https://microsoft.gcs-web.com/static-files/9640e86d-a99f-4502-934d-1d3c883fa786",
+      "content_type": "text/html",
+      "status": "not_saved",
+      "error_type": "HTTPError",
+      "error": "403 Client Error: Forbidden for url: https://microsoft.gcs-web.com/static-files/9640e86d-a99f-4502-934d-1d3c883fa786"
+    },
+    {
+      "source_id": "sec_2025_filing_index",
+      "title": "EDGAR filing index, accession 0000950170-25-100235",
+      "requested_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm",
+      "retrieved_utc": "2026-11-26T15:03:14.196188+00:00",
+      "http_status": 403,
+      "resolved_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm",
+      "content_type": "text/html",
+      "status": "not_saved",
+      "error_type": "HTTPError",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm"
+    },
+    {
+      "source_id": "msft_2025_10k_docx",
+      "title": "Microsoft 2025 Form 10-K, company download",
+      "requested_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY25q4_10K",
+      "retrieved_utc": "2026-11-26T15:04:50.845571+00:00",
+      "http_status": 200,
+      "resolved_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/MSFT_FY25q4_10K",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "status": "saved",
+      "local_path": "sources/msft_fy2025_10k.docx",
+      "bytes": 1239623,
+      "sha256": "777ed663455c01710aaf9235a74ad5044cc0ade639baeb9bda20889e0994b22f"
+    },
+    {
+      "source_id": "msft_ar2025_download_center",
+      "title": "Microsoft 2025 Annual Report Download Center",
+      "requested_url": "https://www.microsoft.com/investor/reports/ar25/download-center/index.html",
+      "retrieved_utc": "2026-11-26T15:05:04.370352+00:00",
+      "http_status": 200,
+      "resolved_url": "https://www.microsoft.com/investor/reports/ar25/download-center/index.html",
+      "content_type": "text/html",
+      "status": "saved",
+      "local_path": "sources/msft_ar2025_download_center.html",
+      "bytes": 9514,
+      "sha256": "cc1d1ee107fc28c2342fa5322a998c777c3c518b1a482c49c1a2244db967656a"
+    }
+  ],
+  "distribution_status": "Company documents retained locally for verification; no explicit open redistribution license identified in the inspected materials."
+}

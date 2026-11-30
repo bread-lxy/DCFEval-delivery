@@ -1,0 +1,43 @@
+﻿input_id,含义,数值,单位,期间或时点,客户条件说明
+client.roblox.base_nwc_ratio,Roblox全部经营范围 估值日经营营运资本占基准收入的比例,-0.36,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y1,Roblox全部经营范围 2027-03-31年度 现金经营利润率,-0.12,fraction,完整年度截至2027-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y2,Roblox全部经营范围 2028-03-31年度 现金经营利润率,-0.06,fraction,完整年度截至2028-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y3,Roblox全部经营范围 2029-03-31年度 现金经营利润率,0.02,fraction,完整年度截至2029-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y4,Roblox全部经营范围 2030-03-31年度 现金经营利润率,0.09,fraction,完整年度截至2030-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y5,Roblox全部经营范围 2031-03-31年度 现金经营利润率,0.14,fraction,完整年度截至2031-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_margin.Y6,Roblox全部经营范围 2032-03-31年度 现金经营利润率,0.18,fraction,完整年度截至2032-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.cash_tax_rate,Roblox全部经营范围 单一税池现金税率,0.21,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.discount_rate,Roblox全部经营范围 经营现金及税款节省共同折现率,0.10,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.existing_awards,估值日前服务对应的未结算员工权益奖励结算价值,850,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y1,Roblox全部经营范围 2027-03-31年度 经济净资本投入率,0.11,fraction,完整年度截至2027-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y2,Roblox全部经营范围 2028-03-31年度 经济净资本投入率,0.105,fraction,完整年度截至2028-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y3,Roblox全部经营范围 2029-03-31年度 经济净资本投入率,0.10,fraction,完整年度截至2029-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y4,Roblox全部经营范围 2030-03-31年度 经济净资本投入率,0.09,fraction,完整年度截至2030-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y5,Roblox全部经营范围 2031-03-31年度 经济净资本投入率,0.08,fraction,完整年度截至2031-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.investment_ratio.Y6,Roblox全部经营范围 2032-03-31年度 经济净资本投入率,0.075,fraction,完整年度截至2032-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.max_offset_fraction,Roblox全部经营范围 正税务所得的最大亏损抵扣比例,0.80,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y1,Roblox全部经营范围 2027-03-31年度 非现金经营营运资本率,-0.36,fraction,完整年度截至2027-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y2,Roblox全部经营范围 2028-03-31年度 非现金经营营运资本率,-0.35,fraction,完整年度截至2028-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y3,Roblox全部经营范围 2029-03-31年度 非现金经营营运资本率,-0.34,fraction,完整年度截至2029-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y4,Roblox全部经营范围 2030-03-31年度 非现金经营营运资本率,-0.33,fraction,完整年度截至2030-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y5,Roblox全部经营范围 2031-03-31年度 非现金经营营运资本率,-0.32,fraction,完整年度截至2031-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.nwc_ratio.Y6,Roblox全部经营范围 2032-03-31年度 非现金经营营运资本率,-0.32,fraction,完整年度截至2032-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.operating_cash,需要保留的经营现金,300,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.outside_equity,合并子公司外部股东权益结算价值,40,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.ownership,本委托全部经营范围归入母公司价值,1,fraction,客户条件：估值日及相关预测期,固定结构条件：100%；合并范围内其他股东的权益按指定债权桥单独扣除。
+client.roblox.revenue_growth.Y1,Roblox全部经营范围 2027-03-31年度 完整年度收入增长率,0.22,fraction,完整年度截至2027-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.revenue_growth.Y2,Roblox全部经营范围 2028-03-31年度 完整年度收入增长率,0.20,fraction,完整年度截至2028-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.revenue_growth.Y3,Roblox全部经营范围 2029-03-31年度 完整年度收入增长率,0.17,fraction,完整年度截至2029-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.revenue_growth.Y4,Roblox全部经营范围 2030-03-31年度 完整年度收入增长率,0.14,fraction,完整年度截至2030-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.revenue_growth.Y5,Roblox全部经营范围 2031-03-31年度 完整年度收入增长率,0.10,fraction,完整年度截至2031-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.revenue_growth.Y6,Roblox全部经营范围 2032-03-31年度 完整年度收入增长率,0.07,fraction,完整年度截至2032-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y1,Roblox全部经营范围 2027-03-31年度 税务折旧摊销率,0.06,fraction,完整年度截至2027-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y2,Roblox全部经营范围 2028-03-31年度 税务折旧摊销率,0.06,fraction,完整年度截至2028-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y3,Roblox全部经营范围 2029-03-31年度 税务折旧摊销率,0.055,fraction,完整年度截至2029-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y4,Roblox全部经营范围 2030-03-31年度 税务折旧摊销率,0.05,fraction,完整年度截至2030-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y5,Roblox全部经营范围 2031-03-31年度 税务折旧摊销率,0.045,fraction,完整年度截至2031-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.tax_depreciation_ratio.Y6,Roblox全部经营范围 2032-03-31年度 税务折旧摊销率,0.04,fraction,完整年度截至2032-03-31,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.terminal_cash_margin,Roblox全部经营范围 稳定期现金经营利润率,0.18,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.terminal_growth,Roblox全部经营范围 长期增长率,0.03,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.terminal_investment_ratio,Roblox全部经营范围 稳定期经济净资本投入率,0.075,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.roblox.terminal_tax_depreciation_ratio,Roblox全部经营范围 稳定期税务折旧摊销率,0.04,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。

@@ -1,0 +1,317 @@
+{
+  "checked_utc": "2026-11-28T03:15:15.519476+00:00",
+  "family": "roblox_fy2025",
+  "all_checks_passed": true,
+  "fact_count": 34,
+  "runtime": {
+    "python": "3.12.7",
+    "pydantic": "2.12.5",
+    "jsonschema": "4.23.0",
+    "pytest": "7.4.4"
+  },
+  "focused_tests": {
+    "command": "python -B -m pytest tests/test_source_packets.py tests/test_source_catalog.py -q -p no:cacheprovider",
+    "passed": 40,
+    "exit_code": 0
+  },
+  "facts_sha256": "4882cfee17eacf1890be1f10b7fa177c40d8aeb4d6cb77e10058237e355178e0",
+  "source_manifest_sha256": "acf868c58f51b86f46cf5d0d39a6ec30df86f467a6cee023d7b5818059ccced4",
+  "publication_date": "2026-02-11",
+  "source_sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+  "local_original_path": "D:\\DCFEval-local-artifacts\\kimi-dcf-20261127\\difficulty_sources\\roblox_tax_loss\\20261128T_sources\\issuer_2025_10k.pdf",
+  "local_sources_is_junction": true,
+  "restoration": {
+    "method": "scripts/restore_source_packets.py; actual private Release download into an initially PDF-free D-directory; selected PDF only",
+    "release_url": "https://github.com/bread-lxy/DCFEval/releases/tag/evidence-roblox-source-20261128",
+    "recovered_path": "D:\\DCFEval-local-artifacts\\kimi-dcf-20261127\\difficulty_sources\\source_packet_restore_check_20261128\\cases\\source_packets\\roblox_fy2025\\sources\\issuer_2025_10k.pdf",
+    "original_sha256_matches": true,
+    "first_cli_exit_code": 0,
+    "first_status": "restored",
+    "second_cli_exit_code": 0,
+    "second_status": "already_verified",
+    "no_unselected_archive_members_written": true
+  },
+  "fields": [
+    {
+      "fact_id": "rblx.fy2025.revenue",
+      "value": "4890.551000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.operating_loss",
+      "value": "-1232.342000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.operating_cash_flow",
+      "value": "1796.358000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.depreciation_amortization",
+      "value": "225.820000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.stock_compensation",
+      "value": "1129.004000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.ppe_cash_acquisition",
+      "value": "-440.978000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.intangible_cash_purchases",
+      "value": "-2.500000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.ppe_non_cash_additions_disclosure",
+      "value": "16.460000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.equipment_construction_prepayments",
+      "value": "168.914000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.deferred_revenue_cash_flow_change",
+      "value": "1935.318000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.cash_equivalents",
+      "value": "1205.319000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.short_term_investments",
+      "value": "1849.823000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.long_term_investments",
+      "value": "2492.593000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.long_term_debt_net",
+      "value": "993.098000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.notes_2030_principal",
+      "value": "1000.000000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.short_term_debt",
+      "value": "14.700000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.notes_2030_accrued_interest",
+      "value": "6.458000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.lease_liabilities_current",
+      "value": "151.550000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.lease_liabilities_noncurrent",
+      "value": "643.356000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.noncontrolling_interest_book",
+      "value": "-19.504000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.class_a_shares_outstanding",
+      "value": "661289000",
+      "unit": "shares",
+      "input_display_step": "1000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.class_b_shares_outstanding",
+      "value": "47070000",
+      "unit": "shares",
+      "input_display_step": "1000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.total_shares_outstanding",
+      "value": "708359000",
+      "unit": "shares",
+      "input_display_step": "1000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.net_cash_income_tax",
+      "value": "3.118000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.current_income_tax_provision",
+      "value": "4.933000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.income_tax_provision_total",
+      "value": "3.593000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.domestic_pretax_loss",
+      "value": "-1068.357000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.foreign_pretax_income",
+      "value": "0.332000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.nol_federal_indefinite",
+      "value": "3241.5000000",
+      "unit": "USD million",
+      "input_display_step": "0.100000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.nol_federal_expiring",
+      "value": "32.8000000",
+      "unit": "USD million",
+      "input_display_step": "0.100000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.nol_state",
+      "value": "1717.7000000",
+      "unit": "USD million",
+      "input_display_step": "0.100000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.nol_foreign",
+      "value": "61.9000000",
+      "unit": "USD million",
+      "input_display_step": "0.100000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.nol_deferred_tax_asset",
+      "value": "800.321000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "rblx.fy2025.deferred_compensation_plan_mutual_funds",
+      "value": "3.887000",
+      "unit": "USD million",
+      "input_display_step": "0.001000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    }
+  ],
+  "new_model_calls": 0,
+  "new_native_workbook_calculations": 0,
+  "git_operations": "no commits or uploads",
+  "independent_code_review": {
+    "reviewer": "separate AI subagent source_adapter_review",
+    "finding": "One file-symlink policy mismatch between restorer and catalog; fixed in restorer without changing source inputs.",
+    "scope": "Strict validation, units/precision/dates,50 public notes/locators, legacy branches, archive hash/member/path handling",
+    "regression_test_passed": true
+  }
+}

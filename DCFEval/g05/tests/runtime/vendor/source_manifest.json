@@ -1,0 +1,8 @@
+{
+  "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/ca-certificates/ca-certificates_20240203_all.deb",
+  "resolved_url": "https://archive.ubuntu.com/ubuntu/pool/main/c/ca-certificates/ca-certificates_20240203_all.deb",
+  "retrieved_utc": "2026-11-27T09:45:32.133713+00:00",
+  "sha256": "641de77d8f142cfd62a1a6f964ba67b20754d3337c480efb529d086075a06c9a",
+  "bytes": 159378,
+  "purpose": "Public Ubuntu CA package for HTTPS snapshot bootstrap; apt later installs the declared package normally."
+}

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "inputs": {
+    "x": {
+      "sheet": "Inputs",
+      "cell": "B2"
+    },
+    "y": {
+      "sheet": "Inputs",
+      "cell": "B3"
+    }
+  }
+}

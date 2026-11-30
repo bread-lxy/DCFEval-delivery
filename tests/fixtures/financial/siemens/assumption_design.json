@@ -1,0 +1,190 @@
+{
+  "document_type": "客户条件假设表",
+  "case_name": "Siemens FY2025 分业务估值与 Healthineers 股权分配",
+  "valuation_date": "2025-12-04",
+  "information_cutoff_date": "2025-12-04",
+  "units": {
+    "currency": "EUR",
+    "monetary_values": "EUR million",
+    "shares": "individual shares",
+    "rates": "decimal fractions",
+    "per_share_value": "EUR per share"
+  },
+  "provenance_policy": {
+    "historical_anchors": "下列历史字段均从随附原始文件提取。字段说明和来源定位不构成新的历史金额。",
+    "author_conditions": "本文件中预测参数、分配金额、价值估计和日期沿用政策均为作者给定的分析条件；不得称为 Siemens 披露或管理层预测。",
+    "reported_precision": "保留报告单位和舍入精度。来源值保持原样，计算中不提前舍入。",
+    "interpretation": "金融范围与条件优先于特定工作表安排；允许产生相同经济结果的等价计算。"
+  },
+  "source_documents": [
+    {
+      "filename": "siemens_2025_cfs.pdf",
+      "title": "Siemens FY2025 Consolidated Financial Statements",
+      "url": "https://assets.ctfassets.net/17si5cpawjzf/2oGG6KsNz8dVPLHJsqeHoN/c8297337d92d62c5206e3c3144c6f9eb/consolidated_financial_statement.pdf"
+    },
+    {
+      "filename": "siemens_2025_management.pdf",
+      "title": "Siemens FY2025 Combined Management Report",
+      "url": "https://assets.ctfassets.net/17si5cpawjzf/7fsL7b4fVwzepgl02GEs8m/cc249e081d481e962a3d3da2c5911980/combined_management_report.pdf"
+    }
+  ],
+  "historical_anchors": {
+    "industrial_segments": {
+      "period": "FY2025",
+      "segments": ["Digital Industries", "Smart Infrastructure", "Mobility", "Siemens Healthineers"],
+      "fields": ["external revenue", "Profit"],
+      "source": "CFS Note 29，PDF 第42页，印刷第40页"
+    },
+    "si_disposal_gain": {
+      "field": "中国 wiring accessories 业务出售税前收益",
+      "source": "CFS Note 3，PDF 第15页；Management §3.3，PDF 第11页确认收益进入 SI Profit"
+    },
+    "central_costs": {
+      "fields": ["Innovation FY2025 expense", "Governance FY2025 expense"],
+      "source": "CFS Note 29，PDF 第44页；Management §3.7，PDF 第14页"
+    },
+    "sfs": {
+      "fields": ["FY2025 SFS Profit / EBT", "FY2025 印度权益投资处置税前收益", "2025-09-30 allocated equity", "2025-09-30 SFS debt"],
+      "source": "CFS Note 29 PDF第42页、Note 4 PDF第15页、Note 20 PDF第29页"
+    },
+    "balance_sheet": {
+      "fields": ["short-term debt and current maturities", "long-term debt", "cash and cash equivalents", "provisions for pensions and similar obligations"],
+      "date": "2025-09-30",
+      "source": "CFS 资产负债表 PDF第6页；Note 20 PDF第29页"
+    },
+    "other_claims_and_assets": {
+      "fields": ["credit guarantees in Industrial net debt reconciliation", "current tradable interest-bearing debt instruments", "Siemens Energy investment carrying amount"],
+      "date": "2025-09-30",
+      "source": "CFS Note 20 PDF第29页；Note 14 PDF第21页"
+    },
+    "ownership_and_shares": {
+      "fields": ["Siemens Healthineers stake at 2025-11-12 announcement", "Siemens AG issued shares at 2025-09-30", "Siemens AG treasury shares at 2025-09-30"],
+      "source": "CFS Note 34 PDF第46页；Note 19 PDF第28页"
+    }
+  },
+  "forecast_timing": {
+    "period_ids": ["FY2026", "FY2027", "FY2028", "FY2029", "FY2030", "FY2031"],
+    "period_labels": ["FY2026 remaining period", "FY2027", "FY2028", "FY2029", "FY2030", "FY2031"],
+    "cash_flow_dates": ["2026-09-30", "2027-09-30", "2028-09-30", "2029-09-30", "2030-09-30", "2031-09-30"],
+    "first_period_factor": "2025-12-04至2026-09-30的实际日数除以365；起始日不计入，截止日计入",
+    "subsequent_period_factor": "FY2027至FY2031各完整财年的期间系数均为1",
+    "discounting": "以估值日至各付款日的实际日数/365作为固定年折现率的指数；各期现金流在期末支付",
+    "starting_run_rate": "FY2025 全年收入和按本表正常化的利润用作估值日起始年度化经营规模，不声称等于 FY2026 已实现收入或利润",
+    "revenue_growth": "各期末年度化收入等于上期末年度化收入乘以1加当期增长率乘期间系数。三项工业业务和 H 分别滚动。",
+    "operating_flows": "当期利润、折旧摊销加回、资本投入及中央经营费用，均以当期期末年度化经营规模计算，再乘期间系数。营运资本按期末目标余额与期初余额的差额计量。",
+    "opening_working_capital": "估值日非现金经营净营运资本按各业务起始年度化收入乘本表比例设定；该余额属于作者条件，不代表历史披露。"
+  },
+  "industrial_forecasts": {
+    "profit_definition": "预测经营利润扣除普通折旧及使用权资产折旧，未扣融资利息、所得税及收购形成无形资产的购买价分摊摊销；所有预测现金经营成本已包含于利润率。",
+    "base_margin": "各业务 FY2025 分部 Profit 除以其外部收入；SI 在分子中先剔除中国 wiring accessories 业务税前出售收益。其他 FY2025 利润项目保留。",
+    "margin_schedule": "各期年度化经营利润率等于该业务正常化基期利润率加以下对应期间的增量；增量为相对基期的绝对百分点，不逐年累加。",
+    "digital_industries": {
+      "annual_revenue_growth": [0.08, 0.07, 0.06, 0.05, 0.04, 0.025],
+      "margin_increment": [0.005, 0.01, 0.015, 0.02, 0.02, 0.02],
+      "eligible_da_to_revenue": 0.018,
+      "capital_investment_to_revenue": 0.025,
+      "noncash_nwc_to_revenue": 0.12
+    },
+    "smart_infrastructure": {
+      "annual_revenue_growth": [0.07, 0.065, 0.055, 0.045, 0.035, 0.025],
+      "margin_increment": [0, 0.0025, 0.005, 0.0075, 0.01, 0.01],
+      "eligible_da_to_revenue": 0.016,
+      "capital_investment_to_revenue": 0.023,
+      "noncash_nwc_to_revenue": 0.1
+    },
+    "mobility": {
+      "annual_revenue_growth": [0.09, 0.08, 0.065, 0.05, 0.035, 0.025],
+      "margin_increment": [0, 0.0025, 0.005, 0.0075, 0.01, 0.01],
+      "eligible_da_to_revenue": 0.02,
+      "capital_investment_to_revenue": 0.028,
+      "noncash_nwc_to_revenue": 0.08
+    },
+    "healthineers": {
+      "annual_revenue_growth": [0.055, 0.05, 0.045, 0.035, 0.025, 0.02],
+      "margin_increment": [0, 0.0025, 0.005, 0.0075, 0.01, 0.01],
+      "eligible_da_to_revenue": 0.035,
+      "capital_investment_to_revenue": 0.042,
+      "noncash_nwc_to_revenue": 0.1
+    },
+    "central_operations": {
+      "opening_annual_cash_cost": "FY2025 Innovation 与 Governance 费用绝对金额之和",
+      "annual_cost_growth": [0, 0.02, 0.02, 0.02, 0.025, 0.025],
+      "cash_flow_treatment": "作为工业主体经营利润扣项，全额现金费用，采用与收入相同的增长和期间系数规则；无另行折旧、资本投入或营运资本。",
+      "residual_operating_enterprise_value": 1000,
+      "residual_scope": "其余中央经营单位及相关内部交易消除的整体经营价值，已税后计量；不含融资成本、金融债权、SFS、H、单独加回的非经营投资、养老金或信用担保。该1000为作者给定估计，仅在工业主体经营价值中计入一次。"
+    },
+    "cash_tax": {
+      "core_rate": 0.28,
+      "healthineers_rate": 0.25,
+      "core_tax_base": "DI、SI、Mobility 预测经营利润之和减中央现金费用",
+      "healthineers_tax_base": "H 预测经营利润",
+      "loss_policy": "当期现金经营税为税率乘以正的税基；非正税基税款为零，无亏损结转或跨 core/H 税款抵销。",
+      "amortization_tax_policy": "购买价分摊摊销不产生本任务额外现金税盾；所给现金税率已经包含除此以外的全部税务调整。"
+    },
+    "investment_policy": {
+      "eligible_da": "给定比例对应已经在预测经营利润中扣除的普通折旧与摊销，包含使用权资产折旧，不含购买价分摊摊销或另行减值。",
+      "capital_investment": "给定比例包含维持和增长性固定资产、无形资产及新取得租赁使用权资产的全部经济投入，含非现金租赁新增。无额外并购付款。",
+      "leases": "租赁按融资处理；预测利润含使用权资产折旧而不含租赁利息，既有租赁负债包含在下述债务分配内。",
+      "working_capital": "各业务期末非现金经营净营运资本等于期末年度化收入乘比例；不含现金、融资债务、SFS 融资应收款或税款余额。"
+    },
+    "discount_rates": {"core_wacc": 0.085, "healthineers_wacc": 0.08},
+    "terminal": {
+      "date": "2031-09-30",
+      "core_growth": 0.025,
+      "healthineers_growth": 0.02,
+      "policy": "FY2032 为下一完整标准年度。三项工业业务收入及中央费用按 core_growth 增长，H 收入按 healthineers_growth 增长；各业务利润率保持 FY2031 水平，税率及折旧、资本投入和营运资本比例保持不变。下一年度营运资本增加为下一年度目标余额减 FY2031 期末余额。此后按相同规则永久增长。",
+      "continuation": "终值在2031-09-30按标准年度计算，此后每个期间定义为一年；终值到估值日仍使用 Actual/365。"
+    }
+  },
+  "sfs_forecast": {
+    "opening_required_equity": "采用披露的2025-09-30 SFS allocated equity 作为本条件模型估值日所需权益 K0；不把它重新解释为披露的法定资本或账面权益。",
+    "normalized_base_ebt": "FY2025 SFS Profit 减去 FY2025 印度权益投资税前处置收益，其他项目保留。",
+    "base_cash_tax_rate": 0.25,
+    "base_tax_policy": "正常化利润为正时按给定税率计税，否则税款为零，无亏损结转。",
+    "normalized_base_return": "正常化税后基期利润除以 K0；此值是本条件模型的收益率，不采用报告展示的 ROE。",
+    "after_tax_return_increment": [0.01, 0.02, 0.025, 0.03, 0.035, 0.04],
+    "return_increment_policy": "各期税后收益率等于正常化基期收益率加该期给定增量；增量为相对基期的绝对百分点，不逐年累加。",
+    "required_equity_growth": [0.05, 0.05, 0.04, 0.035, 0.03, 0.025],
+    "equity_rollforward": "FY2026首段期初即估值日2025-12-04，期初所需权益为上述估值日K0。各期所需权益增加为当期期初所需权益乘当期资本增长率乘期间系数；增加额于期末投入，期末权益为期初权益加该增加额，下期期初权益等于本期期末权益。",
+    "profit_basis": "当期归属税后利润为期初所需权益乘当期税后收益率乘期间系数。融资成本、信用损失及税款已经包含于给定税后收益率，不另行调整。",
+    "distribution_policy": "利润扣除所需权益增加后均可向股东分配；负值表示股东同期注资。没有其他权益变动、法定分配限制、汇出限制或额外闲置资本。SFS经营资产扩张和债务融资已经由所需资本及给定收益率条件覆盖。",
+    "ownership_fraction": 1,
+    "cost_of_equity": 0.105,
+    "terminal_growth": 0.025,
+    "terminal_policy": "FY2032 利润使用 FY2031 的税后收益率乘 FY2031 期末所需权益；FY2032 所需权益增加使用 terminal_growth 乘同一期末权益。两者差额为下一完整年度可分配现金流；此后收益率保持不变，所需权益和利润均按 terminal_growth 增长。终值按标准年度在2031-09-30计算，并按 Actual/365折现。"
+  },
+  "equity_bridge_conditions": {
+    "balance_date_policy": "以下引用FY2025余额的项目，按本委托条件作为估值日的起始估值金额；不据此推断九月底至估值日每项实际交易或实际余额。公告持股比例和下列单独给定分配优先适用。",
+    "debt_measurement": "集团债务采用资产负债表短期债务与长期债务之和，含既有租赁负债。为本条件估值，账面金额代表含关联债务对冲后的债务结算价值；不另列对冲价值调整。",
+    "sfs_debt": "采用 Note20 披露的 SFS debt；全部属于 SFS 融资体系。",
+    "healthineers_debt": 12000,
+    "core_debt": "集团债务减 SFS debt 减 healthineers_debt。该剩余项覆盖 core 及已给定残余经营价值所含单位的全部融资债权。",
+    "sfs_operating_cash": 2000,
+    "healthineers_excess_cash": 3000,
+    "core_excess_cash": "集团 cash and cash equivalents 减 sfs_operating_cash 减 healthineers_excess_cash。",
+    "cash_policy": "SFS所分配现金全部属于其经营体系，已体现在所需权益和收益率内；core与H的所分配现金均为估值时可提取的超额现金。",
+    "core_pension_claim": "采用披露的集团 pensions and similar obligations provision 金额；作为本模型全部净养老金债权的给定估值归入 core。按作者条件，养老金盈余资产不产生额外可提取股东价值。未来预测不再包含该既有净债权的支付或释放，正常员工服务成本已在利润中。",
+    "core_credit_guarantee_claim": "采用 Note20 Industrial net debt 调节中的 credit guarantees 金额作为给定估值归入 core；预测现金流不再计入这些既有担保的赔付。",
+    "core_noncontrolling_equity_value": 1500,
+    "healthineers_subsidiary_noncontrolling_equity_value": 300,
+    "nci_scope": "1500是core及残余经营单位中外部股东权益的作者估值；300是H自身合并范围内子公司的外部股东权益作者估值。两者均排除Siemens之外的H普通股股东，且不代表披露的NCI账面金额。SFS按本条件全部归属于Siemens。",
+    "healthineers_parent_ownership": "采用2025-11-12公告时披露的Siemens持股比例作为估值日比例。",
+    "nonoperating_assets": {
+      "siemens_energy_value": "采用 FY2025 Siemens Energy investment carrying amount 作为本条件的估值日价值。",
+      "tradable_debt_instruments_value": "采用 Note20 current tradable interest-bearing debt instruments 金额作为独立非经营资产价值。",
+      "other_nonoperating_value": 600,
+      "other_scope": "600为作者给定的其余非经营权益净值；排除现金、Energy、可交易债务工具，以及已进入core/H/SFS经营价值的资产。三类非经营资产价值及其未来收益均未进入各业务经营现金流。"
+    },
+    "parent_share_count": "采用FY2025期末已发行普通股减库存股，并作为本条件估值日股数。无新增期权、股份奖励或可转债稀释调整。"
+  },
+  "healthineers_distribution_scenario": {
+    "scenario_date": "2025-12-04",
+    "shares_distributed_fraction_of_total_healthineers_shares": 0.3,
+    "recipients": "估值日Siemens普通股股东，按其持有Siemens股份比例直接分配",
+    "transaction_costs_and_taxes": 0,
+    "transaction_cost_policy": "该金额为由Siemens AG承担、在分配完成时支付的税费及交易成本合计，单位为百万欧元。它从分配后母公司权益价值中扣除，不减少H的全部普通股权益价值或已分配股份数量。",
+    "operating_and_capital_conditions": "除所给交易税费外，各业务预测、折现率、所需资本、全部债务归属、养老金与担保、其他股东权益价值及非经营资产价值保持不变。H继续具有相同的全部普通股权益价值，无控制权溢价、流动性折价或融资重定价。",
+    "parent_share_count_policy": "Siemens普通股数量保持不变",
+    "transaction_status": "同日完成的作者给定情景；历史公告为有条件计划。"
+  }
+}

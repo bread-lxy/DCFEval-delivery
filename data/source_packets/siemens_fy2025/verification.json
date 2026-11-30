@@ -1,0 +1,45 @@
+{
+  "fact_count": 331,
+  "source_sha256_verified": [
+    "siemens_2025_cfs",
+    "siemens_2025_management",
+    "siemens_2024_annual",
+    "siemens_2025_results_release",
+    "siemens_reports_index",
+    "siemens_results_index",
+    "eqs_issuer_report_dates"
+  ],
+  "numeric_token_presence_checked": 331,
+  "missing_numeric_tokens": [],
+  "verification_scope_zh": "检查来源字节哈希、事实标识唯一性、数值规范化与页码数值存在。数值存在检查不能证明表格行列关联正确；行列通过逐页读取与核心表图片核对确定。没有独立财务专家复核。",
+  "visually_reviewed_pdf_pages": {
+    "siemens_2025_cfs": [
+      5,
+      6,
+      7,
+      41,
+      42
+    ],
+    "siemens_2024_annual": [
+      49,
+      50,
+      51,
+      84,
+      85
+    ]
+  },
+  "reported_rounding_examples": [
+    {
+      "expression": "10830 - 2501",
+      "calculated": 8329,
+      "reported": 8328,
+      "unit": "EUR million"
+    },
+    {
+      "expression": "13448 - 2445",
+      "calculated": 11003,
+      "reported": 11004,
+      "unit": "EUR million"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "created_utc": "2026-11-27T11:06:49.110582+00:00",
+  "original": "data/source_packets/msft_fy2025/sources/msft_fy2025_10k.docx",
+  "source_id": "msft_2025_10k_docx",
+  "sha256": "777ed663455c01710aaf9235a74ad5044cc0ade639baeb9bda20889e0994b22f",
+  "facts_packet_sha256": "628d6a5722f84f198b9ae50e4027b330b84d2febf5b010e2eff0fed6bea9fda7",
+  "script_sha256": "6d3c227aeb5c696da1fded235a6b81255ad9561ca5587d63865a5fefcec979cd",
+  "selection_reason": "The full annual HTML includes an October 15 2025 shareholder letter; the original July 30 10-K is the candidate source.",
+  "fact_count": 24,
+  "all_matched": true,
+  "facts": [
+    {
+      "fact_id": "revenue_2025",
+      "value_millions": "281724",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 22,
+        "row_index_zero_based": 10,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "281,724",
+      "section": "INCOME STATEMENTS",
+      "row_label": "Total revenue",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "operating_income_2025",
+      "value_millions": "128528",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 22,
+        "row_index_zero_based": 27,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "128,528",
+      "section": "INCOME STATEMENTS",
+      "row_label": "Operating income",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "depreciation_expense_rounded_2025",
+      "value_millions": "22000.0",
+      "locator": {
+        "format": "DOCX",
+        "paragraph_index_zero_based": 732,
+        "billion_amount_index_zero_based": 0
+      },
+      "original_text": "During fiscal years 2025, 2024, and 2023, depreciation expense was $22.0 billion, $15.2 billion, and $11.0 billion, respectively. ",
+      "section": "property-equipment",
+      "row_label": "折旧费用（取整披露）",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "intangibles_amortization_expense_rounded_2025",
+      "value_millions": "6000.0",
+      "locator": {
+        "format": "DOCX",
+        "paragraph_index_zero_based": 761,
+        "billion_amount_index_zero_based": 0
+      },
+      "original_text": "Intangible assets amortization expense was $6.0 billion, $4.8 billion, and $2.5 billion for fiscal years 2025, 2024, and 2023, respectively. ",
+      "section": "intangible-assets",
+      "row_label": "无形资产摊销费用（取整披露）",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "cash_additions_property_equipment_2025",
+      "value_millions": "-64551",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 25,
+        "row_index_zero_based": 41,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "(64,551",
+      "section": "CASH FLOWS STATEMENTS",
+      "row_label": "Additions to property and equipment",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "finance_lease_rou_obtained_2025",
+      "value_millions": "20511",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 59,
+        "row_index_zero_based": 12,
+        "cell_index_zero_based": 5
+      },
+      "original_text": "20,511",
+      "section": "NOTE 13 — LEASES",
+      "row_label": "Finance leases",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "ppe_purchases_in_accounts_payable_rounded_2025",
+      "value_millions": "6900.0",
+      "locator": {
+        "format": "DOCX",
+        "paragraph_index_zero_based": 733,
+        "billion_amount_index_zero_based": 0
+      },
+      "original_text": "As of June 30, 2025, 2024, and 2023, purchases of property and equipment remaining in accounts payable were $6.9 billion, $4.3 billion, and $3.8 billion, respectively. As of June 30, 2025, we have committed $32.1 billion for the construction of new buildings, building improvements, and leasehold improvements, primarily related to datacenters. ",
+      "section": "property-equipment",
+      "row_label": "应付账款中尚未支付的固定资产购置额（取整披露）",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "ppe_purchases_in_accounts_payable_rounded_2024",
+      "value_millions": "4300.0",
+      "locator": {
+        "format": "DOCX",
+        "paragraph_index_zero_based": 733,
+        "billion_amount_index_zero_based": 1
+      },
+      "original_text": "As of June 30, 2025, 2024, and 2023, purchases of property and equipment remaining in accounts payable were $6.9 billion, $4.3 billion, and $3.8 billion, respectively. As of June 30, 2025, we have committed $32.1 billion for the construction of new buildings, building improvements, and leasehold improvements, primarily related to datacenters. ",
+      "section": "property-equipment",
+      "row_label": "应付账款中尚未支付的固定资产购置额（取整披露）",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "accounts_receivable_net_2025",
+      "value_millions": "69905",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 12,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "69,905",
+      "section": "BALANCE SHEETS",
+      "row_label": "Accounts receivable, net of allowance for doubtful accounts of $944 and $830",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "inventories_2025",
+      "value_millions": "938",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 13,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "938",
+      "section": "BALANCE SHEETS",
+      "row_label": "Inventories",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "other_current_assets_2025",
+      "value_millions": "25723",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 14,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "25,723",
+      "section": "BALANCE SHEETS",
+      "row_label": "Other current assets",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "accounts_payable_2025",
+      "value_millions": "27724",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 31,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "27,724",
+      "section": "BALANCE SHEETS",
+      "row_label": "Accounts payable",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "accrued_compensation_2025",
+      "value_millions": "13709",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 34,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "13,709",
+      "section": "BALANCE SHEETS",
+      "row_label": "Accrued compensation",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "current_unearned_revenue_2025",
+      "value_millions": "64555",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 36,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "64,555",
+      "section": "BALANCE SHEETS",
+      "row_label": "Short-term unearned revenue",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "other_current_liabilities_2025",
+      "value_millions": "25020",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 37,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "25,020",
+      "section": "BALANCE SHEETS",
+      "row_label": "Other current liabilities",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "operating_lease_liabilities_current_2025",
+      "value_millions": "5424",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 60,
+        "row_index_zero_based": 10,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "5,424",
+      "section": "NOTE 13 — LEASES",
+      "row_label": "Other current liabilities",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "finance_lease_liabilities_current_2025",
+      "value_millions": "3172",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 60,
+        "row_index_zero_based": 26,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "3,172",
+      "section": "NOTE 13 — LEASES",
+      "row_label": "Other current liabilities",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "cash_equivalents_2025",
+      "value_millions": "30242",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 7,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "30,242",
+      "section": "BALANCE SHEETS",
+      "row_label": "Cash and cash equivalents",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "short_term_investments_2025",
+      "value_millions": "64323",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 8,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "64,323",
+      "section": "BALANCE SHEETS",
+      "row_label": "Short-term investments",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "equity_other_investments_2025",
+      "value_millions": "15405",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 20,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "15,405",
+      "section": "BALANCE SHEETS",
+      "row_label": "Equity and other investments",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "short_term_debt_2025",
+      "value_millions": "0",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 32,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "0",
+      "section": "BALANCE SHEETS",
+      "row_label": "Short-term debt",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "current_long_term_debt_2025",
+      "value_millions": "2999",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 33,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "2,999",
+      "section": "BALANCE SHEETS",
+      "row_label": "Current portion of long-term debt",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "long_term_debt_2025",
+      "value_millions": "40152",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 24,
+        "row_index_zero_based": 41,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "40,152",
+      "section": "BALANCE SHEETS",
+      "row_label": "Long-term debt",
+      "matched_archived_fact": true
+    },
+    {
+      "fact_id": "finance_lease_liabilities_noncurrent_2025",
+      "value_millions": "43000",
+      "locator": {
+        "format": "DOCX",
+        "table_index_zero_based": 60,
+        "row_index_zero_based": 27,
+        "cell_index_zero_based": 3
+      },
+      "original_text": "43,000",
+      "section": "NOTE 13 — LEASES",
+      "row_label": "Other long-term liabilities",
+      "matched_archived_fact": true
+    }
+  ]
+}

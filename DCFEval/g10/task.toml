@@ -1,0 +1,52 @@
+schema_version = "1.4"
+artifacts = [ "/app/output.xlsx", "/app/bindings.json",]
+
+[task]
+name = "dcfeval/g10"
+version = "1.2.0"
+description = ""
+authors = []
+keywords = []
+
+[metadata]
+title = "资本补充条件下的SFS股份分配"
+category = "financial-modeling"
+commission_id = "G10"
+profile = "eur_financial_capital"
+source_families = [ "siemens_fy2025",]
+difficulty = "empirical_validation_pending"
+blank_workbook = true
+scenarios_are_independent_tasks = false
+
+[verifier]
+network_mode = "no-network"
+timeout_sec = 9840.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+mcp_servers = []
+
+[verifier.environment.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

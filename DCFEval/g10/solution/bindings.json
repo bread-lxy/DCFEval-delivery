@@ -1,0 +1,645 @@
+{
+  "version": 2,
+  "inputs": {
+    "client.bridge.core_nci": {
+      "sheet": "Inputs",
+      "cell": "D8"
+    },
+    "client.bridge.h_cash": {
+      "sheet": "Inputs",
+      "cell": "D9"
+    },
+    "client.bridge.h_debt": {
+      "sheet": "Inputs",
+      "cell": "D10"
+    },
+    "client.bridge.h_subsidiary_nci": {
+      "sheet": "Inputs",
+      "cell": "D11"
+    },
+    "client.bridge.other_assets": {
+      "sheet": "Inputs",
+      "cell": "D12"
+    },
+    "client.bridge.sfs_cash": {
+      "sheet": "Inputs",
+      "cell": "D13"
+    },
+    "client.central.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D14"
+    },
+    "client.central.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D15"
+    },
+    "client.central.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D16"
+    },
+    "client.central.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D17"
+    },
+    "client.central.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D18"
+    },
+    "client.central.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D19"
+    },
+    "client.core.tax": {
+      "sheet": "Inputs",
+      "cell": "D20"
+    },
+    "client.core.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D21"
+    },
+    "client.core.wacc": {
+      "sheet": "Inputs",
+      "cell": "D22"
+    },
+    "client.di.da": {
+      "sheet": "Inputs",
+      "cell": "D23"
+    },
+    "client.di.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D24"
+    },
+    "client.di.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D25"
+    },
+    "client.di.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D26"
+    },
+    "client.di.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D27"
+    },
+    "client.di.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D28"
+    },
+    "client.di.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D29"
+    },
+    "client.di.investment": {
+      "sheet": "Inputs",
+      "cell": "D30"
+    },
+    "client.di.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D31"
+    },
+    "client.di.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D32"
+    },
+    "client.di.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D33"
+    },
+    "client.di.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D34"
+    },
+    "client.di.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D35"
+    },
+    "client.di.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D36"
+    },
+    "client.di.nwc": {
+      "sheet": "Inputs",
+      "cell": "D37"
+    },
+    "client.distribution.fee": {
+      "sheet": "Inputs",
+      "cell": "D38"
+    },
+    "client.distribution.fraction": {
+      "sheet": "Inputs",
+      "cell": "D39"
+    },
+    "client.h.tax": {
+      "sheet": "Inputs",
+      "cell": "D40"
+    },
+    "client.h.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D41"
+    },
+    "client.h.wacc": {
+      "sheet": "Inputs",
+      "cell": "D42"
+    },
+    "client.healthineers.da": {
+      "sheet": "Inputs",
+      "cell": "D43"
+    },
+    "client.healthineers.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D44"
+    },
+    "client.healthineers.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D45"
+    },
+    "client.healthineers.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D46"
+    },
+    "client.healthineers.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D47"
+    },
+    "client.healthineers.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D48"
+    },
+    "client.healthineers.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D49"
+    },
+    "client.healthineers.investment": {
+      "sheet": "Inputs",
+      "cell": "D50"
+    },
+    "client.healthineers.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D51"
+    },
+    "client.healthineers.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D52"
+    },
+    "client.healthineers.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D53"
+    },
+    "client.healthineers.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D54"
+    },
+    "client.healthineers.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D55"
+    },
+    "client.healthineers.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D56"
+    },
+    "client.healthineers.nwc": {
+      "sheet": "Inputs",
+      "cell": "D57"
+    },
+    "client.mobility.da": {
+      "sheet": "Inputs",
+      "cell": "D58"
+    },
+    "client.mobility.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D59"
+    },
+    "client.mobility.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D60"
+    },
+    "client.mobility.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D61"
+    },
+    "client.mobility.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D62"
+    },
+    "client.mobility.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D63"
+    },
+    "client.mobility.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D64"
+    },
+    "client.mobility.investment": {
+      "sheet": "Inputs",
+      "cell": "D65"
+    },
+    "client.mobility.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D66"
+    },
+    "client.mobility.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D67"
+    },
+    "client.mobility.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D68"
+    },
+    "client.mobility.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D69"
+    },
+    "client.mobility.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D70"
+    },
+    "client.mobility.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D71"
+    },
+    "client.mobility.nwc": {
+      "sheet": "Inputs",
+      "cell": "D72"
+    },
+    "client.other_operations.base_nwc": {
+      "sheet": "Inputs",
+      "cell": "D73"
+    },
+    "client.other_operations.base_revenue": {
+      "sheet": "Inputs",
+      "cell": "D74"
+    },
+    "client.other_operations.cash_tax": {
+      "sheet": "Inputs",
+      "cell": "D75"
+    },
+    "client.other_operations.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D76"
+    },
+    "client.other_operations.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D77"
+    },
+    "client.other_operations.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D78"
+    },
+    "client.other_operations.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D79"
+    },
+    "client.other_operations.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D80"
+    },
+    "client.other_operations.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D81"
+    },
+    "client.other_operations.investment.2026": {
+      "sheet": "Inputs",
+      "cell": "D82"
+    },
+    "client.other_operations.investment.2027": {
+      "sheet": "Inputs",
+      "cell": "D83"
+    },
+    "client.other_operations.investment.2028": {
+      "sheet": "Inputs",
+      "cell": "D84"
+    },
+    "client.other_operations.investment.2029": {
+      "sheet": "Inputs",
+      "cell": "D85"
+    },
+    "client.other_operations.investment.2030": {
+      "sheet": "Inputs",
+      "cell": "D86"
+    },
+    "client.other_operations.investment.2031": {
+      "sheet": "Inputs",
+      "cell": "D87"
+    },
+    "client.other_operations.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D88"
+    },
+    "client.other_operations.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D89"
+    },
+    "client.other_operations.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D90"
+    },
+    "client.other_operations.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D91"
+    },
+    "client.other_operations.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D92"
+    },
+    "client.other_operations.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D93"
+    },
+    "client.other_operations.nwc.2026": {
+      "sheet": "Inputs",
+      "cell": "D94"
+    },
+    "client.other_operations.nwc.2027": {
+      "sheet": "Inputs",
+      "cell": "D95"
+    },
+    "client.other_operations.nwc.2028": {
+      "sheet": "Inputs",
+      "cell": "D96"
+    },
+    "client.other_operations.nwc.2029": {
+      "sheet": "Inputs",
+      "cell": "D97"
+    },
+    "client.other_operations.nwc.2030": {
+      "sheet": "Inputs",
+      "cell": "D98"
+    },
+    "client.other_operations.nwc.2031": {
+      "sheet": "Inputs",
+      "cell": "D99"
+    },
+    "client.other_operations.tax_da.2026": {
+      "sheet": "Inputs",
+      "cell": "D100"
+    },
+    "client.other_operations.tax_da.2027": {
+      "sheet": "Inputs",
+      "cell": "D101"
+    },
+    "client.other_operations.tax_da.2028": {
+      "sheet": "Inputs",
+      "cell": "D102"
+    },
+    "client.other_operations.tax_da.2029": {
+      "sheet": "Inputs",
+      "cell": "D103"
+    },
+    "client.other_operations.tax_da.2030": {
+      "sheet": "Inputs",
+      "cell": "D104"
+    },
+    "client.other_operations.tax_da.2031": {
+      "sheet": "Inputs",
+      "cell": "D105"
+    },
+    "client.other_operations.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D106"
+    },
+    "client.other_operations.terminal_investment": {
+      "sheet": "Inputs",
+      "cell": "D107"
+    },
+    "client.other_operations.terminal_margin": {
+      "sheet": "Inputs",
+      "cell": "D108"
+    },
+    "client.other_operations.terminal_tax_da": {
+      "sheet": "Inputs",
+      "cell": "D109"
+    },
+    "client.other_operations.wacc": {
+      "sheet": "Inputs",
+      "cell": "D110"
+    },
+    "client.parent.full_ownership": {
+      "sheet": "Inputs",
+      "cell": "D111"
+    },
+    "client.parent.sfs_ownership": {
+      "sheet": "Inputs",
+      "cell": "D112"
+    },
+    "client.sfs.capital_growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D113"
+    },
+    "client.sfs.capital_growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D114"
+    },
+    "client.sfs.capital_growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D115"
+    },
+    "client.sfs.capital_growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D116"
+    },
+    "client.sfs.capital_growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D117"
+    },
+    "client.sfs.capital_growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D118"
+    },
+    "client.sfs.cost_of_equity": {
+      "sheet": "Inputs",
+      "cell": "D119"
+    },
+    "client.sfs.return_increment.2026": {
+      "sheet": "Inputs",
+      "cell": "D120"
+    },
+    "client.sfs.return_increment.2027": {
+      "sheet": "Inputs",
+      "cell": "D121"
+    },
+    "client.sfs.return_increment.2028": {
+      "sheet": "Inputs",
+      "cell": "D122"
+    },
+    "client.sfs.return_increment.2029": {
+      "sheet": "Inputs",
+      "cell": "D123"
+    },
+    "client.sfs.return_increment.2030": {
+      "sheet": "Inputs",
+      "cell": "D124"
+    },
+    "client.sfs.return_increment.2031": {
+      "sheet": "Inputs",
+      "cell": "D125"
+    },
+    "client.sfs.tax": {
+      "sheet": "Inputs",
+      "cell": "D126"
+    },
+    "client.sfs.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D127"
+    },
+    "client.si.da": {
+      "sheet": "Inputs",
+      "cell": "D128"
+    },
+    "client.si.growth.2026": {
+      "sheet": "Inputs",
+      "cell": "D129"
+    },
+    "client.si.growth.2027": {
+      "sheet": "Inputs",
+      "cell": "D130"
+    },
+    "client.si.growth.2028": {
+      "sheet": "Inputs",
+      "cell": "D131"
+    },
+    "client.si.growth.2029": {
+      "sheet": "Inputs",
+      "cell": "D132"
+    },
+    "client.si.growth.2030": {
+      "sheet": "Inputs",
+      "cell": "D133"
+    },
+    "client.si.growth.2031": {
+      "sheet": "Inputs",
+      "cell": "D134"
+    },
+    "client.si.investment": {
+      "sheet": "Inputs",
+      "cell": "D135"
+    },
+    "client.si.margin.2026": {
+      "sheet": "Inputs",
+      "cell": "D136"
+    },
+    "client.si.margin.2027": {
+      "sheet": "Inputs",
+      "cell": "D137"
+    },
+    "client.si.margin.2028": {
+      "sheet": "Inputs",
+      "cell": "D138"
+    },
+    "client.si.margin.2029": {
+      "sheet": "Inputs",
+      "cell": "D139"
+    },
+    "client.si.margin.2030": {
+      "sheet": "Inputs",
+      "cell": "D140"
+    },
+    "client.si.margin.2031": {
+      "sheet": "Inputs",
+      "cell": "D141"
+    },
+    "client.si.nwc": {
+      "sheet": "Inputs",
+      "cell": "D142"
+    },
+    "facts.central.governance": {
+      "sheet": "Inputs",
+      "cell": "D143"
+    },
+    "facts.central.innovation": {
+      "sheet": "Inputs",
+      "cell": "D144"
+    },
+    "facts.di.profit": {
+      "sheet": "Inputs",
+      "cell": "D145"
+    },
+    "facts.di.revenue": {
+      "sheet": "Inputs",
+      "cell": "D146"
+    },
+    "facts.group.cash": {
+      "sheet": "Inputs",
+      "cell": "D147"
+    },
+    "facts.group.debt_current": {
+      "sheet": "Inputs",
+      "cell": "D148"
+    },
+    "facts.group.debt_long": {
+      "sheet": "Inputs",
+      "cell": "D149"
+    },
+    "facts.group.energy": {
+      "sheet": "Inputs",
+      "cell": "D150"
+    },
+    "facts.group.guarantees": {
+      "sheet": "Inputs",
+      "cell": "D151"
+    },
+    "facts.group.issued_shares": {
+      "sheet": "Inputs",
+      "cell": "D152"
+    },
+    "facts.group.pensions": {
+      "sheet": "Inputs",
+      "cell": "D153"
+    },
+    "facts.group.sfs_debt": {
+      "sheet": "Inputs",
+      "cell": "D154"
+    },
+    "facts.group.tradable_deduction": {
+      "sheet": "Inputs",
+      "cell": "D155"
+    },
+    "facts.group.treasury_shares": {
+      "sheet": "Inputs",
+      "cell": "D156"
+    },
+    "facts.h.ownership": {
+      "sheet": "Inputs",
+      "cell": "D157"
+    },
+    "facts.healthineers.profit": {
+      "sheet": "Inputs",
+      "cell": "D158"
+    },
+    "facts.healthineers.revenue": {
+      "sheet": "Inputs",
+      "cell": "D159"
+    },
+    "facts.mobility.profit": {
+      "sheet": "Inputs",
+      "cell": "D160"
+    },
+    "facts.mobility.revenue": {
+      "sheet": "Inputs",
+      "cell": "D161"
+    },
+    "facts.sfs.capital": {
+      "sheet": "Inputs",
+      "cell": "D162"
+    },
+    "facts.sfs.disposal_gain": {
+      "sheet": "Inputs",
+      "cell": "D163"
+    },
+    "facts.sfs.profit": {
+      "sheet": "Inputs",
+      "cell": "D164"
+    },
+    "facts.si.disposal_gain": {
+      "sheet": "Inputs",
+      "cell": "D165"
+    },
+    "facts.si.profit": {
+      "sheet": "Inputs",
+      "cell": "D166"
+    },
+    "facts.si.revenue": {
+      "sheet": "Inputs",
+      "cell": "D167"
+    }
+  }
+}

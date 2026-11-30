@@ -1,0 +1,3276 @@
+{
+  "status": "passed",
+  "fact_count": 348,
+  "check_count": 283,
+  "checks": [
+    {
+      "check": "source_sha256:msft_ar2025",
+      "passed": true,
+      "actual": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca",
+      "expected": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca"
+    },
+    {
+      "check": "source_sha256:msft_ar2024",
+      "passed": true,
+      "actual": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065",
+      "expected": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065"
+    },
+    {
+      "check": "source_sha256:msft_2025_10k_docx",
+      "passed": true,
+      "actual": "777ed663455c01710aaf9235a74ad5044cc0ade639baeb9bda20889e0994b22f",
+      "expected": "777ed663455c01710aaf9235a74ad5044cc0ade639baeb9bda20889e0994b22f"
+    },
+    {
+      "check": "source_sha256:msft_ar2025_download_center",
+      "passed": true,
+      "actual": "cc1d1ee107fc28c2342fa5322a998c777c3c518b1a482c49c1a2244db967656a",
+      "expected": "cc1d1ee107fc28c2342fa5322a998c777c3c518b1a482c49c1a2244db967656a"
+    },
+    {
+      "check": "revenue_2023",
+      "passed": true,
+      "actual": 211915,
+      "expected": 211915
+    },
+    {
+      "check": "gross_profit_2023",
+      "passed": true,
+      "actual": 146052,
+      "expected": 146052
+    },
+    {
+      "check": "operating_income_2023",
+      "passed": true,
+      "actual": 88523,
+      "expected": 88523
+    },
+    {
+      "check": "net_income_2023",
+      "passed": true,
+      "actual": 72361,
+      "expected": 72361
+    },
+    {
+      "check": "current_assets_2023",
+      "passed": true,
+      "actual": 184257,
+      "expected": 184257
+    },
+    {
+      "check": "current_liabilities_2023",
+      "passed": true,
+      "actual": 104149,
+      "expected": 104149
+    },
+    {
+      "check": "assets_2023",
+      "passed": true,
+      "actual": 411976,
+      "expected": 411976
+    },
+    {
+      "check": "liabilities_equity_2023",
+      "passed": true,
+      "actual": 411976,
+      "expected": 411976
+    },
+    {
+      "check": "balance_sheet_balances_2023",
+      "passed": true,
+      "actual": 411976,
+      "expected": 411976
+    },
+    {
+      "check": "operating_cash_flow_2023",
+      "passed": true,
+      "actual": 87582,
+      "expected": 87582
+    },
+    {
+      "check": "financing_cash_flow_2023",
+      "passed": true,
+      "actual": -43935,
+      "expected": -43935
+    },
+    {
+      "check": "investing_cash_flow_2023",
+      "passed": true,
+      "actual": -22680,
+      "expected": -22680
+    },
+    {
+      "check": "net_change_cash_2023",
+      "passed": true,
+      "actual": 20773,
+      "expected": 20773
+    },
+    {
+      "check": "cash_end_period_2023",
+      "passed": true,
+      "actual": 34704,
+      "expected": 34704
+    },
+    {
+      "check": "cash_statement_matches_balance_2023",
+      "passed": true,
+      "actual": 34704,
+      "expected": 34704
+    },
+    {
+      "check": "finance_lease_liabilities_total_2023",
+      "passed": true,
+      "actual": 17067,
+      "expected": 17067
+    },
+    {
+      "check": "operating_lease_liabilities_total_2023",
+      "passed": true,
+      "actual": 15137,
+      "expected": 15137
+    },
+    {
+      "check": "revenue_2024",
+      "passed": true,
+      "actual": 245122,
+      "expected": 245122
+    },
+    {
+      "check": "gross_profit_2024",
+      "passed": true,
+      "actual": 171008,
+      "expected": 171008
+    },
+    {
+      "check": "operating_income_2024",
+      "passed": true,
+      "actual": 109433,
+      "expected": 109433
+    },
+    {
+      "check": "net_income_2024",
+      "passed": true,
+      "actual": 88136,
+      "expected": 88136
+    },
+    {
+      "check": "current_assets_2024",
+      "passed": true,
+      "actual": 159734,
+      "expected": 159734
+    },
+    {
+      "check": "current_liabilities_2024",
+      "passed": true,
+      "actual": 125286,
+      "expected": 125286
+    },
+    {
+      "check": "assets_2024",
+      "passed": true,
+      "actual": 512163,
+      "expected": 512163
+    },
+    {
+      "check": "liabilities_equity_2024",
+      "passed": true,
+      "actual": 512163,
+      "expected": 512163
+    },
+    {
+      "check": "balance_sheet_balances_2024",
+      "passed": true,
+      "actual": 512163,
+      "expected": 512163
+    },
+    {
+      "check": "operating_cash_flow_2024",
+      "passed": true,
+      "actual": 118548,
+      "expected": 118548
+    },
+    {
+      "check": "financing_cash_flow_2024",
+      "passed": true,
+      "actual": -37757,
+      "expected": -37757
+    },
+    {
+      "check": "investing_cash_flow_2024",
+      "passed": true,
+      "actual": -96970,
+      "expected": -96970
+    },
+    {
+      "check": "net_change_cash_2024",
+      "passed": true,
+      "actual": -16389,
+      "expected": -16389
+    },
+    {
+      "check": "cash_end_period_2024",
+      "passed": true,
+      "actual": 18315,
+      "expected": 18315
+    },
+    {
+      "check": "cash_statement_matches_balance_2024",
+      "passed": true,
+      "actual": 18315,
+      "expected": 18315
+    },
+    {
+      "check": "finance_lease_liabilities_total_2024",
+      "passed": true,
+      "actual": 27145,
+      "expected": 27145
+    },
+    {
+      "check": "operating_lease_liabilities_total_2024",
+      "passed": true,
+      "actual": 19077,
+      "expected": 19077
+    },
+    {
+      "check": "revenue_2025",
+      "passed": true,
+      "actual": 281724,
+      "expected": 281724
+    },
+    {
+      "check": "gross_profit_2025",
+      "passed": true,
+      "actual": 193893,
+      "expected": 193893
+    },
+    {
+      "check": "operating_income_2025",
+      "passed": true,
+      "actual": 128528,
+      "expected": 128528
+    },
+    {
+      "check": "net_income_2025",
+      "passed": true,
+      "actual": 101832,
+      "expected": 101832
+    },
+    {
+      "check": "current_assets_2025",
+      "passed": true,
+      "actual": 191131,
+      "expected": 191131
+    },
+    {
+      "check": "current_liabilities_2025",
+      "passed": true,
+      "actual": 141218,
+      "expected": 141218
+    },
+    {
+      "check": "assets_2025",
+      "passed": true,
+      "actual": 619003,
+      "expected": 619003
+    },
+    {
+      "check": "liabilities_equity_2025",
+      "passed": true,
+      "actual": 619003,
+      "expected": 619003
+    },
+    {
+      "check": "balance_sheet_balances_2025",
+      "passed": true,
+      "actual": 619003,
+      "expected": 619003
+    },
+    {
+      "check": "operating_cash_flow_2025",
+      "passed": true,
+      "actual": 136162,
+      "expected": 136162
+    },
+    {
+      "check": "financing_cash_flow_2025",
+      "passed": true,
+      "actual": -51699,
+      "expected": -51699
+    },
+    {
+      "check": "investing_cash_flow_2025",
+      "passed": true,
+      "actual": -72599,
+      "expected": -72599
+    },
+    {
+      "check": "net_change_cash_2025",
+      "passed": true,
+      "actual": 11927,
+      "expected": 11927
+    },
+    {
+      "check": "cash_end_period_2025",
+      "passed": true,
+      "actual": 30242,
+      "expected": 30242
+    },
+    {
+      "check": "cash_statement_matches_balance_2025",
+      "passed": true,
+      "actual": 30242,
+      "expected": 30242
+    },
+    {
+      "check": "finance_lease_liabilities_total_2025",
+      "passed": true,
+      "actual": 46172,
+      "expected": 46172
+    },
+    {
+      "check": "operating_lease_liabilities_total_2025",
+      "passed": true,
+      "actual": 22861,
+      "expected": 22861
+    },
+    {
+      "check": "debt_carrying_value_2024",
+      "passed": true,
+      "actual": 44937,
+      "expected": 44937
+    },
+    {
+      "check": "debt_carrying_value_2024",
+      "passed": true,
+      "actual": 44937,
+      "expected": 44937
+    },
+    {
+      "check": "debt_carrying_value_2025",
+      "passed": true,
+      "actual": 43151,
+      "expected": 43151
+    },
+    {
+      "check": "debt_carrying_value_2025",
+      "passed": true,
+      "actual": 43151,
+      "expected": 43151
+    },
+    {
+      "check": "docx_vs_html:product_revenue_2025",
+      "passed": true,
+      "actual": 63946.0,
+      "expected": 63946
+    },
+    {
+      "check": "docx_vs_html:product_revenue_2024",
+      "passed": true,
+      "actual": 64773.0,
+      "expected": 64773
+    },
+    {
+      "check": "docx_vs_html:product_revenue_2023",
+      "passed": true,
+      "actual": 64699.0,
+      "expected": 64699
+    },
+    {
+      "check": "docx_vs_html:service_other_revenue_2025",
+      "passed": true,
+      "actual": 217778.0,
+      "expected": 217778
+    },
+    {
+      "check": "docx_vs_html:service_other_revenue_2024",
+      "passed": true,
+      "actual": 180349.0,
+      "expected": 180349
+    },
+    {
+      "check": "docx_vs_html:service_other_revenue_2023",
+      "passed": true,
+      "actual": 147216.0,
+      "expected": 147216
+    },
+    {
+      "check": "docx_vs_html:revenue_2025",
+      "passed": true,
+      "actual": 281724.0,
+      "expected": 281724
+    },
+    {
+      "check": "docx_vs_html:revenue_2024",
+      "passed": true,
+      "actual": 245122.0,
+      "expected": 245122
+    },
+    {
+      "check": "docx_vs_html:revenue_2023",
+      "passed": true,
+      "actual": 211915.0,
+      "expected": 211915
+    },
+    {
+      "check": "docx_vs_html:product_cost_of_revenue_2025",
+      "passed": true,
+      "actual": 13501.0,
+      "expected": 13501
+    },
+    {
+      "check": "docx_vs_html:product_cost_of_revenue_2024",
+      "passed": true,
+      "actual": 15272.0,
+      "expected": 15272
+    },
+    {
+      "check": "docx_vs_html:product_cost_of_revenue_2023",
+      "passed": true,
+      "actual": 17804.0,
+      "expected": 17804
+    },
+    {
+      "check": "docx_vs_html:service_other_cost_of_revenue_2025",
+      "passed": true,
+      "actual": 74330.0,
+      "expected": 74330
+    },
+    {
+      "check": "docx_vs_html:service_other_cost_of_revenue_2024",
+      "passed": true,
+      "actual": 58842.0,
+      "expected": 58842
+    },
+    {
+      "check": "docx_vs_html:service_other_cost_of_revenue_2023",
+      "passed": true,
+      "actual": 48059.0,
+      "expected": 48059
+    },
+    {
+      "check": "docx_vs_html:cost_of_revenue_2025",
+      "passed": true,
+      "actual": 87831.0,
+      "expected": 87831
+    },
+    {
+      "check": "docx_vs_html:cost_of_revenue_2024",
+      "passed": true,
+      "actual": 74114.0,
+      "expected": 74114
+    },
+    {
+      "check": "docx_vs_html:cost_of_revenue_2023",
+      "passed": true,
+      "actual": 65863.0,
+      "expected": 65863
+    },
+    {
+      "check": "docx_vs_html:gross_profit_2025",
+      "passed": true,
+      "actual": 193893.0,
+      "expected": 193893
+    },
+    {
+      "check": "docx_vs_html:gross_profit_2024",
+      "passed": true,
+      "actual": 171008.0,
+      "expected": 171008
+    },
+    {
+      "check": "docx_vs_html:gross_profit_2023",
+      "passed": true,
+      "actual": 146052.0,
+      "expected": 146052
+    },
+    {
+      "check": "docx_vs_html:research_development_expense_2025",
+      "passed": true,
+      "actual": 32488.0,
+      "expected": 32488
+    },
+    {
+      "check": "docx_vs_html:research_development_expense_2024",
+      "passed": true,
+      "actual": 29510.0,
+      "expected": 29510
+    },
+    {
+      "check": "docx_vs_html:research_development_expense_2023",
+      "passed": true,
+      "actual": 27195.0,
+      "expected": 27195
+    },
+    {
+      "check": "docx_vs_html:sales_marketing_expense_2025",
+      "passed": true,
+      "actual": 25654.0,
+      "expected": 25654
+    },
+    {
+      "check": "docx_vs_html:sales_marketing_expense_2024",
+      "passed": true,
+      "actual": 24456.0,
+      "expected": 24456
+    },
+    {
+      "check": "docx_vs_html:sales_marketing_expense_2023",
+      "passed": true,
+      "actual": 22759.0,
+      "expected": 22759
+    },
+    {
+      "check": "docx_vs_html:general_administrative_expense_2025",
+      "passed": true,
+      "actual": 7223.0,
+      "expected": 7223
+    },
+    {
+      "check": "docx_vs_html:general_administrative_expense_2024",
+      "passed": true,
+      "actual": 7609.0,
+      "expected": 7609
+    },
+    {
+      "check": "docx_vs_html:general_administrative_expense_2023",
+      "passed": true,
+      "actual": 7575.0,
+      "expected": 7575
+    },
+    {
+      "check": "docx_vs_html:operating_income_2025",
+      "passed": true,
+      "actual": 128528.0,
+      "expected": 128528
+    },
+    {
+      "check": "docx_vs_html:operating_income_2024",
+      "passed": true,
+      "actual": 109433.0,
+      "expected": 109433
+    },
+    {
+      "check": "docx_vs_html:operating_income_2023",
+      "passed": true,
+      "actual": 88523.0,
+      "expected": 88523
+    },
+    {
+      "check": "docx_vs_html:other_income_expense_net_2025",
+      "passed": true,
+      "actual": -4901.0,
+      "expected": -4901
+    },
+    {
+      "check": "docx_vs_html:other_income_expense_net_2024",
+      "passed": true,
+      "actual": -1646.0,
+      "expected": -1646
+    },
+    {
+      "check": "docx_vs_html:other_income_expense_net_2023",
+      "passed": true,
+      "actual": 788.0,
+      "expected": 788
+    },
+    {
+      "check": "docx_vs_html:pretax_income_2025",
+      "passed": true,
+      "actual": 123627.0,
+      "expected": 123627
+    },
+    {
+      "check": "docx_vs_html:pretax_income_2024",
+      "passed": true,
+      "actual": 107787.0,
+      "expected": 107787
+    },
+    {
+      "check": "docx_vs_html:pretax_income_2023",
+      "passed": true,
+      "actual": 89311.0,
+      "expected": 89311
+    },
+    {
+      "check": "docx_vs_html:income_tax_expense_2025",
+      "passed": true,
+      "actual": 21795.0,
+      "expected": 21795
+    },
+    {
+      "check": "docx_vs_html:income_tax_expense_2024",
+      "passed": true,
+      "actual": 19651.0,
+      "expected": 19651
+    },
+    {
+      "check": "docx_vs_html:income_tax_expense_2023",
+      "passed": true,
+      "actual": 16950.0,
+      "expected": 16950
+    },
+    {
+      "check": "docx_vs_html:net_income_2025",
+      "passed": true,
+      "actual": 101832.0,
+      "expected": 101832
+    },
+    {
+      "check": "docx_vs_html:net_income_2024",
+      "passed": true,
+      "actual": 88136.0,
+      "expected": 88136
+    },
+    {
+      "check": "docx_vs_html:net_income_2023",
+      "passed": true,
+      "actual": 72361.0,
+      "expected": 72361
+    },
+    {
+      "check": "docx_vs_html:basic_eps_2025",
+      "passed": true,
+      "actual": 13.7,
+      "expected": 13.7
+    },
+    {
+      "check": "docx_vs_html:basic_eps_2024",
+      "passed": true,
+      "actual": 11.86,
+      "expected": 11.86
+    },
+    {
+      "check": "docx_vs_html:basic_eps_2023",
+      "passed": true,
+      "actual": 9.72,
+      "expected": 9.72
+    },
+    {
+      "check": "docx_vs_html:diluted_eps_2025",
+      "passed": true,
+      "actual": 13.64,
+      "expected": 13.64
+    },
+    {
+      "check": "docx_vs_html:diluted_eps_2024",
+      "passed": true,
+      "actual": 11.8,
+      "expected": 11.8
+    },
+    {
+      "check": "docx_vs_html:diluted_eps_2023",
+      "passed": true,
+      "actual": 9.68,
+      "expected": 9.68
+    },
+    {
+      "check": "docx_vs_html:weighted_average_basic_shares_2025",
+      "passed": true,
+      "actual": 7433.0,
+      "expected": 7433
+    },
+    {
+      "check": "docx_vs_html:weighted_average_basic_shares_2024",
+      "passed": true,
+      "actual": 7431.0,
+      "expected": 7431
+    },
+    {
+      "check": "docx_vs_html:weighted_average_basic_shares_2023",
+      "passed": true,
+      "actual": 7446.0,
+      "expected": 7446
+    },
+    {
+      "check": "docx_vs_html:weighted_average_diluted_shares_2025",
+      "passed": true,
+      "actual": 7465.0,
+      "expected": 7465
+    },
+    {
+      "check": "docx_vs_html:weighted_average_diluted_shares_2024",
+      "passed": true,
+      "actual": 7469.0,
+      "expected": 7469
+    },
+    {
+      "check": "docx_vs_html:weighted_average_diluted_shares_2023",
+      "passed": true,
+      "actual": 7472.0,
+      "expected": 7472
+    },
+    {
+      "check": "docx_vs_html:cash_equivalents_2025",
+      "passed": true,
+      "actual": 30242.0,
+      "expected": 30242
+    },
+    {
+      "check": "docx_vs_html:cash_equivalents_2024",
+      "passed": true,
+      "actual": 18315.0,
+      "expected": 18315
+    },
+    {
+      "check": "docx_vs_html:short_term_investments_2025",
+      "passed": true,
+      "actual": 64323.0,
+      "expected": 64323
+    },
+    {
+      "check": "docx_vs_html:short_term_investments_2024",
+      "passed": true,
+      "actual": 57228.0,
+      "expected": 57228
+    },
+    {
+      "check": "docx_vs_html:cash_equivalents_short_term_investments_2025",
+      "passed": true,
+      "actual": 94565.0,
+      "expected": 94565
+    },
+    {
+      "check": "docx_vs_html:cash_equivalents_short_term_investments_2024",
+      "passed": true,
+      "actual": 75543.0,
+      "expected": 75543
+    },
+    {
+      "check": "docx_vs_html:accounts_receivable_net_2025",
+      "passed": true,
+      "actual": 69905.0,
+      "expected": 69905
+    },
+    {
+      "check": "docx_vs_html:accounts_receivable_net_2024",
+      "passed": true,
+      "actual": 56924.0,
+      "expected": 56924
+    },
+    {
+      "check": "docx_vs_html:inventories_2025",
+      "passed": true,
+      "actual": 938.0,
+      "expected": 938
+    },
+    {
+      "check": "docx_vs_html:inventories_2024",
+      "passed": true,
+      "actual": 1246.0,
+      "expected": 1246
+    },
+    {
+      "check": "docx_vs_html:other_current_assets_2025",
+      "passed": true,
+      "actual": 25723.0,
+      "expected": 25723
+    },
+    {
+      "check": "docx_vs_html:other_current_assets_2024",
+      "passed": true,
+      "actual": 26021.0,
+      "expected": 26021
+    },
+    {
+      "check": "docx_vs_html:current_assets_2025",
+      "passed": true,
+      "actual": 191131.0,
+      "expected": 191131
+    },
+    {
+      "check": "docx_vs_html:current_assets_2024",
+      "passed": true,
+      "actual": 159734.0,
+      "expected": 159734
+    },
+    {
+      "check": "docx_vs_html:property_equipment_net_2025",
+      "passed": true,
+      "actual": 204966.0,
+      "expected": 204966
+    },
+    {
+      "check": "docx_vs_html:property_equipment_net_2024",
+      "passed": true,
+      "actual": 135591.0,
+      "expected": 135591
+    },
+    {
+      "check": "docx_vs_html:operating_lease_rou_assets_2025",
+      "passed": true,
+      "actual": 24823.0,
+      "expected": 24823
+    },
+    {
+      "check": "docx_vs_html:operating_lease_rou_assets_2024",
+      "passed": true,
+      "actual": 18961.0,
+      "expected": 18961
+    },
+    {
+      "check": "docx_vs_html:equity_other_investments_2025",
+      "passed": true,
+      "actual": 15405.0,
+      "expected": 15405
+    },
+    {
+      "check": "docx_vs_html:equity_other_investments_2024",
+      "passed": true,
+      "actual": 14600.0,
+      "expected": 14600
+    },
+    {
+      "check": "docx_vs_html:goodwill_2025",
+      "passed": true,
+      "actual": 119509.0,
+      "expected": 119509
+    },
+    {
+      "check": "docx_vs_html:goodwill_2024",
+      "passed": true,
+      "actual": 119220.0,
+      "expected": 119220
+    },
+    {
+      "check": "docx_vs_html:intangibles_net_2025",
+      "passed": true,
+      "actual": 22604.0,
+      "expected": 22604
+    },
+    {
+      "check": "docx_vs_html:intangibles_net_2024",
+      "passed": true,
+      "actual": 27597.0,
+      "expected": 27597
+    },
+    {
+      "check": "docx_vs_html:other_long_term_assets_2025",
+      "passed": true,
+      "actual": 40565.0,
+      "expected": 40565
+    },
+    {
+      "check": "docx_vs_html:other_long_term_assets_2024",
+      "passed": true,
+      "actual": 36460.0,
+      "expected": 36460
+    },
+    {
+      "check": "docx_vs_html:assets_2025",
+      "passed": true,
+      "actual": 619003.0,
+      "expected": 619003
+    },
+    {
+      "check": "docx_vs_html:assets_2024",
+      "passed": true,
+      "actual": 512163.0,
+      "expected": 512163
+    },
+    {
+      "check": "docx_vs_html:accounts_payable_2025",
+      "passed": true,
+      "actual": 27724.0,
+      "expected": 27724
+    },
+    {
+      "check": "docx_vs_html:accounts_payable_2024",
+      "passed": true,
+      "actual": 21996.0,
+      "expected": 21996
+    },
+    {
+      "check": "docx_vs_html:short_term_debt_2025",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0
+    },
+    {
+      "check": "docx_vs_html:short_term_debt_2024",
+      "passed": true,
+      "actual": 6693.0,
+      "expected": 6693
+    },
+    {
+      "check": "docx_vs_html:current_long_term_debt_2025",
+      "passed": true,
+      "actual": 2999.0,
+      "expected": 2999
+    },
+    {
+      "check": "docx_vs_html:current_long_term_debt_2024",
+      "passed": true,
+      "actual": 2249.0,
+      "expected": 2249
+    },
+    {
+      "check": "docx_vs_html:accrued_compensation_2025",
+      "passed": true,
+      "actual": 13709.0,
+      "expected": 13709
+    },
+    {
+      "check": "docx_vs_html:accrued_compensation_2024",
+      "passed": true,
+      "actual": 12564.0,
+      "expected": 12564
+    },
+    {
+      "check": "docx_vs_html:current_income_taxes_2025",
+      "passed": true,
+      "actual": 7211.0,
+      "expected": 7211
+    },
+    {
+      "check": "docx_vs_html:current_income_taxes_2024",
+      "passed": true,
+      "actual": 5017.0,
+      "expected": 5017
+    },
+    {
+      "check": "docx_vs_html:current_unearned_revenue_2025",
+      "passed": true,
+      "actual": 64555.0,
+      "expected": 64555
+    },
+    {
+      "check": "docx_vs_html:current_unearned_revenue_2024",
+      "passed": true,
+      "actual": 57582.0,
+      "expected": 57582
+    },
+    {
+      "check": "docx_vs_html:other_current_liabilities_2025",
+      "passed": true,
+      "actual": 25020.0,
+      "expected": 25020
+    },
+    {
+      "check": "docx_vs_html:other_current_liabilities_2024",
+      "passed": true,
+      "actual": 19185.0,
+      "expected": 19185
+    },
+    {
+      "check": "docx_vs_html:current_liabilities_2025",
+      "passed": true,
+      "actual": 141218.0,
+      "expected": 141218
+    },
+    {
+      "check": "docx_vs_html:current_liabilities_2024",
+      "passed": true,
+      "actual": 125286.0,
+      "expected": 125286
+    },
+    {
+      "check": "docx_vs_html:long_term_debt_2025",
+      "passed": true,
+      "actual": 40152.0,
+      "expected": 40152
+    },
+    {
+      "check": "docx_vs_html:long_term_debt_2024",
+      "passed": true,
+      "actual": 42688.0,
+      "expected": 42688
+    },
+    {
+      "check": "docx_vs_html:long_term_income_taxes_2025",
+      "passed": true,
+      "actual": 25986.0,
+      "expected": 25986
+    },
+    {
+      "check": "docx_vs_html:long_term_income_taxes_2024",
+      "passed": true,
+      "actual": 27931.0,
+      "expected": 27931
+    },
+    {
+      "check": "docx_vs_html:long_term_unearned_revenue_2025",
+      "passed": true,
+      "actual": 2710.0,
+      "expected": 2710
+    },
+    {
+      "check": "docx_vs_html:long_term_unearned_revenue_2024",
+      "passed": true,
+      "actual": 2602.0,
+      "expected": 2602
+    },
+    {
+      "check": "docx_vs_html:deferred_income_tax_liabilities_2025",
+      "passed": true,
+      "actual": 2835.0,
+      "expected": 2835
+    },
+    {
+      "check": "docx_vs_html:deferred_income_tax_liabilities_2024",
+      "passed": true,
+      "actual": 2618.0,
+      "expected": 2618
+    },
+    {
+      "check": "docx_vs_html:operating_lease_liabilities_noncurrent_2025",
+      "passed": true,
+      "actual": 17437.0,
+      "expected": 17437
+    },
+    {
+      "check": "docx_vs_html:operating_lease_liabilities_noncurrent_2024",
+      "passed": true,
+      "actual": 15497.0,
+      "expected": 15497
+    },
+    {
+      "check": "docx_vs_html:other_long_term_liabilities_2025",
+      "passed": true,
+      "actual": 45186.0,
+      "expected": 45186
+    },
+    {
+      "check": "docx_vs_html:other_long_term_liabilities_2024",
+      "passed": true,
+      "actual": 27064.0,
+      "expected": 27064
+    },
+    {
+      "check": "docx_vs_html:liabilities_2025",
+      "passed": true,
+      "actual": 275524.0,
+      "expected": 275524
+    },
+    {
+      "check": "docx_vs_html:liabilities_2024",
+      "passed": true,
+      "actual": 243686.0,
+      "expected": 243686
+    },
+    {
+      "check": "docx_vs_html:common_stock_paid_in_capital_2025",
+      "passed": true,
+      "actual": 109095.0,
+      "expected": 109095
+    },
+    {
+      "check": "docx_vs_html:common_stock_paid_in_capital_2024",
+      "passed": true,
+      "actual": 100923.0,
+      "expected": 100923
+    },
+    {
+      "check": "docx_vs_html:retained_earnings_2025",
+      "passed": true,
+      "actual": 237731.0,
+      "expected": 237731
+    },
+    {
+      "check": "docx_vs_html:retained_earnings_2024",
+      "passed": true,
+      "actual": 173144.0,
+      "expected": 173144
+    },
+    {
+      "check": "docx_vs_html:accumulated_other_comprehensive_loss_2025",
+      "passed": true,
+      "actual": -3347.0,
+      "expected": -3347
+    },
+    {
+      "check": "docx_vs_html:accumulated_other_comprehensive_loss_2024",
+      "passed": true,
+      "actual": -5590.0,
+      "expected": -5590
+    },
+    {
+      "check": "docx_vs_html:stockholders_equity_2025",
+      "passed": true,
+      "actual": 343479.0,
+      "expected": 343479
+    },
+    {
+      "check": "docx_vs_html:stockholders_equity_2024",
+      "passed": true,
+      "actual": 268477.0,
+      "expected": 268477
+    },
+    {
+      "check": "docx_vs_html:liabilities_equity_2025",
+      "passed": true,
+      "actual": 619003.0,
+      "expected": 619003
+    },
+    {
+      "check": "docx_vs_html:liabilities_equity_2024",
+      "passed": true,
+      "actual": 512163.0,
+      "expected": 512163
+    },
+    {
+      "check": "docx_vs_html:cf_depreciation_amortization_other_2025",
+      "passed": true,
+      "actual": 34153.0,
+      "expected": 34153
+    },
+    {
+      "check": "docx_vs_html:cf_depreciation_amortization_other_2024",
+      "passed": true,
+      "actual": 22287.0,
+      "expected": 22287
+    },
+    {
+      "check": "docx_vs_html:cf_depreciation_amortization_other_2023",
+      "passed": true,
+      "actual": 13861.0,
+      "expected": 13861
+    },
+    {
+      "check": "docx_vs_html:stock_based_compensation_2025",
+      "passed": true,
+      "actual": 11974.0,
+      "expected": 11974
+    },
+    {
+      "check": "docx_vs_html:stock_based_compensation_2024",
+      "passed": true,
+      "actual": 10734.0,
+      "expected": 10734
+    },
+    {
+      "check": "docx_vs_html:stock_based_compensation_2023",
+      "passed": true,
+      "actual": 9611.0,
+      "expected": 9611
+    },
+    {
+      "check": "docx_vs_html:cf_recognized_investment_derivative_losses_2025",
+      "passed": true,
+      "actual": 609.0,
+      "expected": 609
+    },
+    {
+      "check": "docx_vs_html:cf_recognized_investment_derivative_losses_2024",
+      "passed": true,
+      "actual": 305.0,
+      "expected": 305
+    },
+    {
+      "check": "docx_vs_html:cf_recognized_investment_derivative_losses_2023",
+      "passed": true,
+      "actual": 196.0,
+      "expected": 196
+    },
+    {
+      "check": "docx_vs_html:cf_deferred_income_taxes_2025",
+      "passed": true,
+      "actual": -7056.0,
+      "expected": -7056
+    },
+    {
+      "check": "docx_vs_html:cf_deferred_income_taxes_2024",
+      "passed": true,
+      "actual": -4738.0,
+      "expected": -4738
+    },
+    {
+      "check": "docx_vs_html:cf_deferred_income_taxes_2023",
+      "passed": true,
+      "actual": -6059.0,
+      "expected": -6059
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_receivable_2025",
+      "passed": true,
+      "actual": -10581.0,
+      "expected": -10581
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_receivable_2024",
+      "passed": true,
+      "actual": -7191.0,
+      "expected": -7191
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_receivable_2023",
+      "passed": true,
+      "actual": -4087.0,
+      "expected": -4087
+    },
+    {
+      "check": "docx_vs_html:cf_change_inventories_2025",
+      "passed": true,
+      "actual": 309.0,
+      "expected": 309
+    },
+    {
+      "check": "docx_vs_html:cf_change_inventories_2024",
+      "passed": true,
+      "actual": 1284.0,
+      "expected": 1284
+    },
+    {
+      "check": "docx_vs_html:cf_change_inventories_2023",
+      "passed": true,
+      "actual": 1242.0,
+      "expected": 1242
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_assets_2025",
+      "passed": true,
+      "actual": -3044.0,
+      "expected": -3044
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_assets_2024",
+      "passed": true,
+      "actual": -1648.0,
+      "expected": -1648
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_assets_2023",
+      "passed": true,
+      "actual": -1991.0,
+      "expected": -1991
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_assets_2025",
+      "passed": true,
+      "actual": -2950.0,
+      "expected": -2950
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_assets_2024",
+      "passed": true,
+      "actual": -6817.0,
+      "expected": -6817
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_assets_2023",
+      "passed": true,
+      "actual": -2833.0,
+      "expected": -2833
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_payable_2025",
+      "passed": true,
+      "actual": 569.0,
+      "expected": 569
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_payable_2024",
+      "passed": true,
+      "actual": 3545.0,
+      "expected": 3545
+    },
+    {
+      "check": "docx_vs_html:cf_change_accounts_payable_2023",
+      "passed": true,
+      "actual": -2721.0,
+      "expected": -2721
+    },
+    {
+      "check": "docx_vs_html:cf_change_unearned_revenue_2025",
+      "passed": true,
+      "actual": 5438.0,
+      "expected": 5438
+    },
+    {
+      "check": "docx_vs_html:cf_change_unearned_revenue_2024",
+      "passed": true,
+      "actual": 5348.0,
+      "expected": 5348
+    },
+    {
+      "check": "docx_vs_html:cf_change_unearned_revenue_2023",
+      "passed": true,
+      "actual": 5535.0,
+      "expected": 5535
+    },
+    {
+      "check": "docx_vs_html:cf_change_income_taxes_2025",
+      "passed": true,
+      "actual": -38.0,
+      "expected": -38
+    },
+    {
+      "check": "docx_vs_html:cf_change_income_taxes_2024",
+      "passed": true,
+      "actual": 1687.0,
+      "expected": 1687
+    },
+    {
+      "check": "docx_vs_html:cf_change_income_taxes_2023",
+      "passed": true,
+      "actual": -358.0,
+      "expected": -358
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_liabilities_2025",
+      "passed": true,
+      "actual": 5922.0,
+      "expected": 5922
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_liabilities_2024",
+      "passed": true,
+      "actual": 4867.0,
+      "expected": 4867
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_current_liabilities_2023",
+      "passed": true,
+      "actual": 2272.0,
+      "expected": 2272
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_liabilities_2025",
+      "passed": true,
+      "actual": -975.0,
+      "expected": -975
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_liabilities_2024",
+      "passed": true,
+      "actual": 749.0,
+      "expected": 749
+    },
+    {
+      "check": "docx_vs_html:cf_change_other_long_term_liabilities_2023",
+      "passed": true,
+      "actual": 553.0,
+      "expected": 553
+    },
+    {
+      "check": "docx_vs_html:operating_cash_flow_2025",
+      "passed": true,
+      "actual": 136162.0,
+      "expected": 136162
+    },
+    {
+      "check": "docx_vs_html:operating_cash_flow_2024",
+      "passed": true,
+      "actual": 118548.0,
+      "expected": 118548
+    },
+    {
+      "check": "docx_vs_html:operating_cash_flow_2023",
+      "passed": true,
+      "actual": 87582.0,
+      "expected": 87582
+    },
+    {
+      "check": "docx_vs_html:debt_short_maturity_net_cash_flow_2025",
+      "passed": true,
+      "actual": -5746.0,
+      "expected": -5746
+    },
+    {
+      "check": "docx_vs_html:debt_short_maturity_net_cash_flow_2024",
+      "passed": true,
+      "actual": 5250.0,
+      "expected": 5250
+    },
+    {
+      "check": "docx_vs_html:debt_short_maturity_net_cash_flow_2023",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0
+    },
+    {
+      "check": "docx_vs_html:debt_issuance_cash_flow_2025",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0
+    },
+    {
+      "check": "docx_vs_html:debt_issuance_cash_flow_2024",
+      "passed": true,
+      "actual": 24395.0,
+      "expected": 24395
+    },
+    {
+      "check": "docx_vs_html:debt_issuance_cash_flow_2023",
+      "passed": true,
+      "actual": 0.0,
+      "expected": 0
+    },
+    {
+      "check": "docx_vs_html:debt_repayment_cash_flow_2025",
+      "passed": true,
+      "actual": -3216.0,
+      "expected": -3216
+    },
+    {
+      "check": "docx_vs_html:debt_repayment_cash_flow_2024",
+      "passed": true,
+      "actual": -29070.0,
+      "expected": -29070
+    },
+    {
+      "check": "docx_vs_html:debt_repayment_cash_flow_2023",
+      "passed": true,
+      "actual": -2750.0,
+      "expected": -2750
+    },
+    {
+      "check": "docx_vs_html:common_stock_issuance_cash_flow_2025",
+      "passed": true,
+      "actual": 2056.0,
+      "expected": 2056
+    },
+    {
+      "check": "docx_vs_html:common_stock_issuance_cash_flow_2024",
+      "passed": true,
+      "actual": 2002.0,
+      "expected": 2002
+    },
+    {
+      "check": "docx_vs_html:common_stock_issuance_cash_flow_2023",
+      "passed": true,
+      "actual": 1866.0,
+      "expected": 1866
+    },
+    {
+      "check": "docx_vs_html:share_repurchases_cash_flow_2025",
+      "passed": true,
+      "actual": -18420.0,
+      "expected": -18420
+    },
+    {
+      "check": "docx_vs_html:share_repurchases_cash_flow_2024",
+      "passed": true,
+      "actual": -17254.0,
+      "expected": -17254
+    },
+    {
+      "check": "docx_vs_html:share_repurchases_cash_flow_2023",
+      "passed": true,
+      "actual": -22245.0,
+      "expected": -22245
+    },
+    {
+      "check": "docx_vs_html:dividends_cash_flow_2025",
+      "passed": true,
+      "actual": -24082.0,
+      "expected": -24082
+    },
+    {
+      "check": "docx_vs_html:dividends_cash_flow_2024",
+      "passed": true,
+      "actual": -21771.0,
+      "expected": -21771
+    },
+    {
+      "check": "docx_vs_html:dividends_cash_flow_2023",
+      "passed": true,
+      "actual": -19800.0,
+      "expected": -19800
+    },
+    {
+      "check": "docx_vs_html:financing_other_net_cash_flow_2025",
+      "passed": true,
+      "actual": -2291.0,
+      "expected": -2291
+    },
+    {
+      "check": "docx_vs_html:financing_other_net_cash_flow_2024",
+      "passed": true,
+      "actual": -1309.0,
+      "expected": -1309
+    },
+    {
+      "check": "docx_vs_html:financing_other_net_cash_flow_2023",
+      "passed": true,
+      "actual": -1006.0,
+      "expected": -1006
+    },
+    {
+      "check": "docx_vs_html:financing_cash_flow_2025",
+      "passed": true,
+      "actual": -51699.0,
+      "expected": -51699
+    },
+    {
+      "check": "docx_vs_html:financing_cash_flow_2024",
+      "passed": true,
+      "actual": -37757.0,
+      "expected": -37757
+    },
+    {
+      "check": "docx_vs_html:financing_cash_flow_2023",
+      "passed": true,
+      "actual": -43935.0,
+      "expected": -43935
+    },
+    {
+      "check": "docx_vs_html:cash_additions_property_equipment_2025",
+      "passed": true,
+      "actual": -64551.0,
+      "expected": -64551
+    },
+    {
+      "check": "docx_vs_html:cash_additions_property_equipment_2024",
+      "passed": true,
+      "actual": -44477.0,
+      "expected": -44477
+    },
+    {
+      "check": "docx_vs_html:cash_additions_property_equipment_2023",
+      "passed": true,
+      "actual": -28107.0,
+      "expected": -28107
+    },
+    {
+      "check": "docx_vs_html:acquisitions_intangibles_other_assets_cash_flow_2025",
+      "passed": true,
+      "actual": -5978.0,
+      "expected": -5978
+    },
+    {
+      "check": "docx_vs_html:acquisitions_intangibles_other_assets_cash_flow_2024",
+      "passed": true,
+      "actual": -69132.0,
+      "expected": -69132
+    },
+    {
+      "check": "docx_vs_html:acquisitions_intangibles_other_assets_cash_flow_2023",
+      "passed": true,
+      "actual": -1670.0,
+      "expected": -1670
+    },
+    {
+      "check": "docx_vs_html:investment_purchases_cash_flow_2025",
+      "passed": true,
+      "actual": -29775.0,
+      "expected": -29775
+    },
+    {
+      "check": "docx_vs_html:investment_purchases_cash_flow_2024",
+      "passed": true,
+      "actual": -17732.0,
+      "expected": -17732
+    },
+    {
+      "check": "docx_vs_html:investment_purchases_cash_flow_2023",
+      "passed": true,
+      "actual": -37651.0,
+      "expected": -37651
+    },
+    {
+      "check": "docx_vs_html:investment_maturities_cash_flow_2025",
+      "passed": true,
+      "actual": 16079.0,
+      "expected": 16079
+    },
+    {
+      "check": "docx_vs_html:investment_maturities_cash_flow_2024",
+      "passed": true,
+      "actual": 24775.0,
+      "expected": 24775
+    },
+    {
+      "check": "docx_vs_html:investment_maturities_cash_flow_2023",
+      "passed": true,
+      "actual": 33510.0,
+      "expected": 33510
+    },
+    {
+      "check": "docx_vs_html:investment_sales_cash_flow_2025",
+      "passed": true,
+      "actual": 9309.0,
+      "expected": 9309
+    },
+    {
+      "check": "docx_vs_html:investment_sales_cash_flow_2024",
+      "passed": true,
+      "actual": 10894.0,
+      "expected": 10894
+    },
+    {
+      "check": "docx_vs_html:investment_sales_cash_flow_2023",
+      "passed": true,
+      "actual": 14354.0,
+      "expected": 14354
+    },
+    {
+      "check": "docx_vs_html:investing_other_net_cash_flow_2025",
+      "passed": true,
+      "actual": 2317.0,
+      "expected": 2317
+    },
+    {
+      "check": "docx_vs_html:investing_other_net_cash_flow_2024",
+      "passed": true,
+      "actual": -1298.0,
+      "expected": -1298
+    },
+    {
+      "check": "docx_vs_html:investing_other_net_cash_flow_2023",
+      "passed": true,
+      "actual": -3116.0,
+      "expected": -3116
+    },
+    {
+      "check": "docx_vs_html:investing_cash_flow_2025",
+      "passed": true,
+      "actual": -72599.0,
+      "expected": -72599
+    },
+    {
+      "check": "docx_vs_html:investing_cash_flow_2024",
+      "passed": true,
+      "actual": -96970.0,
+      "expected": -96970
+    },
+    {
+      "check": "docx_vs_html:investing_cash_flow_2023",
+      "passed": true,
+      "actual": -22680.0,
+      "expected": -22680
+    },
+    {
+      "check": "docx_vs_html:fx_effect_cash_2025",
+      "passed": true,
+      "actual": 63.0,
+      "expected": 63
+    },
+    {
+      "check": "docx_vs_html:fx_effect_cash_2024",
+      "passed": true,
+      "actual": -210.0,
+      "expected": -210
+    },
+    {
+      "check": "docx_vs_html:fx_effect_cash_2023",
+      "passed": true,
+      "actual": -194.0,
+      "expected": -194
+    },
+    {
+      "check": "docx_vs_html:net_change_cash_2025",
+      "passed": true,
+      "actual": 11927.0,
+      "expected": 11927
+    },
+    {
+      "check": "docx_vs_html:net_change_cash_2024",
+      "passed": true,
+      "actual": -16389.0,
+      "expected": -16389
+    },
+    {
+      "check": "docx_vs_html:net_change_cash_2023",
+      "passed": true,
+      "actual": 20773.0,
+      "expected": 20773
+    },
+    {
+      "check": "docx_vs_html:cash_beginning_period_2025",
+      "passed": true,
+      "actual": 18315.0,
+      "expected": 18315
+    },
+    {
+      "check": "docx_vs_html:cash_beginning_period_2024",
+      "passed": true,
+      "actual": 34704.0,
+      "expected": 34704
+    },
+    {
+      "check": "docx_vs_html:cash_beginning_period_2023",
+      "passed": true,
+      "actual": 13931.0,
+      "expected": 13931
+    },
+    {
+      "check": "docx_vs_html:cash_end_period_2025",
+      "passed": true,
+      "actual": 30242.0,
+      "expected": 30242
+    },
+    {
+      "check": "docx_vs_html:cash_end_period_2024",
+      "passed": true,
+      "actual": 18315.0,
+      "expected": 18315
+    },
+    {
+      "check": "docx_vs_html:cash_end_period_2023",
+      "passed": true,
+      "actual": 34704.0,
+      "expected": 34704
+    }
+  ],
+  "docx_html_crosschecks": [
+    {
+      "fact_id": "product_revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 6,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "63,946"
+    },
+    {
+      "fact_id": "product_revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 6,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "64,773"
+    },
+    {
+      "fact_id": "product_revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 6,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "64,699"
+    },
+    {
+      "fact_id": "service_other_revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 7,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "217,778"
+    },
+    {
+      "fact_id": "service_other_revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 7,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "180,349"
+    },
+    {
+      "fact_id": "service_other_revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 7,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "147,216"
+    },
+    {
+      "fact_id": "revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "281,724"
+    },
+    {
+      "fact_id": "revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "245,122"
+    },
+    {
+      "fact_id": "revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "211,915"
+    },
+    {
+      "fact_id": "product_cost_of_revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "13,501"
+    },
+    {
+      "fact_id": "product_cost_of_revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "15,272"
+    },
+    {
+      "fact_id": "product_cost_of_revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "17,804"
+    },
+    {
+      "fact_id": "service_other_cost_of_revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "74,330"
+    },
+    {
+      "fact_id": "service_other_cost_of_revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "58,842"
+    },
+    {
+      "fact_id": "service_other_cost_of_revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "48,059"
+    },
+    {
+      "fact_id": "cost_of_revenue_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "87,831"
+    },
+    {
+      "fact_id": "cost_of_revenue_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "74,114"
+    },
+    {
+      "fact_id": "cost_of_revenue_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "65,863"
+    },
+    {
+      "fact_id": "gross_profit_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "193,893"
+    },
+    {
+      "fact_id": "gross_profit_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "171,008"
+    },
+    {
+      "fact_id": "gross_profit_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "146,052"
+    },
+    {
+      "fact_id": "research_development_expense_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 22,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "32,488"
+    },
+    {
+      "fact_id": "research_development_expense_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 22,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "29,510"
+    },
+    {
+      "fact_id": "research_development_expense_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 22,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "27,195"
+    },
+    {
+      "fact_id": "sales_marketing_expense_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 23,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "25,654"
+    },
+    {
+      "fact_id": "sales_marketing_expense_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 23,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "24,456"
+    },
+    {
+      "fact_id": "sales_marketing_expense_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 23,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "22,759"
+    },
+    {
+      "fact_id": "general_administrative_expense_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "7,223"
+    },
+    {
+      "fact_id": "general_administrative_expense_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "7,609"
+    },
+    {
+      "fact_id": "general_administrative_expense_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "7,575"
+    },
+    {
+      "fact_id": "operating_income_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 27,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "128,528"
+    },
+    {
+      "fact_id": "operating_income_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 27,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "109,433"
+    },
+    {
+      "fact_id": "operating_income_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 27,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "88,523"
+    },
+    {
+      "fact_id": "other_income_expense_net_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(4,901)"
+    },
+    {
+      "fact_id": "other_income_expense_net_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(1,646)"
+    },
+    {
+      "fact_id": "other_income_expense_net_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "788"
+    },
+    {
+      "fact_id": "pretax_income_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "123,627"
+    },
+    {
+      "fact_id": "pretax_income_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "107,787"
+    },
+    {
+      "fact_id": "pretax_income_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "89,311"
+    },
+    {
+      "fact_id": "income_tax_expense_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "21,795"
+    },
+    {
+      "fact_id": "income_tax_expense_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "19,651"
+    },
+    {
+      "fact_id": "income_tax_expense_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "16,950"
+    },
+    {
+      "fact_id": "net_income_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 35,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "101,832"
+    },
+    {
+      "fact_id": "net_income_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 35,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "88,136"
+    },
+    {
+      "fact_id": "net_income_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 35,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "72,361"
+    },
+    {
+      "fact_id": "basic_eps_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 39,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "13.70"
+    },
+    {
+      "fact_id": "basic_eps_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 39,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "11.86"
+    },
+    {
+      "fact_id": "basic_eps_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 39,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "9.72"
+    },
+    {
+      "fact_id": "diluted_eps_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 40,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "13.64"
+    },
+    {
+      "fact_id": "diluted_eps_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 40,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "11.80"
+    },
+    {
+      "fact_id": "diluted_eps_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 40,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "9.68"
+    },
+    {
+      "fact_id": "weighted_average_basic_shares_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "7,433"
+    },
+    {
+      "fact_id": "weighted_average_basic_shares_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "7,431"
+    },
+    {
+      "fact_id": "weighted_average_basic_shares_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "7,446"
+    },
+    {
+      "fact_id": "weighted_average_diluted_shares_2025",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "7,465"
+    },
+    {
+      "fact_id": "weighted_average_diluted_shares_2024",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "7,469"
+    },
+    {
+      "fact_id": "weighted_average_diluted_shares_2023",
+      "docx_table_index_zero_based": 22,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "7,472"
+    },
+    {
+      "fact_id": "cash_equivalents_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 7,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "30,242"
+    },
+    {
+      "fact_id": "cash_equivalents_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 7,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "18,315"
+    },
+    {
+      "fact_id": "short_term_investments_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 8,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "64,323"
+    },
+    {
+      "fact_id": "short_term_investments_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 8,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "57,228"
+    },
+    {
+      "fact_id": "cash_equivalents_short_term_investments_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 11,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "94,565"
+    },
+    {
+      "fact_id": "cash_equivalents_short_term_investments_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 11,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "75,543"
+    },
+    {
+      "fact_id": "accounts_receivable_net_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 12,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "69,905"
+    },
+    {
+      "fact_id": "accounts_receivable_net_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 12,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "56,924"
+    },
+    {
+      "fact_id": "inventories_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 13,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "938"
+    },
+    {
+      "fact_id": "inventories_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 13,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "1,246"
+    },
+    {
+      "fact_id": "other_current_assets_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "25,723"
+    },
+    {
+      "fact_id": "other_current_assets_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "26,021"
+    },
+    {
+      "fact_id": "current_assets_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 17,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "191,131"
+    },
+    {
+      "fact_id": "current_assets_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 17,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "159,734"
+    },
+    {
+      "fact_id": "property_equipment_net_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "204,966"
+    },
+    {
+      "fact_id": "property_equipment_net_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "135,591"
+    },
+    {
+      "fact_id": "operating_lease_rou_assets_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 19,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "24,823"
+    },
+    {
+      "fact_id": "operating_lease_rou_assets_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 19,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "18,961"
+    },
+    {
+      "fact_id": "equity_other_investments_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 20,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "15,405"
+    },
+    {
+      "fact_id": "equity_other_investments_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 20,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "14,600"
+    },
+    {
+      "fact_id": "goodwill_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "119,509"
+    },
+    {
+      "fact_id": "goodwill_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "119,220"
+    },
+    {
+      "fact_id": "intangibles_net_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 22,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "22,604"
+    },
+    {
+      "fact_id": "intangibles_net_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 22,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "27,597"
+    },
+    {
+      "fact_id": "other_long_term_assets_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 23,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "40,565"
+    },
+    {
+      "fact_id": "other_long_term_assets_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 23,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "36,460"
+    },
+    {
+      "fact_id": "assets_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 26,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "619,003"
+    },
+    {
+      "fact_id": "assets_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 26,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "512,163"
+    },
+    {
+      "fact_id": "accounts_payable_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "27,724"
+    },
+    {
+      "fact_id": "accounts_payable_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "21,996"
+    },
+    {
+      "fact_id": "short_term_debt_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "0"
+    },
+    {
+      "fact_id": "short_term_debt_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "6,693"
+    },
+    {
+      "fact_id": "current_long_term_debt_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 33,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "2,999"
+    },
+    {
+      "fact_id": "current_long_term_debt_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 33,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "2,249"
+    },
+    {
+      "fact_id": "accrued_compensation_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 34,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "13,709"
+    },
+    {
+      "fact_id": "accrued_compensation_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 34,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "12,564"
+    },
+    {
+      "fact_id": "current_income_taxes_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 35,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "7,211"
+    },
+    {
+      "fact_id": "current_income_taxes_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 35,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "5,017"
+    },
+    {
+      "fact_id": "current_unearned_revenue_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 36,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "64,555"
+    },
+    {
+      "fact_id": "current_unearned_revenue_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 36,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "57,582"
+    },
+    {
+      "fact_id": "other_current_liabilities_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 37,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "25,020"
+    },
+    {
+      "fact_id": "other_current_liabilities_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 37,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "19,185"
+    },
+    {
+      "fact_id": "current_liabilities_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 40,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "141,218"
+    },
+    {
+      "fact_id": "current_liabilities_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 40,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "125,286"
+    },
+    {
+      "fact_id": "long_term_debt_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 41,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "40,152"
+    },
+    {
+      "fact_id": "long_term_debt_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 41,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "42,688"
+    },
+    {
+      "fact_id": "long_term_income_taxes_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 42,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "25,986"
+    },
+    {
+      "fact_id": "long_term_income_taxes_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 42,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "27,931"
+    },
+    {
+      "fact_id": "long_term_unearned_revenue_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "2,710"
+    },
+    {
+      "fact_id": "long_term_unearned_revenue_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "2,602"
+    },
+    {
+      "fact_id": "deferred_income_tax_liabilities_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "2,835"
+    },
+    {
+      "fact_id": "deferred_income_tax_liabilities_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "2,618"
+    },
+    {
+      "fact_id": "operating_lease_liabilities_noncurrent_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 45,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "17,437"
+    },
+    {
+      "fact_id": "operating_lease_liabilities_noncurrent_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 45,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "15,497"
+    },
+    {
+      "fact_id": "other_long_term_liabilities_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 46,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "45,186"
+    },
+    {
+      "fact_id": "other_long_term_liabilities_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 46,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "27,064"
+    },
+    {
+      "fact_id": "liabilities_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 49,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "275,524"
+    },
+    {
+      "fact_id": "liabilities_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 49,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "243,686"
+    },
+    {
+      "fact_id": "common_stock_paid_in_capital_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 54,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "109,095"
+    },
+    {
+      "fact_id": "common_stock_paid_in_capital_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 54,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "100,923"
+    },
+    {
+      "fact_id": "retained_earnings_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 55,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "237,731"
+    },
+    {
+      "fact_id": "retained_earnings_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 55,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "173,144"
+    },
+    {
+      "fact_id": "accumulated_other_comprehensive_loss_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 56,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(3,347)"
+    },
+    {
+      "fact_id": "accumulated_other_comprehensive_loss_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 56,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(5,590)"
+    },
+    {
+      "fact_id": "stockholders_equity_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 59,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "343,479"
+    },
+    {
+      "fact_id": "stockholders_equity_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 59,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "268,477"
+    },
+    {
+      "fact_id": "liabilities_equity_2025",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 62,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "619,003"
+    },
+    {
+      "fact_id": "liabilities_equity_2024",
+      "docx_table_index_zero_based": 24,
+      "docx_row_index_zero_based": 62,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "512,163"
+    },
+    {
+      "fact_id": "cf_depreciation_amortization_other_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 8,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "34,153"
+    },
+    {
+      "fact_id": "cf_depreciation_amortization_other_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 8,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "22,287"
+    },
+    {
+      "fact_id": "cf_depreciation_amortization_other_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 8,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "13,861"
+    },
+    {
+      "fact_id": "stock_based_compensation_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 9,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "11,974"
+    },
+    {
+      "fact_id": "stock_based_compensation_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 9,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "10,734"
+    },
+    {
+      "fact_id": "stock_based_compensation_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 9,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "9,611"
+    },
+    {
+      "fact_id": "cf_recognized_investment_derivative_losses_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "609"
+    },
+    {
+      "fact_id": "cf_recognized_investment_derivative_losses_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "305"
+    },
+    {
+      "fact_id": "cf_recognized_investment_derivative_losses_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 10,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "196"
+    },
+    {
+      "fact_id": "cf_deferred_income_taxes_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 11,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(7,056)"
+    },
+    {
+      "fact_id": "cf_deferred_income_taxes_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 11,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(4,738)"
+    },
+    {
+      "fact_id": "cf_deferred_income_taxes_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 11,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(6,059)"
+    },
+    {
+      "fact_id": "cf_change_accounts_receivable_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 13,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(10,581)"
+    },
+    {
+      "fact_id": "cf_change_accounts_receivable_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 13,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(7,191)"
+    },
+    {
+      "fact_id": "cf_change_accounts_receivable_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 13,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(4,087)"
+    },
+    {
+      "fact_id": "cf_change_inventories_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "309"
+    },
+    {
+      "fact_id": "cf_change_inventories_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "1,284"
+    },
+    {
+      "fact_id": "cf_change_inventories_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 14,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "1,242"
+    },
+    {
+      "fact_id": "cf_change_other_current_assets_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(3,044)"
+    },
+    {
+      "fact_id": "cf_change_other_current_assets_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(1,648)"
+    },
+    {
+      "fact_id": "cf_change_other_current_assets_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 15,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(1,991)"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_assets_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 16,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(2,950)"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_assets_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 16,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(6,817)"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_assets_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 16,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(2,833)"
+    },
+    {
+      "fact_id": "cf_change_accounts_payable_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 17,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "569"
+    },
+    {
+      "fact_id": "cf_change_accounts_payable_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 17,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "3,545"
+    },
+    {
+      "fact_id": "cf_change_accounts_payable_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 17,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(2,721)"
+    },
+    {
+      "fact_id": "cf_change_unearned_revenue_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "5,438"
+    },
+    {
+      "fact_id": "cf_change_unearned_revenue_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "5,348"
+    },
+    {
+      "fact_id": "cf_change_unearned_revenue_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 18,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "5,535"
+    },
+    {
+      "fact_id": "cf_change_income_taxes_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 19,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(38)"
+    },
+    {
+      "fact_id": "cf_change_income_taxes_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 19,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "1,687"
+    },
+    {
+      "fact_id": "cf_change_income_taxes_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 19,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(358)"
+    },
+    {
+      "fact_id": "cf_change_other_current_liabilities_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 20,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "5,922"
+    },
+    {
+      "fact_id": "cf_change_other_current_liabilities_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 20,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "4,867"
+    },
+    {
+      "fact_id": "cf_change_other_current_liabilities_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 20,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "2,272"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_liabilities_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(975)"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_liabilities_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "749"
+    },
+    {
+      "fact_id": "cf_change_other_long_term_liabilities_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 21,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "553"
+    },
+    {
+      "fact_id": "operating_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "136,162"
+    },
+    {
+      "fact_id": "operating_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "118,548"
+    },
+    {
+      "fact_id": "operating_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 24,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "87,582"
+    },
+    {
+      "fact_id": "debt_short_maturity_net_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(5,746)"
+    },
+    {
+      "fact_id": "debt_short_maturity_net_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "5,250"
+    },
+    {
+      "fact_id": "debt_short_maturity_net_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 28,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "0"
+    },
+    {
+      "fact_id": "debt_issuance_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 29,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "0"
+    },
+    {
+      "fact_id": "debt_issuance_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 29,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "24,395"
+    },
+    {
+      "fact_id": "debt_issuance_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 29,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "0"
+    },
+    {
+      "fact_id": "debt_repayment_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 30,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(3,216)"
+    },
+    {
+      "fact_id": "debt_repayment_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 30,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(29,070)"
+    },
+    {
+      "fact_id": "debt_repayment_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 30,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(2,750)"
+    },
+    {
+      "fact_id": "common_stock_issuance_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "2,056"
+    },
+    {
+      "fact_id": "common_stock_issuance_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "2,002"
+    },
+    {
+      "fact_id": "common_stock_issuance_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 31,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "1,866"
+    },
+    {
+      "fact_id": "share_repurchases_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(18,420)"
+    },
+    {
+      "fact_id": "share_repurchases_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(17,254)"
+    },
+    {
+      "fact_id": "share_repurchases_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 32,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(22,245)"
+    },
+    {
+      "fact_id": "dividends_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 33,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(24,082)"
+    },
+    {
+      "fact_id": "dividends_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 33,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(21,771)"
+    },
+    {
+      "fact_id": "dividends_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 33,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(19,800)"
+    },
+    {
+      "fact_id": "financing_other_net_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 34,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(2,291)"
+    },
+    {
+      "fact_id": "financing_other_net_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 34,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(1,309)"
+    },
+    {
+      "fact_id": "financing_other_net_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 34,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(1,006)"
+    },
+    {
+      "fact_id": "financing_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 37,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(51,699)"
+    },
+    {
+      "fact_id": "financing_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 37,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(37,757)"
+    },
+    {
+      "fact_id": "financing_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 37,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(43,935)"
+    },
+    {
+      "fact_id": "cash_additions_property_equipment_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 41,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(64,551)"
+    },
+    {
+      "fact_id": "cash_additions_property_equipment_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 41,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(44,477)"
+    },
+    {
+      "fact_id": "cash_additions_property_equipment_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 41,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(28,107)"
+    },
+    {
+      "fact_id": "acquisitions_intangibles_other_assets_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 42,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(5,978)"
+    },
+    {
+      "fact_id": "acquisitions_intangibles_other_assets_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 42,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(69,132)"
+    },
+    {
+      "fact_id": "acquisitions_intangibles_other_assets_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 42,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(1,670)"
+    },
+    {
+      "fact_id": "investment_purchases_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(29,775)"
+    },
+    {
+      "fact_id": "investment_purchases_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(17,732)"
+    },
+    {
+      "fact_id": "investment_purchases_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 43,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(37,651)"
+    },
+    {
+      "fact_id": "investment_maturities_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "16,079"
+    },
+    {
+      "fact_id": "investment_maturities_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "24,775"
+    },
+    {
+      "fact_id": "investment_maturities_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 44,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "33,510"
+    },
+    {
+      "fact_id": "investment_sales_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 45,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "9,309"
+    },
+    {
+      "fact_id": "investment_sales_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 45,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "10,894"
+    },
+    {
+      "fact_id": "investment_sales_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 45,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "14,354"
+    },
+    {
+      "fact_id": "investing_other_net_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 46,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "2,317"
+    },
+    {
+      "fact_id": "investing_other_net_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 46,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(1,298)"
+    },
+    {
+      "fact_id": "investing_other_net_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 46,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(3,116)"
+    },
+    {
+      "fact_id": "investing_cash_flow_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 49,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "(72,599)"
+    },
+    {
+      "fact_id": "investing_cash_flow_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 49,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(96,970)"
+    },
+    {
+      "fact_id": "investing_cash_flow_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 49,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(22,680)"
+    },
+    {
+      "fact_id": "fx_effect_cash_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 52,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "63"
+    },
+    {
+      "fact_id": "fx_effect_cash_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 52,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(210)"
+    },
+    {
+      "fact_id": "fx_effect_cash_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 52,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "(194)"
+    },
+    {
+      "fact_id": "net_change_cash_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 55,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "11,927"
+    },
+    {
+      "fact_id": "net_change_cash_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 55,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "(16,389)"
+    },
+    {
+      "fact_id": "net_change_cash_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 55,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "20,773"
+    },
+    {
+      "fact_id": "cash_beginning_period_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 56,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "18,315"
+    },
+    {
+      "fact_id": "cash_beginning_period_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 56,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "34,704"
+    },
+    {
+      "fact_id": "cash_beginning_period_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 56,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "13,931"
+    },
+    {
+      "fact_id": "cash_end_period_2025",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 59,
+      "docx_value_cell_index_zero_based": 3,
+      "docx_original_text": "30,242"
+    },
+    {
+      "fact_id": "cash_end_period_2024",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 59,
+      "docx_value_cell_index_zero_based": 7,
+      "docx_original_text": "18,315"
+    },
+    {
+      "fact_id": "cash_end_period_2023",
+      "docx_table_index_zero_based": 25,
+      "docx_row_index_zero_based": 59,
+      "docx_value_cell_index_zero_based": 11,
+      "docx_original_text": "34,704"
+    }
+  ],
+  "scope": "Source SHA, stated accounting identities, and independent HTML/DOCX extraction; no forecast, DCF correctness, or professional review is certified."
+}

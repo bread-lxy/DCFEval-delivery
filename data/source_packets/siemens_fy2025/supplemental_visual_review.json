@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-11-27T02:41:35.885599+00:00",
+  "reviewer_type": "AI",
+  "professional_human_review": false,
+  "visual_pages_reviewed": 9,
+  "supplemental_facts_sha256": "56512f1eb851aa902de4377356b39c23e4854f47e5fd9ba110bc9a0acbc84bb5",
+  "records": [
+    {
+      "source_id": "siemens_2025_cfs",
+      "pdf_page_1based": 29,
+      "printed_page": 27,
+      "pdf_sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+      "image": "page_checks\\supplement_siemens_2025_cfs_p29.png",
+      "image_sha256": "a0db10412e5d220d50f371614893a0ffbea2259bf1610ad70e575165f5b615a4",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看两张资本表：Allocated equity 3179/3110；SFS debt 28898/28699；表后说明按业务风险分配且不同于账面权益；债务调节表使用负号。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_cfs",
+      "pdf_page_1based": 42,
+      "printed_page": 40,
+      "pdf_sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+      "image": "page_checks\\supplement_siemens_2025_cfs_p42.png",
+      "image_sha256": "b59bdc4d5f1981026118f798821cafdf9e9c92fd20c40c54379f4f350bcbd1f7",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看横向分部表：2025/2024双列、外部/内部/总收入及Profit/Assets/FCF/Capex/D&A+impairments；DI 2025 Assets 为22885。确认集团内部收入横线，未视作零。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_management",
+      "pdf_page_1based": 14,
+      "printed_page": 12,
+      "pdf_sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a",
+      "image": "page_checks\\supplement_siemens_2025_management_p14.png",
+      "image_sha256": "d881b86de0832d632b1a1d4d874a4c2f99313bacac11f1cb88e3135ece026ad5",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看 SFS 现金流段落和中央调节表：747/785，−696/−22，−1443/−806；税后ROE17.0%/17.6%，分配权益与ROE定义分开记录。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_cfs",
+      "pdf_page_1based": 44,
+      "printed_page": 42,
+      "pdf_sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+      "image": "page_checks\\supplement_siemens_2025_cfs_p44.png",
+      "image_sha256": "6da142ff547996a3ca60392ac226b0d1aaff6c7e654717eb72855f8a046729cf",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看分部利润、资产、FCF、资本开支、折旧摊销减值定义，以及中央四项利润调节及双年比较。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_cfs",
+      "pdf_page_1based": 15,
+      "printed_page": 13,
+      "pdf_sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+      "image": "page_checks\\supplement_siemens_2025_cfs_p15.png",
+      "image_sha256": "330b71536af83b36d2d63de9e27ebc84816c71b8ea6d327586ef66ebed4942d0",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看中国配线业务处置368及收益349；SFS印度投资244/201及162/131位于Note4。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_management",
+      "pdf_page_1based": 11,
+      "printed_page": 9,
+      "pdf_sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a",
+      "image": "page_checks\\supplement_siemens_2025_management_p11.png",
+      "image_sha256": "8bbcc0a6f8288a442e6603220367e97ce34dec576f28a57e9f21a50d42fc71c3",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看SI Profit说明，配线业务处置收益影响FY2025 Profit及profitability。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_cfs",
+      "pdf_page_1based": 43,
+      "printed_page": 41,
+      "pdf_sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+      "image": "page_checks\\supplement_siemens_2025_cfs_p43.png",
+      "image_sha256": "f4bf4b1dacf38c07d554eb0675b8911b423e03dc63620828629819f69494538f",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看分部持续经营范围、内部租赁例外、工业Profit定义及中央项目组成。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_management",
+      "pdf_page_1based": 6,
+      "printed_page": 4,
+      "pdf_sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a",
+      "image": "page_checks\\supplement_siemens_2025_management_p6.png",
+      "image_sha256": "7d27cd45f70c56e1b42b9222c4cefbd35c344b0e9be6409cb47e60acd72db238",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看SFS税后ROE使用平均分配权益的定义。",
+      "status": "consistent_with_supplemental_record"
+    },
+    {
+      "source_id": "siemens_2025_management",
+      "pdf_page_1based": 20,
+      "printed_page": 18,
+      "pdf_sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a",
+      "image": "page_checks\\supplement_siemens_2025_management_p20.png",
+      "image_sha256": "1d89d12186ac6c31d8b0e533be150f3605677a9e9b769a1cfacce98bea7b03d7",
+      "method": "PyMuPDF render at 1.65x; image actually opened using view_image and inspected by AI reviewer",
+      "observations_zh": "已查看融资应收款变化−1496明列SFS，并在表后说明主要与SFS债务业务有关。",
+      "status": "consistent_with_supplemental_record"
+    }
+  ],
+  "scope": "资料事实、定义、年份及列位置核查；未评价预测或估值。"
+}

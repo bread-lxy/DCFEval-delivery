@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "family": "moderna_fy2025",
+  "issuer": "Moderna, Inc.",
+  "cik": "0001682852",
+  "documents": [
+    {
+      "source_id": "mrna_fy2025_10k_pdf",
+      "title": "Moderna, Inc. FY2025 annual report; ARS containing Form 10-K",
+      "local_path": "sources/issuer_2025_annual_report.pdf",
+      "url": "https://app.quotemedia.com/data/downloadFiling?cdn=be93bf2175da9bedc61e3fa20febd7c0&companyName=Moderna+Inc.&dateFiled=2026-03-16&formDescription=Annual+Report+to+Security+Holders&formType=ARS&ref=319872904&symbol=MRNA&type=PDF&webmasterId=102691",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
+      "accession": "0001682852-26-000033",
+      "filing_date": "2026-02-20",
+      "published_date": "2026-03-16",
+      "publication_basis": "The archived annual-report PDF was filed as ARS on2026-03-16; the underlying SEC10-K was filed on2026-02-20.",
+      "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+      "bytes": 1215952,
+      "pages": 152,
+      "archive": {
+        "release_url": "https://github.com/bread-lxy/DCFEval/releases/tag/evidence-moderna-source-20261128",
+        "manifest_sha256": "63ef9e6faef0440e0556214f651fa87fceafe8becae99233629ceeee128804fd",
+        "member_path": "issuer_2025_annual_report.pdf",
+        "restore_program_commit": "9499990ee0b8ad418e3629050dccaa68509472ae",
+        "release_tag": "evidence-moderna-source-20261128",
+        "asset_name": "evidence-001.zip",
+        "asset_sha256": "c0c7d19394dc54067e9a4738069c1000dcc92accd680a85bc811996f6f51b39d",
+        "asset_bytes": 18616385
+      }
+    }
+  ]
+}

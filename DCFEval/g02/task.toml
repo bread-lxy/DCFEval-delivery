@@ -1,0 +1,52 @@
+schema_version = "1.4"
+artifacts = [ "/app/output.xlsx", "/app/bindings.json",]
+
+[task]
+name = "dcfeval/g02"
+version = "1.2.0"
+description = ""
+authors = []
+keywords = []
+
+[metadata]
+title = "美元持股平台与Microsoft股份分配"
+category = "financial-modeling"
+commission_id = "G02"
+profile = "usd_dual_calendar"
+source_families = [ "msft_fy2025", "amazon_fy2024_update",]
+difficulty = "empirical_validation_pending"
+blank_workbook = true
+scenarios_are_independent_tasks = false
+
+[verifier]
+network_mode = "no-network"
+timeout_sec = 7860.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+mcp_servers = []
+
+[verifier.environment.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

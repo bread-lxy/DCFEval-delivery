@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "family": "roblox_fy2025",
+  "issuer": "Roblox Corporation",
+  "cik": "0001315098",
+  "documents": [
+    {
+      "source_id": "rblx_fy2025_10k_pdf",
+      "title": "Roblox Corporation FY2025 Form 10-K",
+      "local_path": "sources/issuer_2025_10k.pdf",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001315098/10a8d222-cffe-4762-8037-14f34855646f.pdf",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000024/rblx-20251231.htm",
+      "accession": "0001315098-26-000024",
+      "filing_date": "2026-02-11",
+      "published_date": "2026-02-11",
+      "publication_basis": "The issuer CDN PDF contains the2026-02-11 filed Form10-K; this availability date is retained from the verified source record.",
+      "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+      "bytes": 2585637,
+      "pages": 137,
+      "archive": {
+        "release_url": "https://github.com/bread-lxy/DCFEval/releases/tag/evidence-roblox-source-20261128",
+        "manifest_sha256": "74bb8e90d8064bb51c8d209103afcd0f156c527dc7a4a1a6f90de6f2d0b2bce6",
+        "member_path": "issuer_2025_10k.pdf",
+        "restore_program_commit": "810eff191e97a02477492ba0dd534bc3f31f3ada",
+        "release_tag": "evidence-roblox-source-20261128",
+        "asset_name": "evidence-001.zip",
+        "asset_sha256": "6e9336ab0768aa0acc8c3bcd9c00b6177f435b47b2a0b7a87c275e2e400458c0",
+        "asset_bytes": 4471458
+      }
+    }
+  ]
+}

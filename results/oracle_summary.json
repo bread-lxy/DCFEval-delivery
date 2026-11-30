@@ -1,0 +1,19 @@
+{
+  "verified_utc": "2026-11-28T06:36:13.670233+00:00",
+  "ready": true,
+  "tasks": 12,
+  "task_package_manifest_sha256": "f470c92ff8b5a1af205717808b328c96a2bc61903ecc03d63b3dc4bc82ad2eab",
+  "task_files": 921,
+  "conditions": 1616,
+  "check_positions": 593652,
+  "all_rewards_full": true,
+  "verification_sha256": "843e4a33cc94550beb5d689c64341b77af1006414272b73d77ad351eb12d35ad",
+  "d_free_bytes": 13969514496,
+  "d_total_bytes": 536880345088,
+  "model_calls": 0,
+  "native_calculations_in_local_verification": 0,
+  "raw_zip_bytes": 259270216,
+  "raw_manifest_sha256": "c524f488c7c5358abd10ff28c72a39b44b0f29cfe481dc155942bd15d2b5be60",
+  "private_release_archiving_performed": false
+}
+

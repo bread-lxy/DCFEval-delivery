@@ -1,0 +1,78 @@
+﻿field_id,含义,sheet,cell,unit,absolute_tolerance,relative_tolerance
+parent.equity_value,归属于母公司普通股股东的权益价值,Results,D8,EUR millions,0.000001,1E-8
+parent.value_per_share,母公司每股价值,Results,D9,EUR per share,1E-8,1E-8
+business.core.enterprise_value,核心工业合并税组：经营资产价值,Results,D10,EUR millions,0.000001,1E-8
+business.core.equity_value,核心工业合并税组：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D11,EUR millions,0.000001,1E-8
+business.core.parent_owned_value,核心工业合并税组：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D12,EUR millions,0.000001,1E-8
+business.core.forecast_present_value,核心工业合并税组：明确预测期现金流现值,Results,D13,EUR millions,0.000001,1E-8
+business.core.terminal.cash_flow,核心工业合并税组：稳定期第一年自由现金流,Results,D14,EUR millions,0.000001,1E-8
+business.core.terminal.value,核心工业合并税组：最后明确预测期末的终值,Results,D15,EUR millions,0.000001,1E-8
+business.core.terminal.present_value,核心工业合并税组：终值在估值日的现值,Results,D16,EUR millions,0.000001,1E-8
+business.core.forecast.FY2026.cash_flow,核心工业合并税组：2026-09-30 企业自由现金流,Results,D17,EUR millions,0.000001,1E-8
+business.core.forecast.FY2026.present_value,核心工业合并税组：2026-09-30 现金流现值,Results,D18,EUR millions,0.000001,1E-8
+business.core.forecast.FY2027.cash_flow,核心工业合并税组：2027-09-30 企业自由现金流,Results,D19,EUR millions,0.000001,1E-8
+business.core.forecast.FY2027.present_value,核心工业合并税组：2027-09-30 现金流现值,Results,D20,EUR millions,0.000001,1E-8
+business.core.forecast.FY2028.cash_flow,核心工业合并税组：2028-09-30 企业自由现金流,Results,D21,EUR millions,0.000001,1E-8
+business.core.forecast.FY2028.present_value,核心工业合并税组：2028-09-30 现金流现值,Results,D22,EUR millions,0.000001,1E-8
+business.core.forecast.FY2029.cash_flow,核心工业合并税组：2029-09-30 企业自由现金流,Results,D23,EUR millions,0.000001,1E-8
+business.core.forecast.FY2029.present_value,核心工业合并税组：2029-09-30 现金流现值,Results,D24,EUR millions,0.000001,1E-8
+business.core.forecast.FY2030.cash_flow,核心工业合并税组：2030-09-30 企业自由现金流,Results,D25,EUR millions,0.000001,1E-8
+business.core.forecast.FY2030.present_value,核心工业合并税组：2030-09-30 现金流现值,Results,D26,EUR millions,0.000001,1E-8
+business.core.forecast.FY2031.cash_flow,核心工业合并税组：2031-09-30 企业自由现金流,Results,D27,EUR millions,0.000001,1E-8
+business.core.forecast.FY2031.present_value,核心工业合并税组：2031-09-30 现金流现值,Results,D28,EUR millions,0.000001,1E-8
+business.healthineers.enterprise_value,Healthineers全部业务：经营资产价值,Results,D29,EUR millions,0.000001,1E-8
+business.healthineers.equity_value,Healthineers全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D30,EUR millions,0.000001,1E-8
+business.healthineers.parent_owned_value,Healthineers全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D31,EUR millions,0.000001,1E-8
+business.healthineers.forecast_present_value,Healthineers全部业务：明确预测期现金流现值,Results,D32,EUR millions,0.000001,1E-8
+business.healthineers.terminal.cash_flow,Healthineers全部业务：稳定期第一年自由现金流,Results,D33,EUR millions,0.000001,1E-8
+business.healthineers.terminal.value,Healthineers全部业务：最后明确预测期末的终值,Results,D34,EUR millions,0.000001,1E-8
+business.healthineers.terminal.present_value,Healthineers全部业务：终值在估值日的现值,Results,D35,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2026.cash_flow,Healthineers全部业务：2026-09-30 企业自由现金流,Results,D36,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2026.present_value,Healthineers全部业务：2026-09-30 现金流现值,Results,D37,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2027.cash_flow,Healthineers全部业务：2027-09-30 企业自由现金流,Results,D38,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2027.present_value,Healthineers全部业务：2027-09-30 现金流现值,Results,D39,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2028.cash_flow,Healthineers全部业务：2028-09-30 企业自由现金流,Results,D40,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2028.present_value,Healthineers全部业务：2028-09-30 现金流现值,Results,D41,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2029.cash_flow,Healthineers全部业务：2029-09-30 企业自由现金流,Results,D42,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2029.present_value,Healthineers全部业务：2029-09-30 现金流现值,Results,D43,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2030.cash_flow,Healthineers全部业务：2030-09-30 企业自由现金流,Results,D44,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2030.present_value,Healthineers全部业务：2030-09-30 现金流现值,Results,D45,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2031.cash_flow,Healthineers全部业务：2031-09-30 企业自由现金流,Results,D46,EUR millions,0.000001,1E-8
+business.healthineers.forecast.FY2031.present_value,Healthineers全部业务：2031-09-30 现金流现值,Results,D47,EUR millions,0.000001,1E-8
+business.other_operations.enterprise_value,其余经营活动客户预算：经营资产价值,Results,D48,EUR millions,0.000001,1E-8
+business.other_operations.equity_value,其余经营活动客户预算：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D49,EUR millions,0.000001,1E-8
+business.other_operations.parent_owned_value,其余经营活动客户预算：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D50,EUR millions,0.000001,1E-8
+business.other_operations.forecast_present_value,其余经营活动客户预算：明确预测期现金流现值,Results,D51,EUR millions,0.000001,1E-8
+business.other_operations.terminal.cash_flow,其余经营活动客户预算：稳定期第一年自由现金流,Results,D52,EUR millions,0.000001,1E-8
+business.other_operations.terminal.value,其余经营活动客户预算：最后明确预测期末的终值,Results,D53,EUR millions,0.000001,1E-8
+business.other_operations.terminal.present_value,其余经营活动客户预算：终值在估值日的现值,Results,D54,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2026.cash_flow,其余经营活动客户预算：2026-09-30 企业自由现金流,Results,D55,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2026.present_value,其余经营活动客户预算：2026-09-30 现金流现值,Results,D56,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2027.cash_flow,其余经营活动客户预算：2027-09-30 企业自由现金流,Results,D57,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2027.present_value,其余经营活动客户预算：2027-09-30 现金流现值,Results,D58,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2028.cash_flow,其余经营活动客户预算：2028-09-30 企业自由现金流,Results,D59,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2028.present_value,其余经营活动客户预算：2028-09-30 现金流现值,Results,D60,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2029.cash_flow,其余经营活动客户预算：2029-09-30 企业自由现金流,Results,D61,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2029.present_value,其余经营活动客户预算：2029-09-30 现金流现值,Results,D62,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2030.cash_flow,其余经营活动客户预算：2030-09-30 企业自由现金流,Results,D63,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2030.present_value,其余经营活动客户预算：2030-09-30 现金流现值,Results,D64,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2031.cash_flow,其余经营活动客户预算：2031-09-30 企业自由现金流,Results,D65,EUR millions,0.000001,1E-8
+business.other_operations.forecast.FY2031.present_value,其余经营活动客户预算：2031-09-30 现金流现值,Results,D66,EUR millions,0.000001,1E-8
+business.sfs.equity_value,SFS全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D67,EUR millions,0.000001,1E-8
+business.sfs.parent_owned_value,SFS全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D68,EUR millions,0.000001,1E-8
+business.sfs.forecast_present_value,SFS全部业务：明确预测期现金流现值,Results,D69,EUR millions,0.000001,1E-8
+business.sfs.terminal.cash_flow,SFS全部业务：稳定期第一年自由现金流,Results,D70,EUR millions,0.000001,1E-8
+business.sfs.terminal.value,SFS全部业务：最后明确预测期末的终值,Results,D71,EUR millions,0.000001,1E-8
+business.sfs.terminal.present_value,SFS全部业务：终值在估值日的现值,Results,D72,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2026.cash_flow,SFS全部业务：2026-09-30 股权自由现金流,Results,D73,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2026.present_value,SFS全部业务：2026-09-30 现金流现值,Results,D74,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2027.cash_flow,SFS全部业务：2027-09-30 股权自由现金流,Results,D75,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2027.present_value,SFS全部业务：2027-09-30 现金流现值,Results,D76,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2028.cash_flow,SFS全部业务：2028-09-30 股权自由现金流,Results,D77,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2028.present_value,SFS全部业务：2028-09-30 现金流现值,Results,D78,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2029.cash_flow,SFS全部业务：2029-09-30 股权自由现金流,Results,D79,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2029.present_value,SFS全部业务：2029-09-30 现金流现值,Results,D80,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2030.cash_flow,SFS全部业务：2030-09-30 股权自由现金流,Results,D81,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2030.present_value,SFS全部业务：2030-09-30 现金流现值,Results,D82,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2031.cash_flow,SFS全部业务：2031-09-30 股权自由现金流,Results,D83,EUR millions,0.000001,1E-8
+business.sfs.forecast.FY2031.present_value,SFS全部业务：2031-09-30 现金流现值,Results,D84,EUR millions,0.000001,1E-8

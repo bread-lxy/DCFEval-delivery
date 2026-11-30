@@ -1,0 +1,8 @@
+﻿input_id,含义,单位,期间或时点,source_id,原件定位,口径要求
+facts.moderna.cash,2025年末现金及等价物,USD million,2025-12-31,mrna_fy2025_10k_pdf,PDF第103页，印刷第103页；现金及等价物；2025,"主体范围：Moderna, Inc. and consolidated subsidiaries。保留报告符号；输入披露步长为1.000000 USD million。"
+facts.moderna.current_investments,2025年末流动投资,USD million,2025-12-31,mrna_fy2025_10k_pdf,PDF第103页，印刷第103页；流动投资；2025,"主体范围：Moderna, Inc. and consolidated subsidiaries。保留报告符号；输入披露步长为1.000000 USD million。"
+facts.moderna.debt,2025年末已提取贷款本金,USD million,2025-12-31,mrna_fy2025_10k_pdf,PDF第132页，印刷第132页；已提用定期贷款本金；2025,"主体范围：Moderna, Inc. and consolidated subsidiaries。保留报告符号；输入披露步长为1.000000 USD million。"
+facts.moderna.noncurrent_investments,2025年末非流动投资,USD million,2025-12-31,mrna_fy2025_10k_pdf,PDF第103页，印刷第103页；非流动投资；2025,"主体范围：Moderna, Inc. and consolidated subsidiaries。保留报告符号；输入披露步长为1.000000 USD million。"
+facts.moderna.opening_loss,2025年末无限期美国联邦税务亏损本金,USD million,2025-12-31,mrna_fy2025_10k_pdf,PDF第140页，印刷第140页；联邦无到期税损本金；2025,主体范围：Moderna reported US federal tax-loss pool。保留报告符号；输入披露步长为100.0000000 USD million。 税区：US federal。
+facts.moderna.revenue,FY2025合并收入,USD million,2025-01-01 / 2025-12-31,mrna_fy2025_10k_pdf,PDF第104页，印刷第104页；营业收入；2025,"主体范围：Moderna, Inc. and consolidated subsidiaries。保留报告符号；输入披露步长为1.000000 USD million。"
+facts.moderna.shares,2025年末母公司发行在外普通股数,shares,2025-12-31,mrna_fy2025_10k_pdf,PDF第103页，印刷第103页；年末已发行在外普通股；2025,"主体范围：Moderna, Inc. parent common equity; issuer share count。保留报告符号；输入披露步长为1000000 shares。"

@@ -1,0 +1,31 @@
+{
+  "schema_version": "amazon-update-conditions-v1",
+  "status": "frozen_for_development_reference_verification",
+  "valuation_date": "2025-02-07",
+  "old_information_cutoff": "2025-02-05",
+  "updated_information_cutoff": "2025-02-07",
+  "forecast_years": [2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034],
+  "units": {"amounts": "USD million", "shares": "individual shares", "price": "USD per share", "rates": "decimal fraction"},
+  "provenance": "所有 parameters 均为本任务作者给定的客户条件，不代表 Amazon 管理层预测或实际市场价值。历史事实从允许的原件提取。",
+  "parameters": {
+    "old_q4_revenue_growth": 0.09,
+    "old_ppe_depreciation_ratio": 0.05,
+    "revenue_growth": [0.10, 0.095, 0.09, 0.085, 0.08, 0.07, 0.06, 0.05, 0.04, 0.035],
+    "cash_operating_margin": [0.18, 0.185, 0.19, 0.195, 0.20, 0.205, 0.21, 0.21, 0.21, 0.21],
+    "tax_depreciation_ratio": [0.05, 0.052, 0.054, 0.056, 0.058, 0.06, 0.06, 0.06, 0.06, 0.06],
+    "net_economic_investment_ratio": [0.14, 0.135, 0.13, 0.125, 0.12, 0.115, 0.11, 0.105, 0.10, 0.095],
+    "working_capital_ratio": [-0.04, -0.04, -0.04, -0.04, -0.04, -0.04, -0.04, -0.04, -0.04, -0.04],
+    "base_working_capital_ratio": -0.04,
+    "cash_tax_rate": 0.25,
+    "wacc": 0.09,
+    "terminal_growth": 0.03,
+    "terminal_cash_operating_margin": 0.21,
+    "terminal_tax_depreciation_ratio": 0.06,
+    "terminal_net_economic_investment_ratio": 0.09,
+    "terminal_working_capital_ratio": -0.04,
+    "required_operating_cash": 12000,
+    "nonmarketable_nonoperating_assets": 20000,
+    "opening_capital_payables": 10000,
+    "existing_awards_net_claim": 18000
+  }
+}

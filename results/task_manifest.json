@@ -1,0 +1,19 @@
+{
+  "financial_validation": "not_performed_by_packager",
+  "harbor_version": "0.27.0",
+  "tasks": {
+    "g01": "08238b51325fd54f4882aa4beddc6a3a63812fbbd1b6401eb059445d64f73389",
+    "g02": "de263f2d447233ef0a2d18aafc4e9c99618a53193c638e02c842d125fbdec646",
+    "g03": "d3ca7e8283cda7fbf0295aca4baed3b4484512a8b4163a78ac06460148faacd6",
+    "g04": "f5e9dfb7e00ccba840bbcbd1afec51e8ccdaf77ef299c8f4b395ba93642d4664",
+    "g05": "96270f31273a7187baf1b3ceaa59b88ee6e26a223606e771597d8d11f5fab644",
+    "g06": "a5d5fcefb7c2340df709213cf4fa66e4d85aae9904a1d3162773b73f45165f87",
+    "g07": "7bb5fdca8ed06e1c6f746aecadec31933d3e34c7ad6ec506403985f8d476eaf0",
+    "g08": "c6abaea5d1fc478edb2f7a9e5298a7c9407d7e60ca6246f9194d954083e752f5",
+    "g09": "c48f775add9123d6ec81c4111722713f66ba0d2f278aae2c714465d6fc36581f",
+    "g10": "587f9c72511a7e3b0dc146e2448040ef76239f72573037138871ca6b9082e9a5",
+    "g11": "dc65dd8c85cef8fd4be2e039f29de5adae7c8ade1ef204e43f2c6df590bd572a",
+    "g12": "42b6910f84aea279ba9651185d8ca38aa264aa2dad6b82ebe5573aabfc6f880b"
+  },
+  "version": 1
+}

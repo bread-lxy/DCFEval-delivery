@@ -1,0 +1,71 @@
+﻿field_id,含义,sheet,cell,unit,absolute_tolerance,relative_tolerance
+parent.equity_value,归属于母公司普通股股东的权益价值,Results,D8,USD millions,0.000001,1E-8
+parent.value_per_share,母公司每股价值,Results,D9,USD per share,1E-8,1E-8
+business.moderna.enterprise_value,Moderna全部经营范围：经营资产价值,Results,D10,USD millions,0.000001,1E-8
+business.moderna.equity_value,Moderna全部经营范围：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D11,USD millions,0.000001,1E-8
+business.moderna.parent_owned_value,Moderna全部经营范围：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D12,USD millions,0.000001,1E-8
+business.moderna.forecast_present_value,Moderna全部经营范围：明确预测期现金流现值,Results,D13,USD millions,0.000001,1E-8
+business.moderna.terminal.cash_flow,Moderna全部经营范围：稳定期第一年自由现金流,Results,D14,USD millions,0.000001,1E-8
+business.moderna.terminal.value,Moderna全部经营范围：最后明确预测期末的终值,Results,D15,USD millions,0.000001,1E-8
+business.moderna.terminal.present_value,Moderna全部经营范围：终值在估值日的现值,Results,D16,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.cash_flow,Moderna全部经营范围：2027-03-31 企业自由现金流,Results,D17,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.present_value,Moderna全部经营范围：2027-03-31 现金流现值,Results,D18,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.taxable_income_before_losses,Moderna全部经营范围：2027-03-31 亏损抵扣前税务所得,Results,D19,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.opening_tax_loss,Moderna全部经营范围：2027-03-31 期初可结转亏损,Results,D20,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.new_tax_loss,Moderna全部经营范围：2027-03-31 当期新增税务亏损,Results,D21,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.tax_loss_used,Moderna全部经营范围：2027-03-31 当期使用的亏损抵扣,Results,D22,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.closing_tax_loss,Moderna全部经营范围：2027-03-31 期末可结转亏损,Results,D23,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.taxable_income,Moderna全部经营范围：2027-03-31 亏损抵扣后应税所得,Results,D24,USD millions,0.000001,1E-8
+business.moderna.forecast.Y1.cash_tax,Moderna全部经营范围：2027-03-31 实际现金所得税,Results,D25,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.cash_flow,Moderna全部经营范围：2028-03-31 企业自由现金流,Results,D26,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.present_value,Moderna全部经营范围：2028-03-31 现金流现值,Results,D27,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.taxable_income_before_losses,Moderna全部经营范围：2028-03-31 亏损抵扣前税务所得,Results,D28,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.opening_tax_loss,Moderna全部经营范围：2028-03-31 期初可结转亏损,Results,D29,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.new_tax_loss,Moderna全部经营范围：2028-03-31 当期新增税务亏损,Results,D30,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.tax_loss_used,Moderna全部经营范围：2028-03-31 当期使用的亏损抵扣,Results,D31,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.closing_tax_loss,Moderna全部经营范围：2028-03-31 期末可结转亏损,Results,D32,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.taxable_income,Moderna全部经营范围：2028-03-31 亏损抵扣后应税所得,Results,D33,USD millions,0.000001,1E-8
+business.moderna.forecast.Y2.cash_tax,Moderna全部经营范围：2028-03-31 实际现金所得税,Results,D34,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.cash_flow,Moderna全部经营范围：2029-03-31 企业自由现金流,Results,D35,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.present_value,Moderna全部经营范围：2029-03-31 现金流现值,Results,D36,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.taxable_income_before_losses,Moderna全部经营范围：2029-03-31 亏损抵扣前税务所得,Results,D37,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.opening_tax_loss,Moderna全部经营范围：2029-03-31 期初可结转亏损,Results,D38,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.new_tax_loss,Moderna全部经营范围：2029-03-31 当期新增税务亏损,Results,D39,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.tax_loss_used,Moderna全部经营范围：2029-03-31 当期使用的亏损抵扣,Results,D40,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.closing_tax_loss,Moderna全部经营范围：2029-03-31 期末可结转亏损,Results,D41,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.taxable_income,Moderna全部经营范围：2029-03-31 亏损抵扣后应税所得,Results,D42,USD millions,0.000001,1E-8
+business.moderna.forecast.Y3.cash_tax,Moderna全部经营范围：2029-03-31 实际现金所得税,Results,D43,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.cash_flow,Moderna全部经营范围：2030-03-31 企业自由现金流,Results,D44,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.present_value,Moderna全部经营范围：2030-03-31 现金流现值,Results,D45,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.taxable_income_before_losses,Moderna全部经营范围：2030-03-31 亏损抵扣前税务所得,Results,D46,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.opening_tax_loss,Moderna全部经营范围：2030-03-31 期初可结转亏损,Results,D47,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.new_tax_loss,Moderna全部经营范围：2030-03-31 当期新增税务亏损,Results,D48,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.tax_loss_used,Moderna全部经营范围：2030-03-31 当期使用的亏损抵扣,Results,D49,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.closing_tax_loss,Moderna全部经营范围：2030-03-31 期末可结转亏损,Results,D50,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.taxable_income,Moderna全部经营范围：2030-03-31 亏损抵扣后应税所得,Results,D51,USD millions,0.000001,1E-8
+business.moderna.forecast.Y4.cash_tax,Moderna全部经营范围：2030-03-31 实际现金所得税,Results,D52,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.cash_flow,Moderna全部经营范围：2031-03-31 企业自由现金流,Results,D53,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.present_value,Moderna全部经营范围：2031-03-31 现金流现值,Results,D54,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.taxable_income_before_losses,Moderna全部经营范围：2031-03-31 亏损抵扣前税务所得,Results,D55,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.opening_tax_loss,Moderna全部经营范围：2031-03-31 期初可结转亏损,Results,D56,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.new_tax_loss,Moderna全部经营范围：2031-03-31 当期新增税务亏损,Results,D57,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.tax_loss_used,Moderna全部经营范围：2031-03-31 当期使用的亏损抵扣,Results,D58,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.closing_tax_loss,Moderna全部经营范围：2031-03-31 期末可结转亏损,Results,D59,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.taxable_income,Moderna全部经营范围：2031-03-31 亏损抵扣后应税所得,Results,D60,USD millions,0.000001,1E-8
+business.moderna.forecast.Y5.cash_tax,Moderna全部经营范围：2031-03-31 实际现金所得税,Results,D61,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.cash_flow,Moderna全部经营范围：2032-03-31 企业自由现金流,Results,D62,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.present_value,Moderna全部经营范围：2032-03-31 现金流现值,Results,D63,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.taxable_income_before_losses,Moderna全部经营范围：2032-03-31 亏损抵扣前税务所得,Results,D64,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.opening_tax_loss,Moderna全部经营范围：2032-03-31 期初可结转亏损,Results,D65,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.new_tax_loss,Moderna全部经营范围：2032-03-31 当期新增税务亏损,Results,D66,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.tax_loss_used,Moderna全部经营范围：2032-03-31 当期使用的亏损抵扣,Results,D67,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.closing_tax_loss,Moderna全部经营范围：2032-03-31 期末可结转亏损,Results,D68,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.taxable_income,Moderna全部经营范围：2032-03-31 亏损抵扣后应税所得,Results,D69,USD millions,0.000001,1E-8
+business.moderna.forecast.Y6.cash_tax,Moderna全部经营范围：2032-03-31 实际现金所得税,Results,D70,USD millions,0.000001,1E-8
+business.moderna.terminal.normal_cash_tax,Moderna全部经营范围：无亏损抵扣时第一稳定年的正常现金税,Results,D71,USD millions,0.000001,1E-8
+business.moderna.terminal.normal_fcff,Moderna全部经营范围：无亏损抵扣时第一稳定年的正常自由现金流,Results,D72,USD millions,0.000001,1E-8
+business.moderna.terminal.opening_tax_loss,Moderna全部经营范围：显性预测期末尚未使用的亏损,Results,D73,USD millions,0.000001,1E-8
+business.moderna.terminal.first_year_tax_loss_used,Moderna全部经营范围：第一稳定年使用的亏损抵扣,Results,D74,USD millions,0.000001,1E-8
+business.moderna.terminal.closing_tax_loss,Moderna全部经营范围：第一稳定年末尚未使用的亏损,Results,D75,USD millions,0.000001,1E-8
+business.moderna.terminal.normal_tax_value,Moderna全部经营范围：显性预测期末计量的正常纳税持续价值,Results,D76,USD millions,0.000001,1E-8
+business.moderna.terminal.tax_benefit_value,Moderna全部经营范围：显性预测期末计量的后续亏损抵扣税款节省现值,Results,D77,USD millions,0.000001,1E-8

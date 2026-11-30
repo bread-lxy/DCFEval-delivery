@@ -1,0 +1,173 @@
+{
+  "checked_utc": "2026-11-28T03:15:14.292768+00:00",
+  "family": "moderna_fy2025",
+  "all_checks_passed": true,
+  "fact_count": 16,
+  "runtime": {
+    "python": "3.12.7",
+    "pydantic": "2.12.5",
+    "jsonschema": "4.23.0",
+    "pytest": "7.4.4"
+  },
+  "focused_tests": {
+    "command": "python -B -m pytest tests/test_source_packets.py tests/test_source_catalog.py -q -p no:cacheprovider",
+    "passed": 40,
+    "exit_code": 0
+  },
+  "facts_sha256": "5b646eb7499fedb67fdc92d531213526451c166ccb431766b6ad81f3487b58c0",
+  "source_manifest_sha256": "d23662ad1204a38d3a3e3c0d8b63d4ecad73d457fd1a90fd7e68b2884cd1ee67",
+  "publication_date": "2026-03-16",
+  "source_sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+  "local_original_path": "D:\\DCFEval-local-artifacts\\kimi-dcf-20261127\\difficulty_sources\\moderna_tax_loss\\issuer_2025_annual_report.pdf",
+  "local_sources_is_junction": true,
+  "restoration": {
+    "method": "scripts/restore_source_packets.py; actual private Release download into an initially PDF-free D-directory; selected PDF only",
+    "release_url": "https://github.com/bread-lxy/DCFEval/releases/tag/evidence-moderna-source-20261128",
+    "recovered_path": "D:\\DCFEval-local-artifacts\\kimi-dcf-20261127\\difficulty_sources\\source_packet_restore_check_20261128\\cases\\source_packets\\moderna_fy2025\\sources\\issuer_2025_annual_report.pdf",
+    "original_sha256_matches": true,
+    "first_cli_exit_code": 0,
+    "first_status": "restored",
+    "second_cli_exit_code": 0,
+    "second_status": "already_verified",
+    "no_unselected_archive_members_written": true
+  },
+  "fields": [
+    {
+      "fact_id": "mrna.fy2025.revenue",
+      "value": "1944.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.operating_loss",
+      "value": "-3074.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.depreciation_amortization",
+      "value": "215.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.stock_compensation",
+      "value": "483.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.cash_capex",
+      "value": "-192.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.cash_income_taxes",
+      "value": "26.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.cash_equivalents",
+      "value": "2595.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.current_investments",
+      "value": "3204.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.noncurrent_investments",
+      "value": "2336.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.accounts_receivable",
+      "value": "184.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.current_inventory",
+      "value": "153.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.accounts_payable",
+      "value": "317.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.loan_principal",
+      "value": "600.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.loan_carrying_amount",
+      "value": "590.000000",
+      "unit": "USD million",
+      "input_display_step": "1.000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.common_shares",
+      "value": "394000000",
+      "unit": "shares",
+      "input_display_step": "1000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    },
+    {
+      "fact_id": "mrna.fy2025.federal_nol_indefinite",
+      "value": "4100.0000000",
+      "unit": "USD million",
+      "input_display_step": "100.0000000",
+      "four_argument_get_passed": true,
+      "restored_original_read_matches": true
+    }
+  ],
+  "new_model_calls": 0,
+  "new_native_workbook_calculations": 0,
+  "git_operations": "no commits or uploads",
+  "independent_code_review": {
+    "reviewer": "separate AI subagent source_adapter_review",
+    "finding": "One file-symlink policy mismatch between restorer and catalog; fixed in restorer without changing source inputs.",
+    "scope": "Strict validation, units/precision/dates,50 public notes/locators, legacy branches, archive hash/member/path handling",
+    "regression_test_passed": true
+  }
+}

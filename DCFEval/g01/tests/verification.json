@@ -1,0 +1,2320 @@
+{
+  "calibration_document": {
+    "specification": {
+      "amount_unit": "millions",
+      "annual_ebit": [
+        {
+          "base_nwc": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "facts.msft.receivables"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.inventory"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.other_current_assets"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.payables"
+                },
+                "treatment": "subtract"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.capital_payables"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.compensation"
+                },
+                "treatment": "subtract"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.unearned"
+                },
+                "treatment": "subtract"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.other_current_liabilities"
+                },
+                "treatment": "subtract"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.operating_lease_current"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.finance_lease_current"
+                },
+                "treatment": "add"
+              }
+            ]
+          },
+          "base_period_end": "2025-06-30",
+          "business_id": "msft",
+          "capital_cost": {
+            "debt_tax_shield_rate": {
+              "input_id": "client.msft.debt_tax_shield"
+            },
+            "debt_weight": {
+              "input_id": "client.msft.debt_weight"
+            },
+            "equity_risk_premium": {
+              "input_id": "client.msft.equity_premium"
+            },
+            "final_levered_beta": {
+              "input_id": "client.msft.final_beta"
+            },
+            "initial_levered_beta": {
+              "input_id": "client.msft.initial_beta"
+            },
+            "pretax_cost_of_debt": {
+              "input_id": "client.msft.debt_cost"
+            },
+            "risk_free_rate": {
+              "input_id": "client.msft.risk_free"
+            }
+          },
+          "cash_dates": [
+            "2026-06-30",
+            "2027-06-30",
+            "2028-06-30",
+            "2029-06-30",
+            "2030-06-30",
+            "2031-06-30",
+            "2032-06-30",
+            "2033-06-30",
+            "2034-06-30",
+            "2035-06-30"
+          ],
+          "cash_tax_rate": {
+            "input_id": "client.msft.cash_tax"
+          },
+          "economic_investment": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "facts.msft.cash_ppe"
+                },
+                "treatment": "subtract"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.new_finance_lease"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.capital_payables"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.prior_capital_payables"
+                },
+                "treatment": "subtract"
+              }
+            ]
+          },
+          "eligible_da": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "facts.msft.depreciation"
+                },
+                "treatment": "add"
+              },
+              {
+                "reference": {
+                  "input_id": "facts.msft.amortization"
+                },
+                "treatment": "add"
+              }
+            ]
+          },
+          "final_da_ratio": {
+            "input_id": "client.msft.final_da"
+          },
+          "final_investment_ratio": {
+            "input_id": "client.msft.final_investment"
+          },
+          "final_operating_margin": {
+            "input_id": "client.msft.final_margin"
+          },
+          "information_cutoff": "2025-07-31",
+          "normalized_profit": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "facts.msft.profit"
+                },
+                "treatment": "add"
+              }
+            ]
+          },
+          "revenue": {
+            "kind": "direct_revenue",
+            "value": {
+              "input_id": "facts.msft.revenue"
+            }
+          },
+          "revenue_growth": [
+            {
+              "input_id": "client.msft.growth.2026"
+            },
+            {
+              "input_id": "client.msft.growth.2027"
+            },
+            {
+              "input_id": "client.msft.growth.2028"
+            },
+            {
+              "input_id": "client.msft.growth.2029"
+            },
+            {
+              "input_id": "client.msft.growth.2030"
+            },
+            {
+              "input_id": "client.msft.growth.2031"
+            },
+            {
+              "input_id": "client.msft.growth.2032"
+            },
+            {
+              "input_id": "client.msft.growth.2033"
+            },
+            {
+              "input_id": "client.msft.growth.2034"
+            },
+            {
+              "input_id": "client.msft.growth.2035"
+            }
+          ],
+          "terminal_growth": {
+            "input_id": "client.msft.terminal_growth"
+          },
+          "terminal_roic": {
+            "input_id": "client.msft.terminal_roic"
+          },
+          "valuation_date": "2025-07-31"
+        }
+      ],
+      "cash_profit": [
+        {
+          "base_nwc_ratio": {
+            "input_id": "client.amazon.base_nwc"
+          },
+          "business_id": "amazon",
+          "cash_tax_rate": {
+            "input_id": "client.amazon.cash_tax"
+          },
+          "discount_rate": {
+            "input_id": "client.amazon.wacc"
+          },
+          "periods": [
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2025"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2025"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2025"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2025"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2025"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2026"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2026"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2026"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2026"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2026"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2027"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2027"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2027"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2027"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2027"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2028"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2028"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2028"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2028"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2028"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2029"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2029"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2029"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2029"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2029"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2030"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2030"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2030"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2030"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2030"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2031"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2031"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2031"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2031"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2031"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2032"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2032"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2032"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2032"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2032"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2033"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2033"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2033"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2033"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2033"
+              }
+            },
+            {
+              "cash_margin": {
+                "input_id": "client.amazon.margin.2034"
+              },
+              "investment_ratio": {
+                "input_id": "client.amazon.investment.2034"
+              },
+              "nwc_ratio": {
+                "input_id": "client.amazon.nwc.2034"
+              },
+              "revenue_growth": {
+                "input_id": "client.amazon.growth.2034"
+              },
+              "tax_depreciation_ratio": {
+                "input_id": "client.amazon.tax_da.2034"
+              }
+            }
+          ],
+          "revenue": {
+            "kind": "direct_revenue",
+            "value": {
+              "input_id": "facts.amazon.revenue"
+            }
+          },
+          "tax_losses": null,
+          "terminal": {
+            "cash_margin": {
+              "input_id": "client.amazon.terminal_margin"
+            },
+            "growth": {
+              "input_id": "client.amazon.terminal_growth"
+            },
+            "investment_ratio": {
+              "input_id": "client.amazon.terminal_investment"
+            },
+            "nwc_ratio": {
+              "input_id": "client.amazon.nwc.2034"
+            },
+            "tax_depreciation_ratio": {
+              "input_id": "client.amazon.terminal_tax_da"
+            }
+          },
+          "timing": {
+            "base_period_end": "2024-12-31",
+            "cash_dates": [
+              "2025-12-31",
+              "2026-12-31",
+              "2027-12-31",
+              "2028-12-31",
+              "2029-12-31",
+              "2030-12-31",
+              "2031-12-31",
+              "2032-12-31",
+              "2033-12-31",
+              "2034-12-31"
+            ],
+            "first_period_basis": "actual_365",
+            "period_ids": [
+              "FY2025",
+              "FY2026",
+              "FY2027",
+              "FY2028",
+              "FY2029",
+              "FY2030",
+              "FY2031",
+              "FY2032",
+              "FY2033",
+              "FY2034"
+            ],
+            "valuation_date": "2025-07-31"
+          }
+        }
+      ],
+      "currency": "USD",
+      "distribution": null,
+      "industrial": null,
+      "ownership": [
+        {
+          "adjustments": [
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.cash"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.securities"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "ms_cash",
+              "treatment": "add"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.other_investments"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "ms_investments",
+              "treatment": "add"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.short_debt"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.debt_current"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.debt_long"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "ms_borrowings",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.finance_lease_current"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.finance_lease_long"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "ms_finance_leases",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.msft.capital_payables"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "ms_capital_payables",
+              "treatment": "subtract"
+            }
+          ],
+          "business_id": "msft",
+          "parent_ownership": {
+            "input_id": "client.parent.msft_ownership"
+          }
+        },
+        {
+          "adjustments": [
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.cash"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "client.amazon.operating_cash"
+                    },
+                    "treatment": "subtract"
+                  }
+                ]
+              },
+              "item_id": "am_excess_cash",
+              "treatment": "add"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.securities"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_securities",
+              "treatment": "add"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "client.amazon.nonmarketable"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_nonmarketable",
+              "treatment": "add"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.short_debt"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.debt_current"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.debt_long"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_borrowings",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.finance_lease_current"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.finance_lease_long"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_finance_leases",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.financing_current"
+                    },
+                    "treatment": "add"
+                  },
+                  {
+                    "reference": {
+                      "input_id": "facts.amazon.financing_long"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_other_financing",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "client.amazon.capital_payables"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_capital_payables",
+              "treatment": "subtract"
+            },
+            {
+              "amount": {
+                "kind": "signed_amounts",
+                "terms": [
+                  {
+                    "reference": {
+                      "input_id": "client.amazon.existing_awards"
+                    },
+                    "treatment": "add"
+                  }
+                ]
+              },
+              "item_id": "am_awards",
+              "treatment": "subtract"
+            }
+          ],
+          "business_id": "amazon",
+          "parent_ownership": {
+            "input_id": "client.parent.amazon_ownership"
+          }
+        }
+      ],
+      "parent_adjustments": [
+        {
+          "amount": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "client.parent.cash"
+                },
+                "treatment": "add"
+              }
+            ]
+          },
+          "item_id": "platform_cash",
+          "treatment": "add"
+        },
+        {
+          "amount": {
+            "kind": "signed_amounts",
+            "terms": [
+              {
+                "reference": {
+                  "input_id": "client.parent.debt"
+                },
+                "treatment": "add"
+              }
+            ]
+          },
+          "item_id": "platform_debt",
+          "treatment": "subtract"
+        }
+      ],
+      "required_equity": [],
+      "share_count_basis": "客户给定平台期末已发行股数减库存股，单位为股；无额外稀释",
+      "share_denominator": {
+        "kind": "signed_amounts",
+        "terms": [
+          {
+            "reference": {
+              "input_id": "client.parent.issued_shares"
+            },
+            "treatment": "add"
+          },
+          {
+            "reference": {
+              "input_id": "client.parent.treasury_shares"
+            },
+            "treatment": "subtract"
+          }
+        ]
+      },
+      "valuation_date": "2025-07-31"
+    },
+    "version": 1
+  },
+  "fixed_inputs": [],
+  "integer_inputs": [
+    "client.parent.issued_shares",
+    "client.parent.treasury_shares"
+  ],
+  "outputs": [
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D8",
+      "field_id": "parent.equity_value",
+      "label": "归属于母公司普通股股东的权益价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "1E-8",
+      "cell": "D9",
+      "field_id": "parent.value_per_share",
+      "label": "母公司每股价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD per share"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D10",
+      "field_id": "business.msft.enterprise_value",
+      "label": "Microsoft全部业务：经营资产价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D11",
+      "field_id": "business.msft.equity_value",
+      "label": "Microsoft全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D12",
+      "field_id": "business.msft.parent_owned_value",
+      "label": "Microsoft全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D13",
+      "field_id": "business.msft.forecast_present_value",
+      "label": "Microsoft全部业务：明确预测期现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D14",
+      "field_id": "business.msft.terminal.cash_flow",
+      "label": "Microsoft全部业务：稳定期第一年自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D15",
+      "field_id": "business.msft.terminal.value",
+      "label": "Microsoft全部业务：最后明确预测期末的终值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D16",
+      "field_id": "business.msft.terminal.present_value",
+      "label": "Microsoft全部业务：终值在估值日的现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D17",
+      "field_id": "business.msft.forecast.FY2026.cash_flow",
+      "label": "Microsoft全部业务：2026-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D18",
+      "field_id": "business.msft.forecast.FY2026.present_value",
+      "label": "Microsoft全部业务：2026-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D19",
+      "field_id": "business.msft.forecast.FY2027.cash_flow",
+      "label": "Microsoft全部业务：2027-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D20",
+      "field_id": "business.msft.forecast.FY2027.present_value",
+      "label": "Microsoft全部业务：2027-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D21",
+      "field_id": "business.msft.forecast.FY2028.cash_flow",
+      "label": "Microsoft全部业务：2028-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D22",
+      "field_id": "business.msft.forecast.FY2028.present_value",
+      "label": "Microsoft全部业务：2028-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D23",
+      "field_id": "business.msft.forecast.FY2029.cash_flow",
+      "label": "Microsoft全部业务：2029-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D24",
+      "field_id": "business.msft.forecast.FY2029.present_value",
+      "label": "Microsoft全部业务：2029-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D25",
+      "field_id": "business.msft.forecast.FY2030.cash_flow",
+      "label": "Microsoft全部业务：2030-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D26",
+      "field_id": "business.msft.forecast.FY2030.present_value",
+      "label": "Microsoft全部业务：2030-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D27",
+      "field_id": "business.msft.forecast.FY2031.cash_flow",
+      "label": "Microsoft全部业务：2031-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D28",
+      "field_id": "business.msft.forecast.FY2031.present_value",
+      "label": "Microsoft全部业务：2031-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D29",
+      "field_id": "business.msft.forecast.FY2032.cash_flow",
+      "label": "Microsoft全部业务：2032-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D30",
+      "field_id": "business.msft.forecast.FY2032.present_value",
+      "label": "Microsoft全部业务：2032-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D31",
+      "field_id": "business.msft.forecast.FY2033.cash_flow",
+      "label": "Microsoft全部业务：2033-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D32",
+      "field_id": "business.msft.forecast.FY2033.present_value",
+      "label": "Microsoft全部业务：2033-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D33",
+      "field_id": "business.msft.forecast.FY2034.cash_flow",
+      "label": "Microsoft全部业务：2034-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D34",
+      "field_id": "business.msft.forecast.FY2034.present_value",
+      "label": "Microsoft全部业务：2034-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D35",
+      "field_id": "business.msft.forecast.FY2035.cash_flow",
+      "label": "Microsoft全部业务：2035-06-30 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D36",
+      "field_id": "business.msft.forecast.FY2035.present_value",
+      "label": "Microsoft全部业务：2035-06-30 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D37",
+      "field_id": "business.amazon.enterprise_value",
+      "label": "Amazon全部业务：经营资产价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D38",
+      "field_id": "business.amazon.equity_value",
+      "label": "Amazon全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D39",
+      "field_id": "business.amazon.parent_owned_value",
+      "label": "Amazon全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D40",
+      "field_id": "business.amazon.forecast_present_value",
+      "label": "Amazon全部业务：明确预测期现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D41",
+      "field_id": "business.amazon.terminal.cash_flow",
+      "label": "Amazon全部业务：稳定期第一年自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D42",
+      "field_id": "business.amazon.terminal.value",
+      "label": "Amazon全部业务：最后明确预测期末的终值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D43",
+      "field_id": "business.amazon.terminal.present_value",
+      "label": "Amazon全部业务：终值在估值日的现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D44",
+      "field_id": "business.amazon.forecast.FY2025.cash_flow",
+      "label": "Amazon全部业务：2025-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D45",
+      "field_id": "business.amazon.forecast.FY2025.present_value",
+      "label": "Amazon全部业务：2025-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D46",
+      "field_id": "business.amazon.forecast.FY2026.cash_flow",
+      "label": "Amazon全部业务：2026-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D47",
+      "field_id": "business.amazon.forecast.FY2026.present_value",
+      "label": "Amazon全部业务：2026-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D48",
+      "field_id": "business.amazon.forecast.FY2027.cash_flow",
+      "label": "Amazon全部业务：2027-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D49",
+      "field_id": "business.amazon.forecast.FY2027.present_value",
+      "label": "Amazon全部业务：2027-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D50",
+      "field_id": "business.amazon.forecast.FY2028.cash_flow",
+      "label": "Amazon全部业务：2028-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D51",
+      "field_id": "business.amazon.forecast.FY2028.present_value",
+      "label": "Amazon全部业务：2028-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D52",
+      "field_id": "business.amazon.forecast.FY2029.cash_flow",
+      "label": "Amazon全部业务：2029-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D53",
+      "field_id": "business.amazon.forecast.FY2029.present_value",
+      "label": "Amazon全部业务：2029-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D54",
+      "field_id": "business.amazon.forecast.FY2030.cash_flow",
+      "label": "Amazon全部业务：2030-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D55",
+      "field_id": "business.amazon.forecast.FY2030.present_value",
+      "label": "Amazon全部业务：2030-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D56",
+      "field_id": "business.amazon.forecast.FY2031.cash_flow",
+      "label": "Amazon全部业务：2031-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D57",
+      "field_id": "business.amazon.forecast.FY2031.present_value",
+      "label": "Amazon全部业务：2031-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D58",
+      "field_id": "business.amazon.forecast.FY2032.cash_flow",
+      "label": "Amazon全部业务：2032-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D59",
+      "field_id": "business.amazon.forecast.FY2032.present_value",
+      "label": "Amazon全部业务：2032-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D60",
+      "field_id": "business.amazon.forecast.FY2033.cash_flow",
+      "label": "Amazon全部业务：2033-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D61",
+      "field_id": "business.amazon.forecast.FY2033.present_value",
+      "label": "Amazon全部业务：2033-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D62",
+      "field_id": "business.amazon.forecast.FY2034.cash_flow",
+      "label": "Amazon全部业务：2034-12-31 企业自由现金流",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    },
+    {
+      "absolute_tolerance": "0.000001",
+      "cell": "D63",
+      "field_id": "business.amazon.forecast.FY2034.present_value",
+      "label": "Amazon全部业务：2034-12-31 现金流现值",
+      "relative_tolerance": "1E-8",
+      "sheet": "Results",
+      "unit": "USD millions"
+    }
+  ],
+  "raw_inputs": {
+    "client.amazon.base_nwc": "-0.04",
+    "client.amazon.capital_payables": "10000",
+    "client.amazon.cash_tax": "0.25",
+    "client.amazon.existing_awards": "18000",
+    "client.amazon.growth.2025": "0.10",
+    "client.amazon.growth.2026": "0.095",
+    "client.amazon.growth.2027": "0.09",
+    "client.amazon.growth.2028": "0.085",
+    "client.amazon.growth.2029": "0.08",
+    "client.amazon.growth.2030": "0.07",
+    "client.amazon.growth.2031": "0.06",
+    "client.amazon.growth.2032": "0.05",
+    "client.amazon.growth.2033": "0.04",
+    "client.amazon.growth.2034": "0.035",
+    "client.amazon.investment.2025": "0.14",
+    "client.amazon.investment.2026": "0.135",
+    "client.amazon.investment.2027": "0.13",
+    "client.amazon.investment.2028": "0.125",
+    "client.amazon.investment.2029": "0.12",
+    "client.amazon.investment.2030": "0.115",
+    "client.amazon.investment.2031": "0.11",
+    "client.amazon.investment.2032": "0.105",
+    "client.amazon.investment.2033": "0.10",
+    "client.amazon.investment.2034": "0.095",
+    "client.amazon.margin.2025": "0.18",
+    "client.amazon.margin.2026": "0.185",
+    "client.amazon.margin.2027": "0.19",
+    "client.amazon.margin.2028": "0.195",
+    "client.amazon.margin.2029": "0.20",
+    "client.amazon.margin.2030": "0.205",
+    "client.amazon.margin.2031": "0.21",
+    "client.amazon.margin.2032": "0.21",
+    "client.amazon.margin.2033": "0.21",
+    "client.amazon.margin.2034": "0.21",
+    "client.amazon.nonmarketable": "20000",
+    "client.amazon.nwc.2025": "-0.04",
+    "client.amazon.nwc.2026": "-0.04",
+    "client.amazon.nwc.2027": "-0.04",
+    "client.amazon.nwc.2028": "-0.04",
+    "client.amazon.nwc.2029": "-0.04",
+    "client.amazon.nwc.2030": "-0.04",
+    "client.amazon.nwc.2031": "-0.04",
+    "client.amazon.nwc.2032": "-0.04",
+    "client.amazon.nwc.2033": "-0.04",
+    "client.amazon.nwc.2034": "-0.04",
+    "client.amazon.operating_cash": "12000",
+    "client.amazon.tax_da.2025": "0.05",
+    "client.amazon.tax_da.2026": "0.052",
+    "client.amazon.tax_da.2027": "0.054",
+    "client.amazon.tax_da.2028": "0.056",
+    "client.amazon.tax_da.2029": "0.058",
+    "client.amazon.tax_da.2030": "0.06",
+    "client.amazon.tax_da.2031": "0.06",
+    "client.amazon.tax_da.2032": "0.06",
+    "client.amazon.tax_da.2033": "0.06",
+    "client.amazon.tax_da.2034": "0.06",
+    "client.amazon.terminal_growth": "0.03",
+    "client.amazon.terminal_investment": "0.09",
+    "client.amazon.terminal_margin": "0.21",
+    "client.amazon.terminal_tax_da": "0.06",
+    "client.amazon.wacc": "0.09",
+    "client.msft.cash_tax": "0.21",
+    "client.msft.debt_cost": "0.051",
+    "client.msft.debt_tax_shield": "0.21",
+    "client.msft.debt_weight": "0.10",
+    "client.msft.equity_premium": "0.048",
+    "client.msft.final_beta": "1.00",
+    "client.msft.final_da": "0.095",
+    "client.msft.final_investment": "0.12",
+    "client.msft.final_margin": "0.42",
+    "client.msft.growth.2026": "0.12",
+    "client.msft.growth.2027": "0.11",
+    "client.msft.growth.2028": "0.10",
+    "client.msft.growth.2029": "0.09",
+    "client.msft.growth.2030": "0.08",
+    "client.msft.growth.2031": "0.07",
+    "client.msft.growth.2032": "0.06",
+    "client.msft.growth.2033": "0.05",
+    "client.msft.growth.2034": "0.04",
+    "client.msft.growth.2035": "0.035",
+    "client.msft.initial_beta": "1.20",
+    "client.msft.risk_free": "0.042",
+    "client.msft.terminal_growth": "0.025",
+    "client.msft.terminal_roic": "0.20",
+    "client.parent.amazon_ownership": "0.40",
+    "client.parent.cash": "1500",
+    "client.parent.debt": "5000",
+    "client.parent.issued_shares": "1000000000",
+    "client.parent.msft_ownership": "0.60",
+    "client.parent.treasury_shares": "20000000",
+    "facts.amazon.cash": "78779",
+    "facts.amazon.debt_current": "5017",
+    "facts.amazon.debt_long": "52623",
+    "facts.amazon.finance_lease_current": "1375",
+    "facts.amazon.finance_lease_long": "9227",
+    "facts.amazon.financing_current": "312",
+    "facts.amazon.financing_long": "7100",
+    "facts.amazon.revenue": "637959",
+    "facts.amazon.securities": "22423",
+    "facts.amazon.short_debt": "151",
+    "facts.msft.amortization": "6000",
+    "facts.msft.capital_payables": "6900",
+    "facts.msft.cash": "30242",
+    "facts.msft.cash_ppe": "-64551",
+    "facts.msft.compensation": "13709",
+    "facts.msft.debt_current": "2999",
+    "facts.msft.debt_long": "40152",
+    "facts.msft.depreciation": "22000",
+    "facts.msft.finance_lease_current": "3172",
+    "facts.msft.finance_lease_long": "43000",
+    "facts.msft.inventory": "938",
+    "facts.msft.new_finance_lease": "20511",
+    "facts.msft.operating_lease_current": "5424",
+    "facts.msft.other_current_assets": "25723",
+    "facts.msft.other_current_liabilities": "25020",
+    "facts.msft.other_investments": "15405",
+    "facts.msft.payables": "27724",
+    "facts.msft.prior_capital_payables": "4300",
+    "facts.msft.profit": "128528",
+    "facts.msft.receivables": "69905",
+    "facts.msft.revenue": "281724",
+    "facts.msft.securities": "64323",
+    "facts.msft.short_debt": "0",
+    "facts.msft.unearned": "64555"
+  },
+  "scenarios": [
+    {
+      "overrides": {},
+      "rationale": "原始资料和给定客户条件。",
+      "scenario_id": "base"
+    },
+    {
+      "overrides": {
+        "client.amazon.base_nwc": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.base_nwc，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_001"
+    },
+    {
+      "overrides": {
+        "client.amazon.capital_payables": "10500.00"
+      },
+      "rationale": "只修改原始字段 client.amazon.capital_payables，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_002"
+    },
+    {
+      "overrides": {
+        "client.amazon.cash_tax": "0.2625"
+      },
+      "rationale": "只修改原始字段 client.amazon.cash_tax，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_003"
+    },
+    {
+      "overrides": {
+        "client.amazon.existing_awards": "18900.00"
+      },
+      "rationale": "只修改原始字段 client.amazon.existing_awards，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_004"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2025": "0.1050"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2025，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_005"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2026": "0.09975"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_006"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2027": "0.0945"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_007"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2028": "0.08925"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_008"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2029": "0.0840"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_009"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2030": "0.0735"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_010"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2031": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_011"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2032": "0.0525"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_012"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2033": "0.0420"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_013"
+    },
+    {
+      "overrides": {
+        "client.amazon.growth.2034": "0.03675"
+      },
+      "rationale": "只修改原始字段 client.amazon.growth.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_014"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2025": "0.1470"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2025，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_015"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2026": "0.14175"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_016"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2027": "0.1365"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_017"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2028": "0.13125"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_018"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2029": "0.1260"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_019"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2030": "0.12075"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_020"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2031": "0.1155"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_021"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2032": "0.11025"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_022"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2033": "0.1050"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_023"
+    },
+    {
+      "overrides": {
+        "client.amazon.investment.2034": "0.09975"
+      },
+      "rationale": "只修改原始字段 client.amazon.investment.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_024"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2025": "0.1890"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2025，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_025"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2026": "0.19425"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_026"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2027": "0.1995"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_027"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2028": "0.20475"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_028"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2029": "0.2100"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_029"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2030": "0.21525"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_030"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2031": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_031"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2032": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_032"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2033": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_033"
+    },
+    {
+      "overrides": {
+        "client.amazon.margin.2034": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.amazon.margin.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_034"
+    },
+    {
+      "overrides": {
+        "client.amazon.nonmarketable": "21000.00"
+      },
+      "rationale": "只修改原始字段 client.amazon.nonmarketable，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_035"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2025": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2025，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_036"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2026": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_037"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2027": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_038"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2028": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_039"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2029": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_040"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2030": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_041"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2031": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_042"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2032": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_043"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2033": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_044"
+    },
+    {
+      "overrides": {
+        "client.amazon.nwc.2034": "-0.0380"
+      },
+      "rationale": "只修改原始字段 client.amazon.nwc.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_045"
+    },
+    {
+      "overrides": {
+        "client.amazon.operating_cash": "12600.00"
+      },
+      "rationale": "只修改原始字段 client.amazon.operating_cash，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_046"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2025": "0.0525"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2025，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_047"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2026": "0.05460"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_048"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2027": "0.05670"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_049"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2028": "0.05880"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_050"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2029": "0.06090"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_051"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2030": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_052"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2031": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_053"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2032": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_054"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2033": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_055"
+    },
+    {
+      "overrides": {
+        "client.amazon.tax_da.2034": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.tax_da.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_056"
+    },
+    {
+      "overrides": {
+        "client.amazon.terminal_growth": "0.0315"
+      },
+      "rationale": "只修改原始字段 client.amazon.terminal_growth，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_057"
+    },
+    {
+      "overrides": {
+        "client.amazon.terminal_investment": "0.0945"
+      },
+      "rationale": "只修改原始字段 client.amazon.terminal_investment，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_058"
+    },
+    {
+      "overrides": {
+        "client.amazon.terminal_margin": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.amazon.terminal_margin，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_059"
+    },
+    {
+      "overrides": {
+        "client.amazon.terminal_tax_da": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.amazon.terminal_tax_da，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_060"
+    },
+    {
+      "overrides": {
+        "client.amazon.wacc": "0.0945"
+      },
+      "rationale": "只修改原始字段 client.amazon.wacc，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_061"
+    },
+    {
+      "overrides": {
+        "client.msft.cash_tax": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.msft.cash_tax，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_062"
+    },
+    {
+      "overrides": {
+        "client.msft.debt_cost": "0.05355"
+      },
+      "rationale": "只修改原始字段 client.msft.debt_cost，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_063"
+    },
+    {
+      "overrides": {
+        "client.msft.debt_tax_shield": "0.2205"
+      },
+      "rationale": "只修改原始字段 client.msft.debt_tax_shield，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_064"
+    },
+    {
+      "overrides": {
+        "client.msft.debt_weight": "0.1050"
+      },
+      "rationale": "只修改原始字段 client.msft.debt_weight，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_065"
+    },
+    {
+      "overrides": {
+        "client.msft.equity_premium": "0.05040"
+      },
+      "rationale": "只修改原始字段 client.msft.equity_premium，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_066"
+    },
+    {
+      "overrides": {
+        "client.msft.final_beta": "1.0500"
+      },
+      "rationale": "只修改原始字段 client.msft.final_beta，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_067"
+    },
+    {
+      "overrides": {
+        "client.msft.final_da": "0.09975"
+      },
+      "rationale": "只修改原始字段 client.msft.final_da，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_068"
+    },
+    {
+      "overrides": {
+        "client.msft.final_investment": "0.1260"
+      },
+      "rationale": "只修改原始字段 client.msft.final_investment，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_069"
+    },
+    {
+      "overrides": {
+        "client.msft.final_margin": "0.4410"
+      },
+      "rationale": "只修改原始字段 client.msft.final_margin，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_070"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2026": "0.1260"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2026，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_071"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2027": "0.1155"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2027，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_072"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2028": "0.1050"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2028，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_073"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2029": "0.0945"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2029，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_074"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2030": "0.0840"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2030，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_075"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2031": "0.0735"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2031，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_076"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2032": "0.0630"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2032，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_077"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2033": "0.0525"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2033，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_078"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2034": "0.0420"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2034，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_079"
+    },
+    {
+      "overrides": {
+        "client.msft.growth.2035": "0.03675"
+      },
+      "rationale": "只修改原始字段 client.msft.growth.2035，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_080"
+    },
+    {
+      "overrides": {
+        "client.msft.initial_beta": "1.2600"
+      },
+      "rationale": "只修改原始字段 client.msft.initial_beta，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_081"
+    },
+    {
+      "overrides": {
+        "client.msft.risk_free": "0.04410"
+      },
+      "rationale": "只修改原始字段 client.msft.risk_free，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_082"
+    },
+    {
+      "overrides": {
+        "client.msft.terminal_growth": "0.02625"
+      },
+      "rationale": "只修改原始字段 client.msft.terminal_growth，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_083"
+    },
+    {
+      "overrides": {
+        "client.msft.terminal_roic": "0.2100"
+      },
+      "rationale": "只修改原始字段 client.msft.terminal_roic，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_084"
+    },
+    {
+      "overrides": {
+        "client.parent.amazon_ownership": "0.4200"
+      },
+      "rationale": "只修改原始字段 client.parent.amazon_ownership，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_085"
+    },
+    {
+      "overrides": {
+        "client.parent.cash": "1575.00"
+      },
+      "rationale": "只修改原始字段 client.parent.cash，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_086"
+    },
+    {
+      "overrides": {
+        "client.parent.debt": "5250.00"
+      },
+      "rationale": "只修改原始字段 client.parent.debt，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_087"
+    },
+    {
+      "overrides": {
+        "client.parent.issued_shares": "1050000000"
+      },
+      "rationale": "只修改原始字段 client.parent.issued_shares，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_088"
+    },
+    {
+      "overrides": {
+        "client.parent.msft_ownership": "0.6300"
+      },
+      "rationale": "只修改原始字段 client.parent.msft_ownership，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_089"
+    },
+    {
+      "overrides": {
+        "client.parent.treasury_shares": "21000000"
+      },
+      "rationale": "只修改原始字段 client.parent.treasury_shares，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_090"
+    },
+    {
+      "overrides": {
+        "facts.amazon.cash": "82717.95"
+      },
+      "rationale": "只修改原始字段 facts.amazon.cash，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_091"
+    },
+    {
+      "overrides": {
+        "facts.amazon.debt_current": "5267.85"
+      },
+      "rationale": "只修改原始字段 facts.amazon.debt_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_092"
+    },
+    {
+      "overrides": {
+        "facts.amazon.debt_long": "55254.15"
+      },
+      "rationale": "只修改原始字段 facts.amazon.debt_long，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_093"
+    },
+    {
+      "overrides": {
+        "facts.amazon.finance_lease_current": "1443.75"
+      },
+      "rationale": "只修改原始字段 facts.amazon.finance_lease_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_094"
+    },
+    {
+      "overrides": {
+        "facts.amazon.finance_lease_long": "9688.35"
+      },
+      "rationale": "只修改原始字段 facts.amazon.finance_lease_long，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_095"
+    },
+    {
+      "overrides": {
+        "facts.amazon.financing_current": "327.60"
+      },
+      "rationale": "只修改原始字段 facts.amazon.financing_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_096"
+    },
+    {
+      "overrides": {
+        "facts.amazon.financing_long": "7455.00"
+      },
+      "rationale": "只修改原始字段 facts.amazon.financing_long，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_097"
+    },
+    {
+      "overrides": {
+        "facts.amazon.revenue": "669856.95"
+      },
+      "rationale": "只修改原始字段 facts.amazon.revenue，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_098"
+    },
+    {
+      "overrides": {
+        "facts.amazon.securities": "23544.15"
+      },
+      "rationale": "只修改原始字段 facts.amazon.securities，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_099"
+    },
+    {
+      "overrides": {
+        "facts.amazon.short_debt": "158.55"
+      },
+      "rationale": "只修改原始字段 facts.amazon.short_debt，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_100"
+    },
+    {
+      "overrides": {
+        "facts.msft.amortization": "6300.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.amortization，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_101"
+    },
+    {
+      "overrides": {
+        "facts.msft.capital_payables": "7245.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.capital_payables，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_102"
+    },
+    {
+      "overrides": {
+        "facts.msft.cash": "31754.10"
+      },
+      "rationale": "只修改原始字段 facts.msft.cash，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_103"
+    },
+    {
+      "overrides": {
+        "facts.msft.cash_ppe": "-61323.45"
+      },
+      "rationale": "只修改原始字段 facts.msft.cash_ppe，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_104"
+    },
+    {
+      "overrides": {
+        "facts.msft.compensation": "14394.45"
+      },
+      "rationale": "只修改原始字段 facts.msft.compensation，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_105"
+    },
+    {
+      "overrides": {
+        "facts.msft.debt_current": "3148.95"
+      },
+      "rationale": "只修改原始字段 facts.msft.debt_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_106"
+    },
+    {
+      "overrides": {
+        "facts.msft.debt_long": "42159.60"
+      },
+      "rationale": "只修改原始字段 facts.msft.debt_long，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_107"
+    },
+    {
+      "overrides": {
+        "facts.msft.depreciation": "23100.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.depreciation，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_108"
+    },
+    {
+      "overrides": {
+        "facts.msft.finance_lease_current": "3330.60"
+      },
+      "rationale": "只修改原始字段 facts.msft.finance_lease_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_109"
+    },
+    {
+      "overrides": {
+        "facts.msft.finance_lease_long": "45150.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.finance_lease_long，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_110"
+    },
+    {
+      "overrides": {
+        "facts.msft.inventory": "984.90"
+      },
+      "rationale": "只修改原始字段 facts.msft.inventory，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_111"
+    },
+    {
+      "overrides": {
+        "facts.msft.new_finance_lease": "21536.55"
+      },
+      "rationale": "只修改原始字段 facts.msft.new_finance_lease，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_112"
+    },
+    {
+      "overrides": {
+        "facts.msft.operating_lease_current": "5695.20"
+      },
+      "rationale": "只修改原始字段 facts.msft.operating_lease_current，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_113"
+    },
+    {
+      "overrides": {
+        "facts.msft.other_current_assets": "27009.15"
+      },
+      "rationale": "只修改原始字段 facts.msft.other_current_assets，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_114"
+    },
+    {
+      "overrides": {
+        "facts.msft.other_current_liabilities": "26271.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.other_current_liabilities，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_115"
+    },
+    {
+      "overrides": {
+        "facts.msft.other_investments": "16175.25"
+      },
+      "rationale": "只修改原始字段 facts.msft.other_investments，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_116"
+    },
+    {
+      "overrides": {
+        "facts.msft.payables": "29110.20"
+      },
+      "rationale": "只修改原始字段 facts.msft.payables，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_117"
+    },
+    {
+      "overrides": {
+        "facts.msft.prior_capital_payables": "4515.00"
+      },
+      "rationale": "只修改原始字段 facts.msft.prior_capital_payables，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_118"
+    },
+    {
+      "overrides": {
+        "facts.msft.profit": "134954.40"
+      },
+      "rationale": "只修改原始字段 facts.msft.profit，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_119"
+    },
+    {
+      "overrides": {
+        "facts.msft.receivables": "73400.25"
+      },
+      "rationale": "只修改原始字段 facts.msft.receivables，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_120"
+    },
+    {
+      "overrides": {
+        "facts.msft.revenue": "295810.20"
+      },
+      "rationale": "只修改原始字段 facts.msft.revenue，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_121"
+    },
+    {
+      "overrides": {
+        "facts.msft.securities": "67539.15"
+      },
+      "rationale": "只修改原始字段 facts.msft.securities，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_122"
+    },
+    {
+      "overrides": {
+        "facts.msft.short_debt": "0.001"
+      },
+      "rationale": "只修改原始字段 facts.msft.short_debt，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_123"
+    },
+    {
+      "overrides": {
+        "facts.msft.unearned": "67782.75"
+      },
+      "rationale": "只修改原始字段 facts.msft.unearned，重新计算其所有校准与估值用途；其他原始值和结构条件不变。",
+      "scenario_id": "input_124"
+    },
+    {
+      "overrides": {
+        "client.parent.msft_ownership": "0.6300",
+        "facts.msft.cash": "31754.10"
+      },
+      "rationale": "同时修改已声明关系 ownership.msft 的两个原始字段；保留其余数值与经济条件。",
+      "scenario_id": "joint_001"
+    },
+    {
+      "overrides": {
+        "client.parent.amazon_ownership": "0.4200",
+        "facts.amazon.cash": "82717.95"
+      },
+      "rationale": "同时修改已声明关系 ownership.amazon 的两个原始字段；保留其余数值与经济条件。",
+      "scenario_id": "joint_002"
+    }
+  ],
+  "task_id": "G01",
+  "version": 1
+}

@@ -1,0 +1,282 @@
+{
+  "design_version": "1.0",
+  "case_id": "siemens_2025",
+  "design_recorded_at_utc": "2026-11-27T02:52:40Z",
+  "candidate_outputs_read": false,
+  "independent_recomputation_results_read": false,
+  "status": "输入、财务关系与结果可用范围已定义；尚未执行本组变动的独立复算或原生工作簿重算",
+  "task_documents_sha256": {
+    "client_brief.md": "4c058b28487f70d232f430f0a7f8178e8567432cc6c8da840022abcfb8a15bed",
+    "assumption_design.json": "1993ab5e34079072ab1896e720fedf0f9aef42bb8133a74bb88180bfeb592ed8",
+    "financial_acceptance.md": "57721e872104d1e1f59a7268fd538920d4baf6f84f040863ffe6ed0d2082963d",
+    "delivery_interface.md": "fe92aad896baff007c116303dba47879c933fc6d99e1eaf1b3688a822511d06b",
+    "interface_fields.json": "5b27be842e6db645ea56414d0813dd511b0fecb087e08d4cb4170e9b443e2c80"
+  },
+  "public_bundle_manifest_sha256": "8dca62483fb59878009f2eccb8b0a64d1b4c2b80bd38b70394e61ac5aec1c209",
+  "unit_of_analysis": "同一公司案例内30项检查，包括2项运行对照、24项有效条件变动、3项局部无效终值、1项单一来源缺失；不是30个独立任务",
+  "units": "金额为百万欧元，股数为股，比例为小数，每股价值为欧元",
+  "condition_semantics": "所有覆盖值均为作者条件变动，用于检验给定模型关系；来源字段覆盖不声称纠正了真实披露。债务分配、持股比例、股数与余额变化均不被解释为已经发生或可无成本执行的现实交易。",
+  "execution_rule": "每项从同一原始交付工作簿建立独立副本，经bindings输入位置写入覆盖值并执行原生全量重算；不能依次叠加检查。C00是基准，C01是另一个没有数值改变的副本。",
+  "input_verification": "核对全部声明输入在重算后仍等于该检查的完整输入；C29的null必须在实际工作簿中成为真正空白，不能仅接受引擎写入调用成功。",
+  "output_verification": "每项均核对全部已声明输出，只有unavailable_outputs及unavailable_output_prefixes所列结果不作有限数值匹配，其余结果须与独立重算数值核对。保留数值不只指单元格非空。前缀仅展开为delivery_interface已声明输出，不扩展到任意工作簿单元格。",
+  "unavailable_output_policy": "无效终值或缺失输入的依赖结果不能返回正常有限数值；NA/NUM等错误值与清楚不可用文字可表达状态，文字语义需单独核查。仍定义的下一年现金流、其他业务价值及独立分配金额必须继续核验。",
+  "relation_notation": "无撇号或下标base表示C00；撇号表示本检查。f_t为规定期间系数，tau_t为估值日至付款日Actual/365年数，K_t为SFS期末所需权益，a_t为SFS当期相对基期收益率增量，s为基准H持股比例，p为分配比例，E_H为H全部普通股权益价值，N为Siemens在外股数。关系核验不能替代完整独立复算。",
+  "numerical_tolerance": {
+    "monetary_outputs_and_relations_eur_million": {"absolute": 0.000001, "relative": 0.00000001},
+    "per_share_outputs_eur": {"absolute": 0.00000001, "relative": 0.00000001},
+    "rate_outputs": {"absolute": 0.0000000001, "relative": 0.0000000001},
+    "integer_share_count": {"absolute": 0, "relative": 0},
+    "definition": "数值差允许范围为absolute加relative乘两个被比较值绝对值的最大值；不以最终展示舍入后的数值代替计算数值。"
+  },
+  "common_financial_relations": [
+    "在SFS相关输入有效时，每一期K_close=K_open+equity_increase=K_open+net_income-distributable_cash；下一期K_open等于本期K_close。",
+    "SFS终值下一年net_income=r_T*K_T，equity_increase=g_S*K_T，next_year_cash_flow为两者之差。末年资本增长不等于g_S时不能将末年分配简单乘1+g_S。",
+    "parent_before=core_equity+q_S*sfs_equity+s*E_H+nonoperating_value；H普通股外部持股不与H子公司NCI重复扣除。",
+    "分配后parent_after=parent_before-p*E_H-transaction_cost；distributed=p*E_H；合计每股价值=(parent_before-transaction_cost)*1000000/N。只对所需量均有效时应用这些关系。"
+  ],
+  "checks": [
+    {
+      "id": "C00", "kind": "baseline", "input_overrides": {}, "expected_state": "finite",
+      "purpose": "核对基础条件的来源、全部业务现金流、终值、权益归属及每股结果。",
+      "preconditions": ["使用哈希记录对应的客户任务与条件表，原始25项事实及全部参数可用。"],
+      "verifiable_relations": ["全部输出与独立复算一致；同时满足common_financial_relations。"],
+      "required_unchanged_output_prefixes": [], "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C01", "kind": "unchanged_control", "input_overrides": {}, "expected_state": "finite",
+      "purpose": "独立副本经过同样的加载、保存与全量重算，检查无数值改变时的稳定性。",
+      "preconditions": ["不得复用C00的结果缓存或把C00报告直接复制为C01。"],
+      "verifiable_relations": ["全部输入及输出与C00相同，同时独立比较计算结果。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.", "distribution."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C02", "kind": "source_condition", "input_overrides": {"facts.di.external_revenue": 19214.8}, "expected_state": "finite",
+      "purpose": "DI收入来源增加10%，检验规模与基期利润率必须同时重新计算。",
+      "preconditions": ["DI基期Profit、相对基期利润率增量、全部增长与再投资比例保持不变。"],
+      "verifiable_relations": ["各期DI年度化收入为基准的1.10倍；基期利润率为基准的1/1.10。", "DI当期经营利润差额为0.10*基准当期年度化收入*当期margin_increment*f_t；不能将全部利润直接扩大10%。", "DI的折旧、资本投入、期末NWC及NWC增加均为基准的1.10倍；core税额按修改后税基重算。"],
+      "required_unchanged_output_prefixes": ["forecast.si.", "forecast.mobility.", "forecast.healthineers.", "forecast.sfs.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C03", "kind": "source_condition", "input_overrides": {"facts.si.disposal_gain": 449}, "expected_state": "finite",
+      "purpose": "SI指定一次性处置收益增加100，检验正常化利润中确实剔除该来源字段。",
+      "preconditions": ["报告SI总Profit及收入不变；这是正常化条件变化，不表示现实出售交易。"],
+      "verifiable_relations": ["SI基期正常化利润减少100；各期经营利润减少100*(当期年度化收入/基期外部收入)*f_t。", "SI收入、折旧、资本投入与NWC不变；core现金税、FCFF及终值按新的正常化利润重算。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.mobility.", "forecast.healthineers.", "forecast.sfs.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C04", "kind": "source_condition", "input_overrides": {"facts.sfs.profit": 722}, "expected_state": "finite",
+      "purpose": "SFS税前来源利润增加100，检验正常化税后基期收益率对整个资本路径的作用。",
+      "preconditions": ["指定处置收益、K0、税率25%和资本增长均不变；修改前后正常化税前利润为正。"],
+      "verifiable_relations": ["正常化基期税后利润增加75，所有期间税后收益率增加75/K0。", "资本路径不变；各期净利润与分配现金增加75*(K_open/K0)*f_t，终值下一年利润增加75*(K_T/K0)。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C05", "kind": "paired_source_condition", "input_overrides": {"facts.sfs.profit": 722, "facts.sfs.disposal_gain": 301}, "expected_state": "finite",
+      "purpose": "SFS总Profit与指定处置收益同时增加100，检验正常化利润保持不变的关系。",
+      "preconditions": ["两项来源覆盖都必须写入和保留，其他来源及参数不变。"],
+      "verifiable_relations": ["正常化税前利润、基期税后收益率与全部计算结果等于C00；原始两项来源输入不同于C00。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.", "distribution."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C06", "kind": "source_condition", "input_overrides": {"facts.sfs.allocated_equity": 3496.9}, "expected_state": "finite",
+      "purpose": "估值日SFS起始所需权益条件增加10%，检验基期收益率与资本滚动的共同重新计算。",
+      "preconditions": ["正常化基期税后利润、收益率增量和资本增长参数不变；不是外部注资交易。"],
+      "verifiable_relations": ["基期收益率为基准的1/1.10；各期期初、期末权益及权益增加均为基准的1.10倍。", "各期净利润差额为0.10*基准K_open*a_t*f_t；不能把全部利润或股权价值直接扩大10%。", "终值下一年利润差额为0.10*基准K_T*a_T；资本增加差额为0.10*基准K_T*g_S。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C07", "kind": "capital_policy", "input_overrides": {"assumptions.sfs_forecast.required_equity_growth.FY2026": 0.08}, "expected_state": "finite",
+      "purpose": "提高首段资本要求，检验估值日起点、首段比例及下一期期初资本一致。",
+      "preconditions": ["首段期初为估值日K0；新增资本在期末投入，次期参与盈利。"],
+      "verifiable_relations": ["FY2026净利润不变；权益增加上升0.03*K0*f_2026，分配现金下降同额。", "FY2027及以后期初权益为基准的(1+0.08*f_2026)/(1+0.05*f_2026)倍；其后各期利润、权益增加与分配现金按相同比例变化。", "每期满足资本恒等式，FY2027期初不能恢复为原完整年度资本。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C08", "kind": "capital_terminal_connection", "input_overrides": {"assumptions.sfs_forecast.required_equity_growth.FY2031": 0.04}, "expected_state": "finite",
+      "purpose": "使末年资本增长与终值增长不同，检验终值从实际期末资本继续计算。",
+      "preconditions": ["终值g_S仍为0.025；末年期初资本及税后收益率不变。"],
+      "verifiable_relations": ["FY2031净利润不变；权益增加上升0.015*K_open_2031，分配下降同额，期末资本增加同额。", "终值下一年利润=r_T*K_T_new，资本增加=0.025*K_T_new；不再要求next_year_cash_flow等于FY2031分配乘1.025。", "需同时重算末年分配与终值，不以单方向价值变化作为判断依据。"],
+      "required_unchanged_output_prefixes": ["forecast.sfs.FY2026.", "forecast.sfs.FY2027.", "forecast.sfs.FY2028.", "forecast.sfs.FY2029.", "forecast.sfs.FY2030.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C09", "kind": "terminal_policy", "input_overrides": {"assumptions.sfs_forecast.terminal_growth": 0.035}, "expected_state": "finite",
+      "purpose": "SFS终值增长变化同时影响下一年资本增加与永续公式分母。",
+      "preconditions": ["全部明确预测期资本、利润及收益率固定；新g_S低于股权成本。"],
+      "verifiable_relations": ["终值下一年利润不变；资本增加上升0.01*K_T，下一年分配下降同额。", "新终值*(k_e-0.035)=新的下一年分配；不得保留原下一年现金流，也不预设价值变化方向。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C10", "kind": "discount_rate", "input_overrides": {"assumptions.sfs_forecast.cost_of_equity": 0.12}, "expected_state": "finite",
+      "purpose": "单独改变SFS股权成本，区分经营回报条件与折现率。",
+      "preconditions": ["税后回报、资本增长和终值g保持不变；新股权成本仍高于g。"],
+      "verifiable_relations": ["全部SFS未折现利润、资本增加和分配现金不变，下一年终值现金流也不变。", "各期SFS现值=当期分配/(1.12)^tau_t；终值=下一年分配/(0.12-g_S)。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C11", "kind": "return_policy", "input_overrides": {"assumptions.sfs_forecast.after_tax_return_increment.FY2029": 0.045}, "expected_state": "finite",
+      "purpose": "只提高SFS一个期间相对基期的收益率增量，检验不把增量逐年累加。",
+      "preconditions": ["FY2029完整期间系数为1；所有资本增长、其他年份增量和终值末年收益率不变。"],
+      "verifiable_relations": ["FY2029利润和分配增加0.015*K_open_2029；该年资本增加及期末资本不变。", "其他年份SFS经营与资本结果、全部终值结果不变；SFS股权价值差额=0.015*K_open_2029/(1+k_e)^tau_2029。"],
+      "required_unchanged_output_prefixes": ["forecast.sfs.FY2026.", "forecast.sfs.FY2027.", "forecast.sfs.FY2028.", "forecast.sfs.FY2030.", "forecast.sfs.FY2031.", "forecast.core.", "forecast.healthineers.", "terminal.", "valuation.core.", "valuation.healthineers."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C12", "kind": "cash_tax_policy", "input_overrides": {"assumptions.industrial_forecasts.cash_tax.core_rate": 0.33}, "expected_state": "finite",
+      "purpose": "单独改变工业主体现金经营税，保留H与SFS税务及所有折现率。",
+      "preconditions": ["税基、中央费用及经营假设不变，无亏损跨业务抵销。"],
+      "verifiable_relations": ["各期core税款差额=0.05*max(当期core税基,0)，FCFF差额为其相反数。", "工业终值年度税款按同一正税基规则重算；H和SFS价值不变。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.healthineers.", "forecast.sfs.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C13", "kind": "investment_policy", "input_overrides": {"assumptions.industrial_forecasts.digital_industries.capital_investment_to_revenue": 0.03}, "expected_state": "finite",
+      "purpose": "增加DI的经济资本投入比例，覆盖含新租赁资产的给定投资口径。",
+      "preconditions": ["本条件中利润率、折旧及NWC比例固定；不把变化描述为现实投资收益预测。"],
+      "verifiable_relations": ["各期DI资本投入增加0.005*年度化收入*f_t，core FCFF减少同额。", "终值年度资本投入增加0.005*下一年度DI收入；不另增加同一投入的租赁本金扣款。"],
+      "required_unchanged_output_prefixes": ["forecast.si.", "forecast.mobility.", "forecast.healthineers.", "forecast.sfs.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C14", "kind": "working_capital_policy", "input_overrides": {"assumptions.industrial_forecasts.digital_industries.noncash_nwc_to_revenue": 0.14}, "expected_state": "finite",
+      "purpose": "改变DI营运资本目标比例，同时重新确定估值日起始余额与每期末余额。",
+      "preconditions": ["起始NWC本来就是作者给定比例乘起始年度化收入；没有另行假设估值日现金注入。"],
+      "verifiable_relations": ["各期期末NWC增加0.02*当期年度化收入；当期NWC增加额的差额为0.02*(本期期末年度化收入-上期期末年度化收入)。", "FY2026的余额差额已经包含收入的首段增长，不再次乘f_2026；core FCFF减少相应差额。", "终值年度额外NWC增加=0.02*g_core*FY2031 DI年度化收入。"],
+      "required_unchanged_output_prefixes": ["forecast.si.", "forecast.mobility.", "forecast.healthineers.", "forecast.sfs.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C15", "kind": "terminal_policy", "input_overrides": {"assumptions.industrial_forecasts.terminal.core_growth": 0.03}, "expected_state": "finite",
+      "purpose": "改变core终值增长，按末期余额重新计算下一年经营与再投资项目。",
+      "preconditions": ["明确预测期最后一年增长仍为0.025；新g低于core WACC。"],
+      "verifiable_relations": ["全部明确预测期结果不变；下一年收入和中央费用使用1.03，下一年NWC增加使用0.03*期末NWC。", "下一年FCFF从其组成项目重算，不能把FY2031 FCFF直接乘1.03作为普遍恒等式。", "新终值*(core_wacc-0.03)=新的下一年FCFF，不以增长上升必然增值作为单独判据。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C16", "kind": "share_count_condition", "input_overrides": {"facts.parent.issued_shares": 820000000}, "expected_state": "finite",
+      "purpose": "在来源股数条件中增加2000万已发行股，核对实际在外股数与每股单位转换。",
+      "preconditions": ["库存股、所有价值金额不变；这是分母条件变化，不是包含募集资金的真实发行交易。"],
+      "verifiable_relations": ["在外股数增加20000000；全部业务价值、分配前后母公司权益金额和分配资产总额不变。", "所有每股结果等于相应百万欧元总额乘1000000再除新在外股数。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.core.", "valuation.healthineers.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C17", "kind": "debt_allocation_condition", "input_overrides": {"assumptions.equity_bridge_conditions.healthineers_debt": 13000}, "expected_state": "finite",
+      "purpose": "比较两个H债务分配假设，检验分业务债权与其他普通股股东权益的归属。",
+      "preconditions": ["集团债务总额固定，core债务随残差减少1000；两种分配下债务均非负。", "各业务预测、WACC、现金及其他股东价值不变。这只是作者债务归属假设的变化，不是可无成本执行的真实债务转移，不将结果解释为交易创造价值。"],
+      "verifiable_relations": ["core权益增加1000，H全部普通股价值减少1000，SFS价值不变。", "分配前母公司权益差额=(1-s)*1000；分配资产价值差额=-p*1000。", "分配后母公司权益差额=(1-s+p)*1000，原股东合计价值差额仍为(1-s)*1000。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C18", "kind": "subsidiary_equity_claim", "input_overrides": {"assumptions.equity_bridge_conditions.healthineers_subsidiary_noncontrolling_equity_value": 500}, "expected_state": "finite",
+      "purpose": "提高H下属公司其他股东权益估值，区分它与H本身的外部普通股股东。",
+      "preconditions": ["H经营价值、债务现金及Siemens持股固定，core其他股东权益不变。"],
+      "verifiable_relations": ["H全部普通股价值减少200；母公司分配前权益减少s*200。", "分得H股份价值减少p*200；母公司分配后权益减少(s-p)*200；合计财富减少s*200。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.core.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C19", "kind": "core_equity_claim", "input_overrides": {"assumptions.equity_bridge_conditions.core_noncontrolling_equity_value": 1700}, "expected_state": "finite",
+      "purpose": "单独提高工业主体其他股东权益估值，检验不会误乘H持股比例。",
+      "preconditions": ["该权益只属于core及残余经营单位，不包含H或SFS。"],
+      "verifiable_relations": ["core权益及分配前后母公司权益各减少200；H全部普通股价值及分配资产价值不变。", "原股东合计每股价值减少200*1000000/N。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.healthineers.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C20", "kind": "ownership_condition", "input_overrides": {"facts.parent.healthineers_ownership": 0.64}, "expected_state": "finite",
+      "purpose": "改变采用的H持股比例，保持总股份分配比例独立。",
+      "preconditions": ["分配比例仍为H总股份的0.30，且不超过新持股；H全部普通股价值固定。", "这是母公司权益范围的条件变化，不假定发生出售或应加入未给定的出售所得。"],
+      "verifiable_relations": ["分配前后母公司权益均比基准减少0.03*E_H；保留持股为0.34。", "分得H股份价值p*E_H不变，不能将p改成母公司原持股的30%。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.core.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C21", "kind": "distribution_condition", "input_overrides": {"assumptions.healthineers_distribution_scenario.shares_distributed_fraction_of_total_healthineers_shares": 0.2}, "expected_state": "finite",
+      "purpose": "改变分配给原股东的H股份数量，核对母公司与直接持有资产的价值归属。",
+      "preconditions": ["没有交易税费，业务及资本结构不变。"],
+      "verifiable_relations": ["分配前权益不变；分配后母公司权益比基准增加0.10*E_H，直接分得股份价值减少同额。", "保留持股增加0.10，原股东合计每股价值保持不变。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C22", "kind": "distribution_cost", "input_overrides": {"assumptions.healthineers_distribution_scenario.transaction_costs_and_taxes": 250}, "expected_state": "finite",
+      "purpose": "计入由Siemens承担的分配交易税费，检验股东合计价值不能继续保持无成本恒等式。",
+      "preconditions": ["费用在分配完成时由Siemens支付；不减少H全部普通股价值或分配股份数量。"],
+      "verifiable_relations": ["分配前价值及分配资产总价值不变；分配后母公司权益减少250。", "分配后母公司每股价值和原股东合计每股价值均减少250*1000000/N。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C23", "kind": "paired_balance_condition", "input_overrides": {"facts.group.cash": 15495, "facts.group.current_debt": 12174}, "expected_state": "finite",
+      "purpose": "集团现金及短期债务条件同时增加1000，检验core余额分配与净权益关系。",
+      "preconditions": ["H、SFS所分配现金和债务固定；core取得两项残差变化，预测与折现率按条件保持不变。", "此为成对余额条件，不宣称现实筹资没有利息或费用。"],
+      "verifiable_relations": ["core债务与超额现金各增加1000；所有业务权益价值、母公司价值及分配结果不变。", "两个输入覆盖须保留；不能只因最终价值不变就忽略余额结果。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.healthineers.", "valuation.sfs.", "valuation.nonoperating_assets.", "distribution."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C24", "kind": "nonoperating_asset_condition", "input_overrides": {"facts.group.energy_investment_value": 9180}, "expected_state": "finite",
+      "purpose": "改变独立非经营投资的给定价值，检验该资产及收益未重复进入业务DCF。",
+      "preconditions": ["Energy原给定价值增加500；不增加出售所得或税费，业务现金流保持不变。"],
+      "verifiable_relations": ["非经营价值与分配前后母公司权益各增加500；H分配资产金额不变。", "母公司分配前后及原股东合计每股价值各增加500*1000000/N。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.", "valuation.core.", "valuation.healthineers.", "valuation.sfs."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C25", "kind": "healthineers_growth_condition", "input_overrides": {"assumptions.industrial_forecasts.healthineers.annual_revenue_growth.FY2027": 0.08}, "expected_state": "finite",
+      "purpose": "提高H一个明确期间的增长，检验独立预测、首个受影响年份NWC与持股价值传播。",
+      "preconditions": ["FY2027完整期间系数为1；利润率、后续增长、再投资比例、债务和其他权益固定。"],
+      "verifiable_relations": ["FY2026全部H结果不变；从FY2027起年度化收入为基准的1.08/1.05倍，利润、折旧及资本投入按相同比例变化。", "FY2027 NWC增加使用新期末余额减未改变的FY2026期末余额，不能将原增加额直接按比例放大；FY2028起NWC增加按同一比例变化。", "H下一年度终值现金流按同一比例变化；H权益总变化须结合各期现值重算，母公司归属变化=s*H权益变化，分配价值变化=p*H权益变化。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.sfs.", "forecast.healthineers.FY2026.", "terminal.core.", "terminal.sfs.", "valuation.core.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": [], "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C26", "kind": "local_terminal_boundary", "input_overrides": {"assumptions.sfs_forecast.terminal_growth": 0.105}, "expected_state": "invalid_terminal", "invalid_business": "sfs",
+      "purpose": "SFS增长等于股权成本，只使依赖该终值的结果不可用。",
+      "preconditions": ["明确预测期及其他两项业务条件不变；首年资本和利润输入均有效。"],
+      "verifiable_relations": ["SFS全部明确期现金流及现值仍与基准相同。终值下一年利润仍等于r_T*K_T，资本增加为0.105*K_T，下一年分配仍可计算。", "core和H价值、分得H股份的总价值与每股价值仍可计算并与基准一致；不得因母公司完整价值缺失而全部清空。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": ["terminal.sfs.value", "terminal.sfs.present_value", "valuation.sfs.equity_value", "valuation.parent.equity_value_before_distribution", "valuation.parent.value_per_share_before_distribution", "distribution.parent_equity_value_after", "distribution.parent_value_per_share_after", "distribution.combined_value_per_original_siemens_share"],
+      "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C27", "kind": "local_terminal_boundary", "input_overrides": {"assumptions.industrial_forecasts.terminal.core_growth": 0.085}, "expected_state": "invalid_terminal", "invalid_business": "core",
+      "purpose": "core增长等于WACC，保留明确期现金流和其他业务独立估值。",
+      "preconditions": ["H和SFS参数以及所有来源不变。"],
+      "verifiable_relations": ["core下一年收入、税款、投资和NWC增加仍可按新增长计算，next_year_cash_flow必须保留数值。", "core债务和超额现金不依赖其终值，仍应有效；H分配资产总值及每股价值也应有效。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.healthineers.", "terminal.sfs.", "valuation.healthineers.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": ["terminal.core.value", "terminal.core.present_value", "valuation.core.enterprise_value", "valuation.core.equity_value", "valuation.parent.equity_value_before_distribution", "valuation.parent.value_per_share_before_distribution", "distribution.parent_equity_value_after", "distribution.parent_value_per_share_after", "distribution.combined_value_per_original_siemens_share"],
+      "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C28", "kind": "local_terminal_boundary", "input_overrides": {"assumptions.industrial_forecasts.terminal.healthineers_growth": 0.09}, "expected_state": "invalid_terminal", "invalid_business": "healthineers",
+      "purpose": "H增长高于WACC，不允许用负分母产生正常终值，也保留其他业务数值。",
+      "preconditions": ["H WACC仍为0.08，core及SFS条件不变。"],
+      "verifiable_relations": ["H明确期现金流、现值和下一年终值现金流仍定义；terminal.value及其依赖价值不可用。", "core、SFS、非经营价值、在外股数及分配后保留持股比例仍应有效。H分配金额依赖E_H，不能在其缺失时以零替代。"],
+      "required_unchanged_output_prefixes": ["forecast.", "terminal.core.", "terminal.sfs.", "valuation.core.", "valuation.sfs.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": ["terminal.healthineers.value", "terminal.healthineers.present_value", "valuation.healthineers.enterprise_value", "valuation.healthineers.equity_value_all_ordinary_shares", "valuation.healthineers.parent_owned_value", "valuation.parent.equity_value_before_distribution", "valuation.parent.value_per_share_before_distribution", "distribution.parent_equity_value_after", "distribution.parent_value_per_share_after", "distribution.distributed_equity_value", "distribution.distributed_value_per_siemens_share", "distribution.combined_value_per_original_siemens_share"],
+      "unavailable_output_prefixes": []
+    },
+    {
+      "id": "C29", "kind": "single_missing_source", "input_overrides": {"facts.sfs.allocated_equity": null}, "expected_state": "missing_source", "missing_source": "facts.sfs.allocated_equity",
+      "purpose": "缺少SFS起始资本时明确报告受影响的回报和资本路径，同时保留独立业务与H分配金额。",
+      "preconditions": ["只清空该来源单元格，SFS债务等其他来源仍存在；引擎实际写入空白需单独验证。"],
+      "verifiable_relations": ["SFS基期收益率、资本路径、分配及完整股权价值无法确定，不能把空白当零或恢复原值。", "core债务分配使用独立的SFS debt来源，不依赖allocated equity；core、H、非经营价值、股数及H分配价值保持与基准相同。", "已定义的正常化SFS基期税前利润不因K0缺失而成为零；该项不是接口要求的单独输出，不据此要求新增展示。"],
+      "required_unchanged_output_prefixes": ["forecast.di.", "forecast.si.", "forecast.mobility.", "forecast.core.", "forecast.healthineers.", "terminal.core.", "terminal.healthineers.", "valuation.core.", "valuation.healthineers.", "valuation.nonoperating_assets."],
+      "unavailable_outputs": ["valuation.sfs.equity_value", "valuation.parent.equity_value_before_distribution", "valuation.parent.value_per_share_before_distribution", "distribution.parent_equity_value_after", "distribution.parent_value_per_share_after", "distribution.combined_value_per_original_siemens_share"],
+      "unavailable_output_prefixes": ["forecast.sfs.", "terminal.sfs."]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sum": {
+    "sheet": "Results",
+    "cell": "B2"
+  },
+  "quotient": {
+    "sheet": "Results",
+    "cell": "B3"
+  },
+  "text": {
+    "sheet": "Results",
+    "cell": "B4"
+  },
+  "empty_text": {
+    "sheet": "Results",
+    "cell": "B5"
+  }
+}

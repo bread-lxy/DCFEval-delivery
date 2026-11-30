@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "prepared_utc": "2026-11-27T04:11:53.807119+00:00",
+  "issuer": "Amazon.com, Inc.",
+  "cik": "0001018724",
+  "scope": "Original filings available by the proposed 2025-02-07 information cutoff; no 2025 quarterly or annual results included.",
+  "proposed_information_cutoffs": {
+    "old": "2025-02-05",
+    "new": "2025-02-07",
+    "date_basis": "Date-only proposed boundaries. Dates are not intraday timestamps; new source was SEC-accepted on the prior evening."
+  },
+  "documents": [
+    {
+      "stem": "amazon_fy2023_10k",
+      "title": "Amazon.com, Inc. FY2023 Form 10-K",
+      "period_end": "2023-12-31",
+      "filing_date": "2024-02-02",
+      "accepted": "2024-02-01 18:48:30",
+      "accession": "0001018724-24-000008",
+      "accession_dir": "000101872424000008",
+      "filing_name": "amzn-20231231.htm",
+      "pages": 94,
+      "id": "K23",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date.",
+      "files": [
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/5b4946f4-4f6a-43d0-b147-21354504b9a8.html",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/5b4946f4-4f6a-43d0-b147-21354504b9a8.html",
+          "retrieved_utc": "2026-11-27T04:03:00.606429+00:00",
+          "http_status": 200,
+          "bytes": 1694192,
+          "content_type": "text/html",
+          "sha256": "55dcae47edbc32a9ff83d92f1d9882611e648ee994f303442aecce64ef1e7512",
+          "local_path": "sources/amazon_fy2023_10k.html",
+          "role": "official_ir_html_filing_packet"
+        },
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf",
+          "retrieved_utc": "2026-11-27T04:03:02.636620+00:00",
+          "http_status": 200,
+          "bytes": 800598,
+          "content_type": "application/pdf",
+          "sha256": "6e5549c7b20b0fbc5f482397070a1e85cbf8643c801ff570903f52366b11154f",
+          "local_path": "sources/amazon_fy2023_10k.pdf",
+          "role": "official_ir_pdf_filing_packet"
+        },
+        {
+          "requested_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=17229449",
+          "final_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=17229449",
+          "retrieved_utc": "2026-11-27T04:03:03.866383+00:00",
+          "http_status": 200,
+          "bytes": 34777,
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "3c7a8c953f1b0d48d9c0127750473aa65c8545d1204f09acc09696b03cfd0df6",
+          "local_path": "sources/amazon_fy2023_10k_ir_index.html",
+          "role": "official_ir_filing_index"
+        }
+      ],
+      "pdf_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf",
+      "primary_access_note": "Official Amazon IR-listed HTML/PDF and per-filing IR index archived. Direct SEC raw download returned HTTP 403; SEC index dates verified via web reader. IR files are filing packets with exhibits, not later shareholder-letter annual-report packages."
+    },
+    {
+      "stem": "amazon_2024q3_10q",
+      "title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+      "period_end": "2024-09-30",
+      "filing_date": "2024-11-01",
+      "accepted": "2024-10-31 18:44:54",
+      "accession": "0001018724-24-000161",
+      "accession_dir": "000101872424000161",
+      "filing_name": "amzn-20240930.htm",
+      "pages": 150,
+      "id": "Q24",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/0001018724-24-000161-index.html",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date.",
+      "files": [
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/34f78d74-ad95-4463-a7d3-ef06ccf71e3a.html",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/34f78d74-ad95-4463-a7d3-ef06ccf71e3a.html",
+          "retrieved_utc": "2026-11-27T04:02:55.151399+00:00",
+          "http_status": 200,
+          "bytes": 2003905,
+          "content_type": "text/html",
+          "sha256": "4483a0f8ea8b0193a7243e53da4fd3237bc5807443cc021436ad9005bb8a580e",
+          "local_path": "sources/amazon_2024q3_10q.html",
+          "role": "official_ir_html_filing_packet"
+        },
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf",
+          "retrieved_utc": "2026-11-27T04:02:57.487366+00:00",
+          "http_status": 200,
+          "bytes": 1167021,
+          "content_type": "application/pdf",
+          "sha256": "3f24e07aadeef2a3d0f40febf932f3d75d9e679b51b2bdfb47c66a606e589691",
+          "local_path": "sources/amazon_2024q3_10q.pdf",
+          "role": "official_ir_pdf_filing_packet"
+        },
+        {
+          "requested_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=17932905",
+          "final_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=17932905",
+          "retrieved_utc": "2026-11-27T04:02:58.634557+00:00",
+          "http_status": 200,
+          "bytes": 34780,
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "0d89b367b815f0ad856093e08d42df3484d93e3d914c6416e970a54a0e5acb7a",
+          "local_path": "sources/amazon_2024q3_10q_ir_index.html",
+          "role": "official_ir_filing_index"
+        }
+      ],
+      "pdf_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf",
+      "primary_access_note": "Official Amazon IR-listed HTML/PDF and per-filing IR index archived. Direct SEC raw download returned HTTP 403; SEC index dates verified via web reader. IR files are filing packets with exhibits, not later shareholder-letter annual-report packages."
+    },
+    {
+      "stem": "amazon_fy2024_10k",
+      "title": "Amazon.com, Inc. FY2024 Form 10-K",
+      "period_end": "2024-12-31",
+      "filing_date": "2025-02-07",
+      "accepted": "2025-02-06 18:40:29",
+      "accession": "0001018724-25-000004",
+      "accession_dir": "000101872425000004",
+      "filing_name": "amzn-20241231.htm",
+      "pages": 89,
+      "id": "K24",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date.",
+      "files": [
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/4f88cf1a-8b15-4f75-95a6-ddaee4bc9e5d.html",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/4f88cf1a-8b15-4f75-95a6-ddaee4bc9e5d.html",
+          "retrieved_utc": "2026-11-27T04:03:08.396586+00:00",
+          "http_status": 200,
+          "bytes": 1634799,
+          "content_type": "text/html",
+          "sha256": "8242ba7eaf989d934f97b11e3c0e815a310f628896ea06ad2f2e628b15bbb641",
+          "local_path": "sources/amazon_fy2024_10k.html",
+          "role": "official_ir_html_filing_packet"
+        },
+        {
+          "requested_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf",
+          "final_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf",
+          "retrieved_utc": "2026-11-27T04:03:09.756672+00:00",
+          "http_status": 200,
+          "bytes": 754569,
+          "content_type": "application/pdf",
+          "sha256": "5b582c59f1d1fa81d5112c9e0b9aa87afdbc9f42418daace257bc360e0f61ef7",
+          "local_path": "sources/amazon_fy2024_10k.pdf",
+          "role": "official_ir_pdf_filing_packet"
+        },
+        {
+          "requested_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=18165478",
+          "final_url": "https://ir.aboutamazon.com/sec-filings/sec-filings-details/default.aspx?FilingId=18165478",
+          "retrieved_utc": "2026-11-27T04:03:11.113486+00:00",
+          "http_status": 200,
+          "bytes": 34777,
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "e4334d6a97210a8026477f87f5cea2be11077707ca86e88bde31bd8ec8422c74",
+          "local_path": "sources/amazon_fy2024_10k_ir_index.html",
+          "role": "official_ir_filing_index"
+        }
+      ],
+      "pdf_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf",
+      "primary_access_note": "Official Amazon IR-listed HTML/PDF and per-filing IR index archived. Direct SEC raw download returned HTTP 403; SEC index dates verified via web reader. IR files are filing packets with exhibits, not later shareholder-letter annual-report packages."
+    }
+  ],
+  "candidate_document_allowlist": {
+    "old": [
+      "sources/amazon_fy2023_10k.pdf",
+      "sources/amazon_2024q3_10q.pdf"
+    ],
+    "new_addition": [
+      "sources/amazon_fy2024_10k.pdf"
+    ]
+  },
+  "provenance_only": [
+    "retrieval_log.json",
+    "provenance/ir_filing_index_2024.json",
+    "provenance/ir_filing_index_2025.json",
+    "provenance/selected_filing_index_records.json",
+    "sources/ir_annual_index.html",
+    "sources/ir_sec_index.html",
+    "sources/*_ir_index.html"
+  ],
+  "provenance_warning": "Current IR metadata can contain titles and URLs for later filings. It is retrieval provenance and must not be copied wholesale into time-limited candidate material. Exact PDF allowlist above is recommended.",
+  "rights": "Company/SEC documents retain their original rights and notices. Local archival for research does not establish redistribution permission. Public release should supply official links and extracted factual records unless rights are reviewed.",
+  "verification": "Financial facts manually read from local PDF text extracted using PyMuPDF; selected rendered pages visually inspected; no valuation model run and no professional human review."
+}

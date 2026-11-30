@@ -1,0 +1,164 @@
+[
+  {
+    "source_id": "siemens_2025_cfs",
+    "title": "Siemens Consolidated Financial Statements FY2025",
+    "url": "https://assets.ctfassets.net/17si5cpawjzf/2oGG6KsNz8dVPLHJsqeHoN/c8297337d92d62c5206e3c3144c6f9eb/consolidated_financial_statement.pdf",
+    "discovery_page": "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "retrieved_utc": "2026-11-26T15:04:02.571427+00:00",
+    "final_url": "https://assets.ctfassets.net/17si5cpawjzf/2oGG6KsNz8dVPLHJsqeHoN/c8297337d92d62c5206e3c3144c6f9eb/consolidated_financial_statement.pdf",
+    "local_file": "sources\\siemens_2025_cfs.pdf",
+    "bytes": 922705,
+    "sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae",
+    "pdf_pages": 65,
+    "pdf_metadata": {
+      "format": "PDF 1.3",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": "Standard V2 R3 128-bit RC4"
+    },
+    "redistribution": "Official public download; no open redistribution licence established. Originals retained for local verification only.",
+    "publication_evidence": {
+      "date": "2025-12-03",
+      "evidence_source_id": "eqs_issuer_report_dates",
+      "meaning": "Issuer annual financial report distribution date, not proven earliest intraday publication."
+    },
+    "authorization_for_issue": {
+      "date": "2025-12-01",
+      "pdf_page": 9,
+      "note": "Note 1; not a publication date."
+    }
+  },
+  {
+    "source_id": "siemens_2025_management",
+    "title": "Siemens Combined Management Report FY2025",
+    "url": "https://assets.ctfassets.net/17si5cpawjzf/7fsL7b4fVwzepgl02GEs8m/cc249e081d481e962a3d3da2c5911980/combined_management_report.pdf",
+    "discovery_page": "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "retrieved_utc": "2026-11-26T15:04:08.889472+00:00",
+    "final_url": "https://assets.ctfassets.net/17si5cpawjzf/7fsL7b4fVwzepgl02GEs8m/cc249e081d481e962a3d3da2c5911980/combined_management_report.pdf",
+    "local_file": "sources\\siemens_2025_management.pdf",
+    "bytes": 719225,
+    "sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a",
+    "pdf_pages": 43,
+    "pdf_metadata": {
+      "format": "PDF 1.3",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": "Standard V2 R3 128-bit RC4"
+    },
+    "redistribution": "Official public download; no open redistribution licence established. Originals retained for local verification only.",
+    "publication_evidence": {
+      "date": "2025-12-03",
+      "evidence_source_id": "eqs_issuer_report_dates",
+      "meaning": "Issuer annual financial report distribution date, not proven earliest intraday publication."
+    }
+  },
+  {
+    "source_id": "siemens_2024_annual",
+    "title": "Siemens Report 2024",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:344347ec-a1bd-44cb-aaaa-711d1b3ec1b8/Siemens-Annual-Report-2024.pdf",
+    "discovery_page": "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "retrieved_utc": "2026-11-26T15:04:21.516507+00:00",
+    "final_url": "https://assets.new.siemens.com/siemens/assets/api/uuid:344347ec-a1bd-44cb-aaaa-711d1b3ec1b8/Siemens-Annual-Report-2024.pdf",
+    "local_file": "sources\\siemens_2024_annual.pdf",
+    "bytes": 4671939,
+    "sha256": "75f568180a8d35287f970a4812817dcd2b5c690ec937bf80f17b6fe68f42521e",
+    "pdf_pages": 222,
+    "pdf_metadata": {
+      "format": "PDF 1.7",
+      "title": "Siemens Report 2024",
+      "author": "Siemens AG",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft Office Word",
+      "producer": "Aspose.Words for .NET 23.3.0",
+      "creationDate": "D:20240805172700+02'00'",
+      "modDate": "D:20241203150132+01'00'",
+      "trapped": "",
+      "encryption": "Standard V4 R4 128-bit AES"
+    },
+    "redistribution": "Official public download; no open redistribution licence established. Originals retained for local verification only.",
+    "publication_evidence": {
+      "date": "2024-12-04",
+      "evidence_source_id": "eqs_issuer_report_dates",
+      "meaning": "Issuer annual financial report distribution date."
+    }
+  },
+  {
+    "source_id": "siemens_2025_results_release",
+    "title": "Siemens FY2025 results press release, November 13 2025",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:4f2a7444-211a-4f8c-b01c-16f4e4cbe3b9/251113-press-release-en.pdf",
+    "discovery_page": "https://www.siemens.com/en-us/company/investor-relations/financial-results/",
+    "retrieved_utc": "2026-11-26T15:04:23.905415+00:00",
+    "final_url": "https://assets.new.siemens.com/siemens/assets/api/uuid:4f2a7444-211a-4f8c-b01c-16f4e4cbe3b9/251113-press-release-en.pdf",
+    "local_file": "sources\\siemens_2025_results_release.pdf",
+    "bytes": 166211,
+    "sha256": "c3c017cd39ab0f6723f6516921e1a1e16b18b5d604e13b71280672568c40e56d",
+    "pdf_pages": 7,
+    "pdf_metadata": {
+      "format": "PDF 1.7",
+      "title": "Press release: Siemens enters next stage of growth with its ONE Tech Company program",
+      "author": "Siemens AG",
+      "subject": "• Siemens raises mid-term revenue growth ambition to a range of 6 to 9 percent \r\n• EPS pre PPA is expected to grow in the high single-digit range \r\n• Siemens reaffirms its progressive dividend policy\r\n• Ambition to double digital business revenue by 2030\r\n• €1 billion investment to scale AI over the next three years\r\n• Record results in fiscal 2025: net income climbed 16 percent to €10.4 billion (fiscal 2024: €9.0 billion) – a historic high for the third consecutive year\r\n• Increased dividend of €5.35 per share proposed (fiscal 2024: €5.20)\r\n• Outlook for fiscal 2026: Siemens expects comparable revenue growth in the range of 6 percent to 8 percent and basic earnings per share before purchase price allocation accounting (EPS pre PPA) in the range of €10.40 to €11.00\r\n• With the announced plans to deconsolidate Siemens Healthineers, Siemens focuses on a highly synergistic portfolio ready to scale",
+      "keywords": "",
+      "creator": "Microsoft® Word für Microsoft 365",
+      "producer": "Microsoft® Word für Microsoft 365",
+      "creationDate": "D:20251112193103+01'00'",
+      "modDate": "D:20251112193222+01'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "redistribution": "Official public download; no open redistribution licence established. Originals retained for local verification only.",
+    "publication_evidence": {
+      "date": "2025-11-13",
+      "pdf_page": 1,
+      "meaning": "Official press release dateline."
+    }
+  },
+  {
+    "source_id": "siemens_reports_index",
+    "title": "Siemens annual reports index",
+    "url": "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "retrieved_utc": "2026-11-26T15:12:48.916150+00:00",
+    "final_url": "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "local_file": "sources\\siemens_reports_index.html",
+    "bytes": 111516,
+    "sha256": "53e3c4b24c3511fa69e792dc50a7bb193fcce304876cfc2fd450609b2f9301e0",
+    "redistribution": "Public web page; no open redistribution licence established. Saved locally as provenance evidence."
+  },
+  {
+    "source_id": "siemens_results_index",
+    "title": "Siemens financial results index",
+    "url": "https://www.siemens.com/en-us/company/investor-relations/financial-results/",
+    "retrieved_utc": "2026-11-26T15:12:51.709392+00:00",
+    "final_url": "https://www.siemens.com/en-us/company/investor-relations/financial-results/",
+    "local_file": "sources\\siemens_results_index.html",
+    "bytes": 169453,
+    "sha256": "294754ab71e78c8d43c2302d57c46cb1a23e164c7df08bc219060e93249d6f2a",
+    "redistribution": "Public web page; no open redistribution licence established. Saved locally as provenance evidence."
+  },
+  {
+    "source_id": "eqs_issuer_report_dates",
+    "title": "Siemens issuer annual-report distribution dates at EQS",
+    "url": "https://www.eqs-news.com/company/siemens-ag/reports/5b71005f-ea7c-11e8-902f-2c44fd856d8c",
+    "retrieved_utc": "2026-11-26T15:12:54.243896+00:00",
+    "final_url": "https://www.eqs-news.com/company/siemens-ag/reports/5b71005f-ea7c-11e8-902f-2c44fd856d8c",
+    "local_file": "sources\\eqs_issuer_report_dates.html",
+    "bytes": 250602,
+    "sha256": "ca584f5afb4fa1fad8af315124480619bfbe60700e25505b6a907b4b3432381c",
+    "redistribution": "Public web page; no open redistribution licence established. Saved locally as provenance evidence."
+  }
+]

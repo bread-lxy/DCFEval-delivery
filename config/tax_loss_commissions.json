@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "commissions": [
+    {
+      "task_id": "G11",
+      "title": "Moderna经营恢复与亏损结转估值",
+      "profile": "usd_tax_loss_recovery",
+      "tax_loss": {
+        "source_family": "moderna_fy2025",
+        "business_id": "moderna",
+        "business_label": "Moderna全部经营范围",
+        "facts": {
+          "revenue": {"fact_id": "mrna.fy2025.revenue", "label": "FY2025合并收入"},
+          "opening_loss": {"fact_id": "mrna.fy2025.federal_nol_indefinite", "label": "2025年末无限期美国联邦税务亏损本金"},
+          "cash": {"fact_id": "mrna.fy2025.cash_equivalents", "label": "2025年末现金及等价物"},
+          "current_investments": {"fact_id": "mrna.fy2025.current_investments", "label": "2025年末流动投资"},
+          "noncurrent_investments": {"fact_id": "mrna.fy2025.noncurrent_investments", "label": "2025年末非流动投资"},
+          "debt": {"fact_id": "mrna.fy2025.loan_principal", "label": "2025年末已提取贷款本金"},
+          "shares": {"fact_id": "mrna.fy2025.common_shares", "label": "2025年末母公司发行在外普通股数"}
+        },
+        "client_amounts": {
+          "operating_cash": {"value": "500", "label": "需要保留的经营现金"},
+          "existing_awards": {"value": "450", "label": "估值日前服务对应的未结算员工权益奖励结算价值"}
+        },
+        "revenue_key": "revenue",
+        "opening_loss_key": "opening_loss",
+        "share_terms": [{"input_key": "shares", "treatment": "add"}],
+        "claims": [
+          {"item_id": "excess_cash", "label": "可提取现金及投资", "treatment": "add", "terms": [
+            {"input_key": "cash", "treatment": "add"},
+            {"input_key": "current_investments", "treatment": "add"},
+            {"input_key": "noncurrent_investments", "treatment": "add"},
+            {"input_key": "operating_cash", "treatment": "subtract"}
+          ]},
+          {"item_id": "debt", "label": "融资债权结算", "treatment": "subtract", "terms": [{"input_key": "debt", "treatment": "add"}]},
+          {"item_id": "existing_awards", "label": "既有员工权益奖励", "treatment": "subtract", "terms": [{"input_key": "existing_awards", "treatment": "add"}]}
+        ],
+        "scope_conditions": [
+          "经营范围包含合并子公司与全部在研项目；客户给定现金利润率和资本投入已包含研发成本、未来商业化及失败项目支出，没有单列研发管线资产价值。全部预测研发支出的税务差异已由给定税务折旧摊销条件概括，无其他暂时性差异或税额调整。",
+          "保留经营现金作为必要资产，不单独加回；该余额在本情景中永久保持，不产生额外收益或逐年投入。流动和非流动投资按披露账面金额结算，无税费；现金及等价物之外的受限现金没有单列可提取价值。",
+          "贷款按已提取本金结算，未提取额度不构成现有债权；客户指定无另付应计利息、提前偿还溢价或费用。该结算金额替代借款账面摊余成本。",
+          "既有员工奖励在估值日按客户金额现金结算，只对应此前服务，结算无额外税款抵扣；未来服务的替代现金报酬已进入现金利润预算。股数采用期末发行在外普通股，结算后无新增稀释。"
+        ],
+        "budget": {
+          "revenue_growth": [".25", ".25", ".20", ".18", ".12", ".08"],
+          "cash_margin": ["-.80", "-.45", "-.15", ".10", ".22", ".28"],
+          "tax_depreciation_ratio": [".08", ".07", ".06", ".05", ".045", ".04"],
+          "investment_ratio": [".12", ".11", ".10", ".09", ".08", ".07"],
+          "nwc_ratio": [".12", ".12", ".11", ".10", ".10", ".10"],
+          "base_nwc_ratio": ".12",
+          "cash_tax_rate": ".21",
+          "discount_rate": ".115",
+          "max_offset_fraction": ".80",
+          "terminal_growth": ".025",
+          "terminal_cash_margin": ".28",
+          "terminal_tax_depreciation_ratio": ".04",
+          "terminal_investment_ratio": ".07"
+        },
+        "max_transition_years": 40
+      }
+    },
+    {
+      "task_id": "G12",
+      "title": "Roblox预收资金与亏损结转估值",
+      "profile": "usd_tax_loss_recovery",
+      "tax_loss": {
+        "source_family": "roblox_fy2025",
+        "business_id": "roblox",
+        "business_label": "Roblox全部经营范围",
+        "facts": {
+          "revenue": {"fact_id": "rblx.fy2025.revenue", "label": "FY2025合并收入"},
+          "opening_loss": {"fact_id": "rblx.fy2025.nol_federal_indefinite", "label": "2025年末无限期美国联邦税务亏损本金"},
+          "cash": {"fact_id": "rblx.fy2025.cash_equivalents", "label": "2025年末现金及等价物"},
+          "short_investments": {"fact_id": "rblx.fy2025.short_term_investments", "label": "2025年末短期投资"},
+          "long_investments": {"fact_id": "rblx.fy2025.long_term_investments", "label": "2025年末长期投资"},
+          "employee_trust": {"fact_id": "rblx.fy2025.deferred_compensation_plan_mutual_funds", "label": "短期投资内的递延员工报酬计划基金"},
+          "notes": {"fact_id": "rblx.fy2025.notes_2030_principal", "label": "2030年到期票据本金"},
+          "interest": {"fact_id": "rblx.fy2025.notes_2030_accrued_interest", "label": "2030年到期票据的期末应计利息"},
+          "jv_debt": {"fact_id": "rblx.fy2025.short_term_debt", "label": "合并合资公司外部短期借款"},
+          "class_a": {"fact_id": "rblx.fy2025.class_a_shares_outstanding", "label": "期末发行在外Class A普通股"},
+          "class_b": {"fact_id": "rblx.fy2025.class_b_shares_outstanding", "label": "期末发行在外Class B普通股"}
+        },
+        "client_amounts": {
+          "operating_cash": {"value": "300", "label": "需要保留的经营现金"},
+          "outside_equity": {"value": "40", "label": "合并子公司外部股东权益结算价值"},
+          "existing_awards": {"value": "850", "label": "估值日前服务对应的未结算员工权益奖励结算价值"}
+        },
+        "revenue_key": "revenue",
+        "opening_loss_key": "opening_loss",
+        "share_terms": [{"input_key": "class_a", "treatment": "add"}, {"input_key": "class_b", "treatment": "add"}],
+        "claims": [
+          {"item_id": "excess_cash", "label": "可提取现金及投资", "treatment": "add", "terms": [
+            {"input_key": "cash", "treatment": "add"},
+            {"input_key": "short_investments", "treatment": "add"},
+            {"input_key": "long_investments", "treatment": "add"},
+            {"input_key": "employee_trust", "treatment": "subtract"},
+            {"input_key": "operating_cash", "treatment": "subtract"}
+          ]},
+          {"item_id": "debt", "label": "票据及合资公司融资债权", "treatment": "subtract", "terms": [
+            {"input_key": "notes", "treatment": "add"},
+            {"input_key": "interest", "treatment": "add"},
+            {"input_key": "jv_debt", "treatment": "add"}
+          ]},
+          {"item_id": "outside_equity", "label": "合并子公司外部股东权益", "treatment": "subtract", "terms": [{"input_key": "outside_equity", "treatment": "add"}]},
+          {"item_id": "existing_awards", "label": "既有员工权益奖励", "treatment": "subtract", "terms": [{"input_key": "existing_awards", "treatment": "add"}]}
+        ],
+        "scope_conditions": [
+          "现金经营利润覆盖平台、创作者分成、支付成本、信任与安全、基础设施和合并合资公司的全部经营范围。收入为按会计确认时点计量的收入，预收资金与收入确认的差异已经进入给定营运资本比例；bookings不替代收入。",
+          "保留经营现金作为必要资产，不单独加回；该余额永久保持，不产生额外收益或逐年投入。所有投资按披露金额结算，无税费；递延员工报酬计划基金专属于该计划并完全对应同额计划义务，两者均不归普通股股东，也不再单独扣减计划义务。",
+          "2030年票据按本金加披露的应计利息结算，无提前偿还溢价和费用；不采用净账面金额或债券报价。合资公司的外部借款另外结算，内部往来已经合并抵销。",
+          "合并子公司的外部股东权益使用客户指定金额，替代负数账面非控制权益；经营预算包含这些子公司的全部经营现金。既有员工奖励仅对应估值日前服务，按客户金额现金结算且无额外税款抵扣；未来服务的替代现金报酬已计入利润预算。",
+          "Class A与Class B在本委托中享有相同每股经济价值，合计发行在外股数用于每股估值；无投票权溢价、库存股重复扣除或其他新增稀释。"
+        ],
+        "budget": {
+          "revenue_growth": [".22", ".20", ".17", ".14", ".10", ".07"],
+          "cash_margin": ["-.12", "-.06", ".02", ".09", ".14", ".18"],
+          "tax_depreciation_ratio": [".06", ".06", ".055", ".05", ".045", ".04"],
+          "investment_ratio": [".11", ".105", ".10", ".09", ".08", ".075"],
+          "nwc_ratio": ["-.36", "-.35", "-.34", "-.33", "-.32", "-.32"],
+          "base_nwc_ratio": "-.36",
+          "cash_tax_rate": ".21",
+          "discount_rate": ".10",
+          "max_offset_fraction": ".80",
+          "terminal_growth": ".03",
+          "terminal_cash_margin": ".18",
+          "terminal_tax_depreciation_ratio": ".04",
+          "terminal_investment_ratio": ".075"
+        },
+        "max_transition_years": 40
+      }
+    }
+  ]
+}

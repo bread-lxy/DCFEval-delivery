@@ -1,0 +1,49 @@
+name: Harbor oracle
+
+on:
+  workflow_dispatch:
+    inputs:
+      task_directory:
+        description: Committed Harbor task collection relative to the repository
+        type: string
+        default: DCFEval
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  oracle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      HARBOR_TELEMETRY: "off"
+      LITELLM_LOCAL_MODEL_COST_MAP: "True"
+      PYTHONUTF8: "1"
+      NO_COLOR: "1"
+      TASK_DIRECTORY: ${{ inputs.task_directory }}
+      JOBS_DIR: ${{ runner.temp }}/dcfeval-oracle-jobs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12.7"
+      - name: Install Harbor 0.27.0
+        run: |
+          python -m pip install --no-cache-dir \
+            'harbor @ https://files.pythonhosted.org/packages/91/47/2c2dffef319bfc42ba409689b1018eeda8ea6f664c3df37355443c4b7328/harbor-0.27.0-py3-none-any.whl#sha256=79c4eea06e02229e36d85a584b447c907f936b52c02368ded9d0a1bb27bd3a00'
+      - name: Run Oracle
+        run: |
+          mkdir -p "$JOBS_DIR"
+          python -m harbor.cli.main run -p "$TASK_DIRECTORY" -a oracle \
+            --n-concurrent 2 --n-attempts 1 --max-retries 0 --jobs-dir "$JOBS_DIR"
+      - name: Upload Oracle records
+        if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dcfeval-oracle-${{ github.run_id }}
+          path: ${{ runner.temp }}/dcfeval-oracle-jobs/
+          if-no-files-found: warn
+          retention-days: 14

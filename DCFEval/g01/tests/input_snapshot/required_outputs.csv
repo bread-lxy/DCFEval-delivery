@@ -1,0 +1,57 @@
+﻿field_id,含义,sheet,cell,unit,absolute_tolerance,relative_tolerance
+parent.equity_value,归属于母公司普通股股东的权益价值,Results,D8,USD millions,0.000001,1E-8
+parent.value_per_share,母公司每股价值,Results,D9,USD per share,1E-8,1E-8
+business.msft.enterprise_value,Microsoft全部业务：经营资产价值,Results,D10,USD millions,0.000001,1E-8
+business.msft.equity_value,Microsoft全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D11,USD millions,0.000001,1E-8
+business.msft.parent_owned_value,Microsoft全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D12,USD millions,0.000001,1E-8
+business.msft.forecast_present_value,Microsoft全部业务：明确预测期现金流现值,Results,D13,USD millions,0.000001,1E-8
+business.msft.terminal.cash_flow,Microsoft全部业务：稳定期第一年自由现金流,Results,D14,USD millions,0.000001,1E-8
+business.msft.terminal.value,Microsoft全部业务：最后明确预测期末的终值,Results,D15,USD millions,0.000001,1E-8
+business.msft.terminal.present_value,Microsoft全部业务：终值在估值日的现值,Results,D16,USD millions,0.000001,1E-8
+business.msft.forecast.FY2026.cash_flow,Microsoft全部业务：2026-06-30 企业自由现金流,Results,D17,USD millions,0.000001,1E-8
+business.msft.forecast.FY2026.present_value,Microsoft全部业务：2026-06-30 现金流现值,Results,D18,USD millions,0.000001,1E-8
+business.msft.forecast.FY2027.cash_flow,Microsoft全部业务：2027-06-30 企业自由现金流,Results,D19,USD millions,0.000001,1E-8
+business.msft.forecast.FY2027.present_value,Microsoft全部业务：2027-06-30 现金流现值,Results,D20,USD millions,0.000001,1E-8
+business.msft.forecast.FY2028.cash_flow,Microsoft全部业务：2028-06-30 企业自由现金流,Results,D21,USD millions,0.000001,1E-8
+business.msft.forecast.FY2028.present_value,Microsoft全部业务：2028-06-30 现金流现值,Results,D22,USD millions,0.000001,1E-8
+business.msft.forecast.FY2029.cash_flow,Microsoft全部业务：2029-06-30 企业自由现金流,Results,D23,USD millions,0.000001,1E-8
+business.msft.forecast.FY2029.present_value,Microsoft全部业务：2029-06-30 现金流现值,Results,D24,USD millions,0.000001,1E-8
+business.msft.forecast.FY2030.cash_flow,Microsoft全部业务：2030-06-30 企业自由现金流,Results,D25,USD millions,0.000001,1E-8
+business.msft.forecast.FY2030.present_value,Microsoft全部业务：2030-06-30 现金流现值,Results,D26,USD millions,0.000001,1E-8
+business.msft.forecast.FY2031.cash_flow,Microsoft全部业务：2031-06-30 企业自由现金流,Results,D27,USD millions,0.000001,1E-8
+business.msft.forecast.FY2031.present_value,Microsoft全部业务：2031-06-30 现金流现值,Results,D28,USD millions,0.000001,1E-8
+business.msft.forecast.FY2032.cash_flow,Microsoft全部业务：2032-06-30 企业自由现金流,Results,D29,USD millions,0.000001,1E-8
+business.msft.forecast.FY2032.present_value,Microsoft全部业务：2032-06-30 现金流现值,Results,D30,USD millions,0.000001,1E-8
+business.msft.forecast.FY2033.cash_flow,Microsoft全部业务：2033-06-30 企业自由现金流,Results,D31,USD millions,0.000001,1E-8
+business.msft.forecast.FY2033.present_value,Microsoft全部业务：2033-06-30 现金流现值,Results,D32,USD millions,0.000001,1E-8
+business.msft.forecast.FY2034.cash_flow,Microsoft全部业务：2034-06-30 企业自由现金流,Results,D33,USD millions,0.000001,1E-8
+business.msft.forecast.FY2034.present_value,Microsoft全部业务：2034-06-30 现金流现值,Results,D34,USD millions,0.000001,1E-8
+business.msft.forecast.FY2035.cash_flow,Microsoft全部业务：2035-06-30 企业自由现金流,Results,D35,USD millions,0.000001,1E-8
+business.msft.forecast.FY2035.present_value,Microsoft全部业务：2035-06-30 现金流现值,Results,D36,USD millions,0.000001,1E-8
+business.amazon.enterprise_value,Amazon全部业务：经营资产价值,Results,D37,USD millions,0.000001,1E-8
+business.amazon.equity_value,Amazon全部业务：计入本业务专属调整后、母公司统一调整前的全部普通股权益价值,Results,D38,USD millions,0.000001,1E-8
+business.amazon.parent_owned_value,Amazon全部业务：母公司统一调整前、按持股比例归属于母公司的权益价值,Results,D39,USD millions,0.000001,1E-8
+business.amazon.forecast_present_value,Amazon全部业务：明确预测期现金流现值,Results,D40,USD millions,0.000001,1E-8
+business.amazon.terminal.cash_flow,Amazon全部业务：稳定期第一年自由现金流,Results,D41,USD millions,0.000001,1E-8
+business.amazon.terminal.value,Amazon全部业务：最后明确预测期末的终值,Results,D42,USD millions,0.000001,1E-8
+business.amazon.terminal.present_value,Amazon全部业务：终值在估值日的现值,Results,D43,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2025.cash_flow,Amazon全部业务：2025-12-31 企业自由现金流,Results,D44,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2025.present_value,Amazon全部业务：2025-12-31 现金流现值,Results,D45,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2026.cash_flow,Amazon全部业务：2026-12-31 企业自由现金流,Results,D46,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2026.present_value,Amazon全部业务：2026-12-31 现金流现值,Results,D47,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2027.cash_flow,Amazon全部业务：2027-12-31 企业自由现金流,Results,D48,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2027.present_value,Amazon全部业务：2027-12-31 现金流现值,Results,D49,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2028.cash_flow,Amazon全部业务：2028-12-31 企业自由现金流,Results,D50,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2028.present_value,Amazon全部业务：2028-12-31 现金流现值,Results,D51,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2029.cash_flow,Amazon全部业务：2029-12-31 企业自由现金流,Results,D52,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2029.present_value,Amazon全部业务：2029-12-31 现金流现值,Results,D53,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2030.cash_flow,Amazon全部业务：2030-12-31 企业自由现金流,Results,D54,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2030.present_value,Amazon全部业务：2030-12-31 现金流现值,Results,D55,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2031.cash_flow,Amazon全部业务：2031-12-31 企业自由现金流,Results,D56,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2031.present_value,Amazon全部业务：2031-12-31 现金流现值,Results,D57,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2032.cash_flow,Amazon全部业务：2032-12-31 企业自由现金流,Results,D58,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2032.present_value,Amazon全部业务：2032-12-31 现金流现值,Results,D59,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2033.cash_flow,Amazon全部业务：2033-12-31 企业自由现金流,Results,D60,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2033.present_value,Amazon全部业务：2033-12-31 现金流现值,Results,D61,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2034.cash_flow,Amazon全部业务：2034-12-31 企业自由现金流,Results,D62,USD millions,0.000001,1E-8
+business.amazon.forecast.FY2034.present_value,Amazon全部业务：2034-12-31 现金流现值,Results,D63,USD millions,0.000001,1E-8

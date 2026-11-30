@@ -1,0 +1,93 @@
+﻿input_id,含义,数值,单位,期间或时点,客户条件说明
+client.amazon.base_nwc,amazon 基期营运资本率,-0.04,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.capital_payables,Amazon估值日期初资本应付款,10000,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.cash_tax,amazon 现金税率,0.25,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.existing_awards,Amazon存量奖励税后净请求权,18000,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2025,amazon 全年收入增长率 FY2025,0.10,fraction,FY2025,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2026,amazon 全年收入增长率 FY2026,0.095,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2027,amazon 全年收入增长率 FY2027,0.09,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2028,amazon 全年收入增长率 FY2028,0.085,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2029,amazon 全年收入增长率 FY2029,0.08,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2030,amazon 全年收入增长率 FY2030,0.07,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2031,amazon 全年收入增长率 FY2031,0.06,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2032,amazon 全年收入增长率 FY2032,0.05,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2033,amazon 全年收入增长率 FY2033,0.04,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.growth.2034,amazon 全年收入增长率 FY2034,0.035,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2025,amazon 经济净资本投入率 FY2025,0.14,fraction,FY2025,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2026,amazon 经济净资本投入率 FY2026,0.135,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2027,amazon 经济净资本投入率 FY2027,0.13,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2028,amazon 经济净资本投入率 FY2028,0.125,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2029,amazon 经济净资本投入率 FY2029,0.12,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2030,amazon 经济净资本投入率 FY2030,0.115,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2031,amazon 经济净资本投入率 FY2031,0.11,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2032,amazon 经济净资本投入率 FY2032,0.105,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2033,amazon 经济净资本投入率 FY2033,0.10,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.investment.2034,amazon 经济净资本投入率 FY2034,0.095,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2025,amazon 现金经营利润率 FY2025,0.18,fraction,FY2025,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2026,amazon 现金经营利润率 FY2026,0.185,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2027,amazon 现金经营利润率 FY2027,0.19,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2028,amazon 现金经营利润率 FY2028,0.195,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2029,amazon 现金经营利润率 FY2029,0.20,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2030,amazon 现金经营利润率 FY2030,0.205,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2031,amazon 现金经营利润率 FY2031,0.21,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2032,amazon 现金经营利润率 FY2032,0.21,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2033,amazon 现金经营利润率 FY2033,0.21,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.margin.2034,amazon 现金经营利润率 FY2034,0.21,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nonmarketable,Amazon非上市非经营资产整体条件价值,20000,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2025,amazon 非现金经营营运资本率 FY2025,-0.04,fraction,FY2025,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2026,amazon 非现金经营营运资本率 FY2026,-0.04,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2027,amazon 非现金经营营运资本率 FY2027,-0.04,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2028,amazon 非现金经营营运资本率 FY2028,-0.04,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2029,amazon 非现金经营营运资本率 FY2029,-0.04,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2030,amazon 非现金经营营运资本率 FY2030,-0.04,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2031,amazon 非现金经营营运资本率 FY2031,-0.04,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2032,amazon 非现金经营营运资本率 FY2032,-0.04,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2033,amazon 非现金经营营运资本率 FY2033,-0.04,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.nwc.2034,amazon 非现金经营营运资本率 FY2034,-0.04,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.operating_cash,Amazon保留经营现金,12000,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2025,amazon 税务折旧率 FY2025,0.05,fraction,FY2025,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2026,amazon 税务折旧率 FY2026,0.052,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2027,amazon 税务折旧率 FY2027,0.054,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2028,amazon 税务折旧率 FY2028,0.056,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2029,amazon 税务折旧率 FY2029,0.058,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2030,amazon 税务折旧率 FY2030,0.06,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2031,amazon 税务折旧率 FY2031,0.06,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2032,amazon 税务折旧率 FY2032,0.06,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2033,amazon 税务折旧率 FY2033,0.06,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.tax_da.2034,amazon 税务折旧率 FY2034,0.06,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.terminal_growth,amazon 稳定增长率,0.03,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.terminal_investment,amazon 稳定期经济投入率,0.09,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.terminal_margin,amazon 稳定期现金利润率,0.21,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.terminal_tax_da,amazon 稳定期税务折旧率,0.06,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.amazon.wacc,amazon 企业现金流折现率,0.09,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.distribution.fee,母公司支付的一次性税费与交易费用,35,USD million,估值日同日分配,客户给定分析条件；不代表公司披露或管理层预测。
+client.distribution.fraction,向母公司原股东分配的目标业务全部普通股比例,0.15,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.cash_tax,Microsoft经营现金税率,0.21,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.debt_cost,税前债务成本,0.051,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.debt_tax_shield,债务利息税盾率,0.21,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.debt_weight,债务市场价值目标权重,0.10,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.equity_premium,股权风险溢价,0.048,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.final_beta,Microsoft末年杠杆贝塔,1.00,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.final_da,Microsoft末年合格折旧摊销率,0.095,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.final_investment,Microsoft末年经济资本投入率,0.12,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.final_margin,Microsoft末年经营利润率,0.42,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2026,Microsoft全年收入增长率 FY2026,0.12,fraction,FY2026,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2027,Microsoft全年收入增长率 FY2027,0.11,fraction,FY2027,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2028,Microsoft全年收入增长率 FY2028,0.10,fraction,FY2028,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2029,Microsoft全年收入增长率 FY2029,0.09,fraction,FY2029,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2030,Microsoft全年收入增长率 FY2030,0.08,fraction,FY2030,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2031,Microsoft全年收入增长率 FY2031,0.07,fraction,FY2031,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2032,Microsoft全年收入增长率 FY2032,0.06,fraction,FY2032,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2033,Microsoft全年收入增长率 FY2033,0.05,fraction,FY2033,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2034,Microsoft全年收入增长率 FY2034,0.04,fraction,FY2034,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.growth.2035,Microsoft全年收入增长率 FY2035,0.035,fraction,FY2035,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.initial_beta,Microsoft首年杠杆贝塔,1.20,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.risk_free,无风险利率,0.042,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.terminal_growth,Microsoft长期收入增长率,0.025,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.msft.terminal_roic,Microsoft稳定期新增资本回报率,0.20,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.amazon_ownership,平台持有Amazon全部普通股比例,0.40,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.cash,平台独立超额现金,1500,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.debt,平台独立融资债权,5000,USD million,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.issued_shares,平台已发行普通股,1000000000,shares,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.msft_ownership,平台持有Microsoft全部普通股比例,0.60,fraction,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。
+client.parent.treasury_shares,平台库存股,20000000,shares,客户条件：估值日及相关预测期,客户给定分析条件；不代表公司披露或管理层预测。

@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-27T02:41:00.303142+00:00",
+  "status": "passed",
+  "script_sha256": "1055d08586f63f1c9ca77c3c241047fcdda59f2639f9957a796fd01737688800",
+  "pymupdf_version": "1.28.0",
+  "supplemental_facts_sha256": "56512f1eb851aa902de4377356b39c23e4854f47e5fd9ba110bc9a0acbc84bb5",
+  "original_facts_sha256_before": "1ef6b438bbbc4ff6a88c39f875bd8b44a8d704161caef864e89549d86fdc736b",
+  "original_facts_sha256_after": "1ef6b438bbbc4ff6a88c39f875bd8b44a8d704161caef864e89549d86fdc736b",
+  "original_facts_unchanged": true,
+  "fact_count": 158,
+  "disclosure_count": 14,
+  "same_fact_rechecks_count": 34,
+  "new_fact_ids_count": 124,
+  "any_original_fact_link_count": 44,
+  "checks": [
+    "Original PDF SHA-256 matches retained manifest",
+    "Selected numeric table cell matches expected transcription",
+    "Year header physically aligns with numeric column",
+    "Every stored PDF text locator reproduces exactly",
+    "Original fact duplicate values agree in report units",
+    "All monetary normalized values use EUR million",
+    "Original facts.json byte hash unchanged",
+    "No duplicate supplemental fact IDs"
+  ],
+  "source_documents": [
+    {
+      "source_id": "siemens_2025_cfs",
+      "sha256": "e98ab75589e7852548016095a5f2cdc6fdaeacb36dbec0fe2839e03d0a6131ae"
+    },
+    {
+      "source_id": "siemens_2025_management",
+      "sha256": "16b1b3269b0f7149ca0b677ef15ac7af333ee2fd89c62df7d66dadd3ed80be5a"
+    }
+  ],
+  "limitations": [
+    "Automatic reproduction checks the selected evidence, not completeness of every statement in the report.",
+    "AI visual review is recorded separately and cannot be repeated by this numeric script."
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "version": 2,
+  "inputs": {
+    "client.roblox.base_nwc_ratio": {
+      "sheet": "Inputs",
+      "cell": "D8"
+    },
+    "client.roblox.cash_margin.Y1": {
+      "sheet": "Inputs",
+      "cell": "D9"
+    },
+    "client.roblox.cash_margin.Y2": {
+      "sheet": "Inputs",
+      "cell": "D10"
+    },
+    "client.roblox.cash_margin.Y3": {
+      "sheet": "Inputs",
+      "cell": "D11"
+    },
+    "client.roblox.cash_margin.Y4": {
+      "sheet": "Inputs",
+      "cell": "D12"
+    },
+    "client.roblox.cash_margin.Y5": {
+      "sheet": "Inputs",
+      "cell": "D13"
+    },
+    "client.roblox.cash_margin.Y6": {
+      "sheet": "Inputs",
+      "cell": "D14"
+    },
+    "client.roblox.cash_tax_rate": {
+      "sheet": "Inputs",
+      "cell": "D15"
+    },
+    "client.roblox.discount_rate": {
+      "sheet": "Inputs",
+      "cell": "D16"
+    },
+    "client.roblox.existing_awards": {
+      "sheet": "Inputs",
+      "cell": "D17"
+    },
+    "client.roblox.investment_ratio.Y1": {
+      "sheet": "Inputs",
+      "cell": "D18"
+    },
+    "client.roblox.investment_ratio.Y2": {
+      "sheet": "Inputs",
+      "cell": "D19"
+    },
+    "client.roblox.investment_ratio.Y3": {
+      "sheet": "Inputs",
+      "cell": "D20"
+    },
+    "client.roblox.investment_ratio.Y4": {
+      "sheet": "Inputs",
+      "cell": "D21"
+    },
+    "client.roblox.investment_ratio.Y5": {
+      "sheet": "Inputs",
+      "cell": "D22"
+    },
+    "client.roblox.investment_ratio.Y6": {
+      "sheet": "Inputs",
+      "cell": "D23"
+    },
+    "client.roblox.max_offset_fraction": {
+      "sheet": "Inputs",
+      "cell": "D24"
+    },
+    "client.roblox.nwc_ratio.Y1": {
+      "sheet": "Inputs",
+      "cell": "D25"
+    },
+    "client.roblox.nwc_ratio.Y2": {
+      "sheet": "Inputs",
+      "cell": "D26"
+    },
+    "client.roblox.nwc_ratio.Y3": {
+      "sheet": "Inputs",
+      "cell": "D27"
+    },
+    "client.roblox.nwc_ratio.Y4": {
+      "sheet": "Inputs",
+      "cell": "D28"
+    },
+    "client.roblox.nwc_ratio.Y5": {
+      "sheet": "Inputs",
+      "cell": "D29"
+    },
+    "client.roblox.nwc_ratio.Y6": {
+      "sheet": "Inputs",
+      "cell": "D30"
+    },
+    "client.roblox.operating_cash": {
+      "sheet": "Inputs",
+      "cell": "D31"
+    },
+    "client.roblox.outside_equity": {
+      "sheet": "Inputs",
+      "cell": "D32"
+    },
+    "client.roblox.ownership": {
+      "sheet": "Inputs",
+      "cell": "D33"
+    },
+    "client.roblox.revenue_growth.Y1": {
+      "sheet": "Inputs",
+      "cell": "D34"
+    },
+    "client.roblox.revenue_growth.Y2": {
+      "sheet": "Inputs",
+      "cell": "D35"
+    },
+    "client.roblox.revenue_growth.Y3": {
+      "sheet": "Inputs",
+      "cell": "D36"
+    },
+    "client.roblox.revenue_growth.Y4": {
+      "sheet": "Inputs",
+      "cell": "D37"
+    },
+    "client.roblox.revenue_growth.Y5": {
+      "sheet": "Inputs",
+      "cell": "D38"
+    },
+    "client.roblox.revenue_growth.Y6": {
+      "sheet": "Inputs",
+      "cell": "D39"
+    },
+    "client.roblox.tax_depreciation_ratio.Y1": {
+      "sheet": "Inputs",
+      "cell": "D40"
+    },
+    "client.roblox.tax_depreciation_ratio.Y2": {
+      "sheet": "Inputs",
+      "cell": "D41"
+    },
+    "client.roblox.tax_depreciation_ratio.Y3": {
+      "sheet": "Inputs",
+      "cell": "D42"
+    },
+    "client.roblox.tax_depreciation_ratio.Y4": {
+      "sheet": "Inputs",
+      "cell": "D43"
+    },
+    "client.roblox.tax_depreciation_ratio.Y5": {
+      "sheet": "Inputs",
+      "cell": "D44"
+    },
+    "client.roblox.tax_depreciation_ratio.Y6": {
+      "sheet": "Inputs",
+      "cell": "D45"
+    },
+    "client.roblox.terminal_cash_margin": {
+      "sheet": "Inputs",
+      "cell": "D46"
+    },
+    "client.roblox.terminal_growth": {
+      "sheet": "Inputs",
+      "cell": "D47"
+    },
+    "client.roblox.terminal_investment_ratio": {
+      "sheet": "Inputs",
+      "cell": "D48"
+    },
+    "client.roblox.terminal_tax_depreciation_ratio": {
+      "sheet": "Inputs",
+      "cell": "D49"
+    },
+    "facts.roblox.cash": {
+      "sheet": "Inputs",
+      "cell": "D50"
+    },
+    "facts.roblox.class_a": {
+      "sheet": "Inputs",
+      "cell": "D51"
+    },
+    "facts.roblox.class_b": {
+      "sheet": "Inputs",
+      "cell": "D52"
+    },
+    "facts.roblox.employee_trust": {
+      "sheet": "Inputs",
+      "cell": "D53"
+    },
+    "facts.roblox.interest": {
+      "sheet": "Inputs",
+      "cell": "D54"
+    },
+    "facts.roblox.jv_debt": {
+      "sheet": "Inputs",
+      "cell": "D55"
+    },
+    "facts.roblox.long_investments": {
+      "sheet": "Inputs",
+      "cell": "D56"
+    },
+    "facts.roblox.notes": {
+      "sheet": "Inputs",
+      "cell": "D57"
+    },
+    "facts.roblox.opening_loss": {
+      "sheet": "Inputs",
+      "cell": "D58"
+    },
+    "facts.roblox.revenue": {
+      "sheet": "Inputs",
+      "cell": "D59"
+    },
+    "facts.roblox.short_investments": {
+      "sheet": "Inputs",
+      "cell": "D60"
+    }
+  }
+}

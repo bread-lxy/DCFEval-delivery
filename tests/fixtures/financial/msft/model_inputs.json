@@ -1,0 +1,221 @@
+{
+  "valuation_date": "2025-07-31",
+  "information_cutoff": "2025-07-31",
+  "base_period_end": "2025-06-30",
+  "base_revenue": "281724",
+  "base_operating_nwc": "-18946",
+  "shares_outstanding": "7433.166379",
+  "periods": [
+    {
+      "period_end": "2026-06-30",
+      "revenue_growth": "0.12",
+      "operating_margin": "0.45621956240859848646192727634138376567136630177053",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.099388053555962573298689497522397807783504422768383",
+      "capex_ratio": "0.31116269824367111073248995470744416521134159674007",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.20"
+      }
+    },
+    {
+      "period_end": "2027-06-30",
+      "revenue_growth": "0.11",
+      "operating_margin": "0.45219516658542087685504646785900779170788115712936",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.098900492049744509598835108908798051363115042460785",
+      "capex_ratio": "0.28992239843881876509554662640661703574341475265784",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.1777777777777777777777777777777777777777777777778"
+      }
+    },
+    {
+      "period_end": "2028-06-30",
+      "revenue_growth": "0.10",
+      "operating_margin": "0.44817077076224326724816565937663181774439601248819",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.098412930543526445898980720295198294942725662153187",
+      "capex_ratio": "0.26868209863396641945860329810578990627548790857561",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.1555555555555555555555555555555555555555555555556"
+      }
+    },
+    {
+      "period_end": "2029-06-30",
+      "revenue_growth": "0.09",
+      "operating_margin": "0.44414637493906565764128485089425584378091086784702",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.097925369037308382199126331681598538522336281845589",
+      "capex_ratio": "0.24744179882911407382165996980496277680756106449338",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.1333333333333333333333333333333333333333333333333"
+      }
+    },
+    {
+      "period_end": "2030-06-30",
+      "revenue_growth": "0.08",
+      "operating_margin": "0.44012197911588804803440404241187986981742572320585",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.097437807531090318499271943067998782101946901537991",
+      "capex_ratio": "0.22620149902426172818471664150413564733963422041115",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.1111111111111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "period_end": "2031-06-30",
+      "revenue_growth": "0.07",
+      "operating_margin": "0.43609758329271043842752323392950389585394057856468",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.096950246024872254799417554454399025681557521230392",
+      "capex_ratio": "0.20496119921940938254777331320330851787170737632892",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.0888888888888888888888888888888888888888888888889"
+      }
+    },
+    {
+      "period_end": "2032-06-30",
+      "revenue_growth": "0.06",
+      "operating_margin": "0.43207318746953282882064242544712792189045543392351",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.096462684518654191099563165840799269261168140922794",
+      "capex_ratio": "0.18372089941455703691082998490248138840378053224669",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.0666666666666666666666666666666666666666666666667"
+      }
+    },
+    {
+      "period_end": "2033-06-30",
+      "revenue_growth": "0.05",
+      "operating_margin": "0.42804879164635521921376161696475194792697028928234",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.095975123012436127399708777227199512840778760615196",
+      "capex_ratio": "0.16248059960970469127388665660165425893585368816446",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.0444444444444444444444444444444444444444444444444"
+      }
+    },
+    {
+      "period_end": "2034-06-30",
+      "revenue_growth": "0.04",
+      "operating_margin": "0.42402439582317760960688080848237597396348514464117",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.095487561506218063699854388613599756420389380307598",
+      "capex_ratio": "0.14124029980485234563694332830082712946792684408223",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.0222222222222222222222222222222222222222222222222"
+      }
+    },
+    {
+      "period_end": "2035-06-30",
+      "revenue_growth": "0.035",
+      "operating_margin": "0.42000000000000000000000000000000000000000000000000",
+      "cash_tax_rate": "0.21",
+      "depreciation_ratio": "0.095000000000000000000000000000000000000000000000000",
+      "capex_ratio": "0.12000000000000000000000000000000000000000000000000",
+      "operating_nwc_ratio": "-0.067250216523973818347034686430691030938081242634635",
+      "capital_cost": {
+        "risk_free_rate": "0.042",
+        "equity_risk_premium": "0.048",
+        "pretax_cost_of_debt": "0.051",
+        "debt_weight": "0.10",
+        "debt_tax_shield_rate": "0.21",
+        "levered_beta": "1.00"
+      }
+    }
+  ],
+  "terminal": {
+    "growth": "0.025",
+    "operating_margin": "0.42",
+    "cash_tax_rate": "0.21",
+    "return_on_new_invested_capital": "0.20",
+    "capital_cost": {
+      "risk_free_rate": "0.042",
+      "equity_risk_premium": "0.048",
+      "pretax_cost_of_debt": "0.051",
+      "debt_weight": "0.10",
+      "debt_tax_shield_rate": "0.21",
+      "levered_beta": "1.00"
+    }
+  },
+  "equity_bridge": [
+    {
+      "item_id": "cash_and_short_term_investments",
+      "amount": "94565",
+      "treatment": "add"
+    },
+    {
+      "item_id": "equity_and_other_investments",
+      "amount": "15405",
+      "treatment": "add"
+    },
+    {
+      "item_id": "borrowings_carrying_amount",
+      "amount": "43151",
+      "treatment": "subtract"
+    },
+    {
+      "item_id": "finance_lease_liabilities",
+      "amount": "46172",
+      "treatment": "subtract"
+    },
+    {
+      "item_id": "capital_payables",
+      "amount": "6900",
+      "treatment": "subtract"
+    }
+  ]
+}

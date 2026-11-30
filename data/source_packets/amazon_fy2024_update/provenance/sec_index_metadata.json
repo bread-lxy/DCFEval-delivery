@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-11-27T04:11:53.807119+00:00",
+  "method": "SEC index text read using web tool; original raw SEC bytes unavailable through direct requests (403). These entries are transcribed metadata, not a claim to archive SEC index HTML. Official Amazon IR index raw HTML is archived.",
+  "records": [
+    {
+      "id": "K23",
+      "title": "Amazon.com, Inc. FY2023 Form 10-K",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html",
+      "accession": "0001018724-24-000008",
+      "period_end": "2023-12-31",
+      "filing_date": "2024-02-02",
+      "accepted": "2024-02-01 18:48:30",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date."
+    },
+    {
+      "id": "Q24",
+      "title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/0001018724-24-000161-index.html",
+      "accession": "0001018724-24-000161",
+      "period_end": "2024-09-30",
+      "filing_date": "2024-11-01",
+      "accepted": "2024-10-31 18:44:54",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date."
+    },
+    {
+      "id": "K24",
+      "title": "Amazon.com, Inc. FY2024 Form 10-K",
+      "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html",
+      "accession": "0001018724-25-000004",
+      "period_end": "2024-12-31",
+      "filing_date": "2025-02-07",
+      "accepted": "2025-02-06 18:40:29",
+      "accepted_time_basis": "SEC index as displayed; not independently converted to UTC; accepted date differs from official filing date."
+    }
+  ]
+}

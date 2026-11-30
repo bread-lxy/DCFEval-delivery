@@ -1,0 +1,4493 @@
+{
+  "version": 1,
+  "prepared_utc": "2026-11-27T04:11:53.807119+00:00",
+  "issuer": "Amazon.com, Inc.",
+  "currency": "USD",
+  "observation_rules": [
+    "金额除单独说明外为百万美元。负的支出按报表符号保留；负债重分类项规范化为正余额并保留原括号。",
+    "归一化单位不增加原披露精度。融资义务长期余额仍只有 USD 0.1 billion 精度。",
+    "历史观测与管理层未来估计分别存储。空缺不等于零。",
+    "FY2023 历史财务核心值引用当年原始 10-K；9M2023/9M2024 引用旧信息包已有 Q3 10-Q。部分补充口径在新 10-K 才出现，观察对象属于过去并不意味着旧时点已由该文件提供。"
+  ],
+  "source_manifest": "source_manifest.json",
+  "facts": [
+    {
+      "id": "revenue",
+      "label_zh": "营业收入",
+      "scope": "集团合并收入；9M 为 1–9 月累计，未年化。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "574,785",
+          "raw_unit": "USD million",
+          "normalized_value": 574785,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 38,
+            "printed_page": "38",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Total net sales",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=38",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "404,824",
+          "raw_unit": "USD million",
+          "normalized_value": 404824,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Total net sales",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "450,167",
+          "raw_unit": "USD million",
+          "normalized_value": 450167,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Total net sales",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "637,959",
+          "raw_unit": "USD million",
+          "normalized_value": 637959,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Total net sales",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operating_income",
+      "label_zh": "营业利润",
+      "scope": "集团营业利润，已包含对应期间账面折旧与当期费用。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "36,852",
+          "raw_unit": "USD million",
+          "normalized_value": 36852,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 38,
+            "printed_page": "38",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Operating income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=38",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "23,643",
+          "raw_unit": "USD million",
+          "normalized_value": 23643,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Operating income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "47,390",
+          "raw_unit": "USD million",
+          "normalized_value": 47390,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Operating income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "68,593",
+          "raw_unit": "USD million",
+          "normalized_value": 68593,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Operating income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "net_income",
+      "label_zh": "净利润",
+      "scope": "集团报表净利润。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "30,425",
+          "raw_unit": "USD million",
+          "normalized_value": 30425,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 38,
+            "printed_page": "38",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Net income (loss)",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=38",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "19,801",
+          "raw_unit": "USD million",
+          "normalized_value": 19801,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Net income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "39,244",
+          "raw_unit": "USD million",
+          "normalized_value": 39244,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Net income",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "59,248",
+          "raw_unit": "USD million",
+          "normalized_value": 59248,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Net income (loss)",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfs_mixed_da",
+      "label_zh": "现金流表折旧摊销混合项目",
+      "scope": "包含固定资产、资本化内容成本、经营租赁资产及其他摊销；不可把整行当成纯 PP&E 折旧。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "48,663",
+          "raw_unit": "USD million",
+          "normalized_value": 48663,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "34,843",
+          "raw_unit": "USD million",
+          "normalized_value": 34843,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "37,164",
+          "raw_unit": "USD million",
+          "normalized_value": 37164,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "52,795",
+          "raw_unit": "USD million",
+          "normalized_value": 52795,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppe_da",
+      "label_zh": "固定资产折旧摊销",
+      "scope": "包含融资租赁资产摊销；分部表合并行提供百万美元精度，Note 3 的 30.2/32.1 billion 是取整表述。Q3 10-Q 未找到同等完整分拆，不填估算值。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "30,225",
+          "raw_unit": "USD million",
+          "normalized_value": 30225,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 70,
+            "printed_page": "70",
+            "section": "Note 10, depreciation and amortization on property and equipment by segment",
+            "row_or_locator": "Consolidated",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=70",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "32,067",
+          "raw_unit": "USD million",
+          "normalized_value": 32067,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 69,
+            "printed_page": "69",
+            "section": "Note 10, depreciation and amortization on property and equipment by segment",
+            "row_or_locator": "Consolidated",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=69",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ],
+      "scope_sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "53",
+          "pdf_page_1based": 53,
+          "row_or_locator": "Note 3, PP&E D&A includes finance lease amortization",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=53"
+        }
+      ]
+    },
+    {
+      "id": "finance_lease_asset_amortization",
+      "label_zh": "融资租赁资产摊销",
+      "scope": "已计入固定资产折旧摊销，不能重复加回。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "5,899",
+          "raw_unit": "USD million",
+          "normalized_value": 5899,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease cost table",
+            "row_or_locator": "Finance lease cost: Amortization of lease assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "4,524",
+          "raw_unit": "USD million",
+          "normalized_value": 4524,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Lease cost table",
+            "row_or_locator": "Finance lease cost: Amortization of lease assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "2,929",
+          "raw_unit": "USD million",
+          "normalized_value": 2929,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Lease cost table",
+            "row_or_locator": "Finance lease cost: Amortization of lease assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "3,866",
+          "raw_unit": "USD million",
+          "normalized_value": 3866,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease cost table",
+            "row_or_locator": "Finance lease cost: Amortization of lease assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operating_lease_cost",
+      "label_zh": "经营租赁费用",
+      "scope": "利润表租赁费用；不能直接标记为经营租赁使用权资产摊销。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "10,550",
+          "raw_unit": "USD million",
+          "normalized_value": 10550,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease cost table",
+            "row_or_locator": "Operating lease cost",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "7,799",
+          "raw_unit": "USD million",
+          "normalized_value": 7799,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Lease cost table",
+            "row_or_locator": "Operating lease cost",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "8,807",
+          "raw_unit": "USD million",
+          "normalized_value": 8807,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Lease cost table",
+            "row_or_locator": "Operating lease cost",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "11,961",
+          "raw_unit": "USD million",
+          "normalized_value": 11961,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease cost table",
+            "row_or_locator": "Operating lease cost",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operating_cash_flow",
+      "label_zh": "经营现金流",
+      "scope": "GAAP 经营现金流，包含税金、营运项目与报表定义下的经营项目。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "84,946",
+          "raw_unit": "USD million",
+          "normalized_value": 84946,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Net cash provided by (used in) operating activities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "42,481",
+          "raw_unit": "USD million",
+          "normalized_value": 42481,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Net cash provided by (used in) operating activities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "70,241",
+          "raw_unit": "USD million",
+          "normalized_value": 70241,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Net cash provided by (used in) operating activities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "115,877",
+          "raw_unit": "USD million",
+          "normalized_value": 115877,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Net cash provided by (used in) operating activities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cash_ppe_purchases",
+      "label_zh": "现金购置固定资产",
+      "scope": "现金流表支出符号；未扣出售收入和供应商激励。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(52,729)",
+          "raw_unit": "USD million",
+          "normalized_value": -52729,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(38,141)",
+          "raw_unit": "USD million",
+          "normalized_value": -38141,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(55,165)",
+          "raw_unit": "USD million",
+          "normalized_value": -55165,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(82,999)",
+          "raw_unit": "USD million",
+          "normalized_value": -82999,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppe_sale_proceeds_incentives",
+      "label_zh": "固定资产出售收入及激励",
+      "scope": "该行同时含资产出售收入和激励，未披露各自完整拆分；供应商激励会减少资产成本。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "4,596",
+          "raw_unit": "USD million",
+          "normalized_value": 4596,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "3,361",
+          "raw_unit": "USD million",
+          "normalized_value": 3361,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "3,559",
+          "raw_unit": "USD million",
+          "normalized_value": 3559,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "5,341",
+          "raw_unit": "USD million",
+          "normalized_value": 5341,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ],
+      "scope_sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "46",
+          "pdf_page_1based": 46,
+          "row_or_locator": "Note 1, PP&E vendor incentives reduce cost",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=46"
+        }
+      ]
+    },
+    {
+      "id": "net_cash_ppe_purchases",
+      "label_zh": "净现金固定资产购置",
+      "scope": "年度值来自公司非 GAAP 自由现金流调节表；9M 值由两条现金流表记录相加，明确属于算术派生。公司 free cash flow 定义不自动等于无杠杆 FCFF。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(48,133)",
+          "raw_unit": "USD million",
+          "normalized_value": -48133,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 28,
+            "printed_page": "28",
+            "section": "MD&A, Free Cash Flow",
+            "row_or_locator": "Purchases of property and equipment, net of proceeds from sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=28",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(38,141) + 3,361",
+          "raw_unit": "USD million",
+          "normalized_value": -34780,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "derived arithmetic: -38141+3361",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment + Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(55,165) + 3,559",
+          "raw_unit": "USD million",
+          "normalized_value": -51606,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "derived arithmetic: -55165+3559",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Purchases of property and equipment + Proceeds from property and equipment sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(77,658)",
+          "raw_unit": "USD million",
+          "normalized_value": -77658,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 28,
+            "printed_page": "28",
+            "section": "MD&A, Free Cash Flow",
+            "row_or_locator": "Purchases of property and equipment, net of proceeds from sales and incentives",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=28",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppe_acquired_finance_leases",
+      "label_zh": "融资租赁新增固定资产",
+      "scope": "非现金固定资产新增，已扣重估和修改；与本金偿付不同。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "642",
+          "raw_unit": "USD million",
+          "normalized_value": 642,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 43,
+            "printed_page": "43",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment acquired under finance leases, net of remeasurements and modifications",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=43",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "431",
+          "raw_unit": "USD million",
+          "normalized_value": 431,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment acquired under finance leases, net of remeasurements and modifications",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "409",
+          "raw_unit": "USD million",
+          "normalized_value": 409,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment acquired under finance leases, net of remeasurements and modifications",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "854",
+          "raw_unit": "USD million",
+          "normalized_value": 854,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 42,
+            "printed_page": "42",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment acquired under finance leases, net of remeasurements and modifications",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=42",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppe_build_to_suit_recognized",
+      "label_zh": "建设期确认的定制租赁固定资产",
+      "scope": "建设期确认固定资产；该行不能无条件称为全部融资义务新增。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "357",
+          "raw_unit": "USD million",
+          "normalized_value": 357,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 43,
+            "printed_page": "43",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment recognized during the construction period of build-to-suit lease arrangements",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=43",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "308",
+          "raw_unit": "USD million",
+          "normalized_value": 308,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment recognized during the construction period of build-to-suit lease arrangements",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "89",
+          "raw_unit": "USD million",
+          "normalized_value": 89,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment recognized during the construction period of build-to-suit lease arrangements",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "97",
+          "raw_unit": "USD million",
+          "normalized_value": 97,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 42,
+            "printed_page": "42",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Property and equipment recognized during the construction period of build-to-suit lease arrangements",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=42",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "total_net_ppe_additions",
+      "label_zh": "固定资产净新增总额",
+      "scope": "分部表合并净新增；2024 披露明确包含已购置尚未付款等非现金活动。无法仅用现金购置、融资租赁和定制租赁三项完整重建这一数额。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "48,344",
+          "raw_unit": "USD million",
+          "normalized_value": 48344,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 70,
+            "printed_page": "70",
+            "section": "Note 10, total net additions to property and equipment",
+            "row_or_locator": "Consolidated",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=70",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "85,752",
+          "raw_unit": "USD million",
+          "normalized_value": 85752,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 68,
+            "printed_page": "68",
+            "section": "Note 10, total net additions to property and equipment",
+            "row_or_locator": "Consolidated",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=68",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cash_and_equivalents",
+      "label_zh": "现金及现金等价物",
+      "scope": "资产负债表现金；与现金流表含受限现金的期末合计不同。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "73,387",
+          "raw_unit": "USD million",
+          "normalized_value": 73387,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Cash and cash equivalents",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "75,091",
+          "raw_unit": "USD million",
+          "normalized_value": 75091,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Cash and cash equivalents",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "78,779",
+          "raw_unit": "USD million",
+          "normalized_value": 78779,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Cash and cash equivalents",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marketable_securities",
+      "label_zh": "有价证券",
+      "scope": "含市场化债务及权益证券；Rivian 权益已在此类，若全部加入权益价值不得另加同一投资。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "13,393",
+          "raw_unit": "USD million",
+          "normalized_value": 13393,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Marketable securities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "12,960",
+          "raw_unit": "USD million",
+          "normalized_value": 12960,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Marketable securities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "22,423",
+          "raw_unit": "USD million",
+          "normalized_value": 22423,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Marketable securities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ],
+      "scope_sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "45",
+          "pdf_page_1based": 45,
+          "row_or_locator": "Note 1, Rivian fair value option and Marketable securities classification",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=45"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "48",
+          "pdf_page_1based": 48,
+          "row_or_locator": "Note 1, Cash Equivalents and Marketable Securities",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48"
+        }
+      ]
+    },
+    {
+      "id": "inventories",
+      "label_zh": "存货",
+      "scope": "合并报表存货。是否纳入建模营运资金由任务政策规定。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "33,318",
+          "raw_unit": "USD million",
+          "normalized_value": 33318,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Inventories",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "36,103",
+          "raw_unit": "USD million",
+          "normalized_value": 36103,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Inventories",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "34,214",
+          "raw_unit": "USD million",
+          "normalized_value": 34214,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Inventories",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "accounts_receivable_net_and_other",
+      "label_zh": "应收款项净额及其他",
+      "scope": "混合项目：客户、供应商及其他应收款、预付费用和其他流动资产。FY2024 Note1 p46 给出组成；不可称为纯贸易应收款。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "52,253",
+          "raw_unit": "USD million",
+          "normalized_value": 52253,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "51,638",
+          "raw_unit": "USD million",
+          "normalized_value": 51638,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "55,451",
+          "raw_unit": "USD million",
+          "normalized_value": 55451,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ],
+      "scope_sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "46",
+          "pdf_page_1based": 46,
+          "row_or_locator": "Note 1, Accounts Receivable, Net and Other",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=46"
+        }
+      ]
+    },
+    {
+      "id": "accounts_payable",
+      "label_zh": "应付账款",
+      "scope": "报表应付账款；本事实包未获得可单独剔除的期末资本性应付款。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "84,981",
+          "raw_unit": "USD million",
+          "normalized_value": 84981,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts payable",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "84,570",
+          "raw_unit": "USD million",
+          "normalized_value": 84570,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts payable",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "94,363",
+          "raw_unit": "USD million",
+          "normalized_value": 94363,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accounts payable",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "accrued_expenses_and_other",
+      "label_zh": "应计费用及其他",
+      "scope": "混合项目含税、租赁、资产弃置、自保险、薪酬、流动债务、礼品卡、客户负债及内容等。不能整行称为纯经营负债；FY2024 Note1 p49。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "64,709",
+          "raw_unit": "USD million",
+          "normalized_value": 64709,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accrued expenses and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "60,602",
+          "raw_unit": "USD million",
+          "normalized_value": 60602,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accrued expenses and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "66,965",
+          "raw_unit": "USD million",
+          "normalized_value": 66965,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Accrued expenses and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ],
+      "scope_sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "printed_page": "49",
+          "pdf_page_1based": 49,
+          "row_or_locator": "Note 1, Accrued Expenses and Other",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=49"
+        }
+      ]
+    },
+    {
+      "id": "unearned_revenue_current",
+      "label_zh": "流动递延收入",
+      "scope": "仅流动部分；另有非流动递延收入，不能混用总额。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "15,227",
+          "raw_unit": "USD million",
+          "normalized_value": 15227,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Unearned revenue",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "16,305",
+          "raw_unit": "USD million",
+          "normalized_value": 16305,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Unearned revenue",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "18,103",
+          "raw_unit": "USD million",
+          "normalized_value": 18103,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Unearned revenue",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "current_portion_long_term_debt",
+      "label_zh": "长期债务流动部分",
+      "scope": "账面债务流动部分，在应计费用及其他中；与未来一年合同本金支付金额不同。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(8,494)",
+          "raw_unit": "USD million",
+          "normalized_value": 8494,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 58,
+            "printed_page": "58",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Less: current portion of long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=58",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "(5,248)",
+          "raw_unit": "USD million",
+          "normalized_value": 5248,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 16,
+            "printed_page": "16",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Less: current portion of long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=16",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(5,017)",
+          "raw_unit": "USD million",
+          "normalized_value": 5017,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 57,
+            "printed_page": "57",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Less: current portion of long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=57",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "long_term_debt_noncurrent",
+      "label_zh": "非流动长期债务",
+      "scope": "账面金额，含未摊销折价及发行成本影响；不再另加同一债务面值。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "58,314",
+          "raw_unit": "USD million",
+          "normalized_value": 58314,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 58,
+            "printed_page": "58",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=58",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "54,890",
+          "raw_unit": "USD million",
+          "normalized_value": 54890,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 16,
+            "printed_page": "16",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=16",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "52,623",
+          "raw_unit": "USD million",
+          "normalized_value": 52623,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 57,
+            "printed_page": "57",
+            "section": "Debt note, long-term debt reconciliation",
+            "row_or_locator": "Long-term debt",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=57",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "other_short_term_borrowings",
+      "label_zh": "其他短期借款",
+      "scope": "营运资金用途的其他短期信贷额度借款，列于应计费用及其他；同期商业票据、主要未提款循环额度另外为零。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "147",
+          "raw_unit": "USD million",
+          "normalized_value": 147,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 59,
+            "printed_page": "59",
+            "section": "Debt note, other short-term credit facilities",
+            "row_or_locator": "Other short-term credit facilities borrowings outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=59",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "88",
+          "raw_unit": "USD million",
+          "normalized_value": 88,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 17,
+            "printed_page": "17",
+            "section": "Debt note, other short-term credit facilities",
+            "row_or_locator": "Other short-term credit facilities borrowings outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=17",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "151",
+          "raw_unit": "USD million",
+          "normalized_value": 151,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 58,
+            "printed_page": "58",
+            "section": "Debt note, other short-term credit facilities",
+            "row_or_locator": "Other short-term credit facilities borrowings outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=58",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finance_lease_current",
+      "label_zh": "融资租赁流动负债",
+      "scope": "现值负债，已排除未来利息；资产折旧及偿债口径需与模型一致。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(2,032)",
+          "raw_unit": "USD million",
+          "normalized_value": 2032,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "(1,393)",
+          "raw_unit": "USD million",
+          "normalized_value": 1393,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(1,375)",
+          "raw_unit": "USD million",
+          "normalized_value": 1375,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finance_lease_noncurrent",
+      "label_zh": "融资租赁非流动负债",
+      "scope": "现值非流动部分，已排除未来利息。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "10,077",
+          "raw_unit": "USD million",
+          "normalized_value": 10077,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "9,426",
+          "raw_unit": "USD million",
+          "normalized_value": 9426,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "9,227",
+          "raw_unit": "USD million",
+          "normalized_value": 9227,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Finance Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operating_lease_current",
+      "label_zh": "经营租赁流动负债",
+      "scope": "现值经营租赁流动部分；单独保存，不预设其在 DCF 中的债务分类。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(8,419)",
+          "raw_unit": "USD million",
+          "normalized_value": 8419,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "(9,301)",
+          "raw_unit": "USD million",
+          "normalized_value": 9301,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "(10,546)",
+          "raw_unit": "USD million",
+          "normalized_value": 10546,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "positive obligation balance; parentheses in reconciliation denote subtraction",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Less: current portion of lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operating_lease_noncurrent",
+      "label_zh": "经营租赁非流动负债",
+      "scope": "现值非流动经营租赁负债；同一义务不能在现金利润与权益桥中重复扣减。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "67,220",
+          "raw_unit": "USD million",
+          "normalized_value": 67220,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 55,
+            "printed_page": "55",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=55",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "70,376",
+          "raw_unit": "USD million",
+          "normalized_value": 70376,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "69,050",
+          "raw_unit": "USD million",
+          "normalized_value": 69050,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Lease liabilities table",
+            "row_or_locator": "Total long-term lease liabilities — Operating Leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "financing_obligations_current",
+      "label_zh": "融资义务流动部分",
+      "scope": "不可撤销的履约网络及数据中心设施融资义务，流动部分列于应计费用及其他。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "271",
+          "raw_unit": "USD million",
+          "normalized_value": 271,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 60,
+            "printed_page": "60",
+            "section": "Commitments, footnote (1)",
+            "row_or_locator": "Commitments footnote (1): current financing obligations, excluding interest",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=60",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "313",
+          "raw_unit": "USD million",
+          "normalized_value": 313,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Commitments, footnote (1)",
+            "row_or_locator": "Commitments footnote (1): current financing obligations, excluding interest",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "312",
+          "raw_unit": "USD million",
+          "normalized_value": 312,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 58,
+            "printed_page": "58",
+            "section": "Commitments, footnote (1)",
+            "row_or_locator": "Commitments footnote (1): current financing obligations, excluding interest",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=58",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "financing_obligations_noncurrent",
+      "label_zh": "融资义务非流动部分",
+      "scope": "排除利息，列于其他长期负债。原文只披露十亿美元一位小数；规范化到百万美元不增加原始精度。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "6.6",
+          "raw_unit": "USD billion",
+          "normalized_value": 6600,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 60,
+            "printed_page": "60",
+            "section": "Note 7, Commitments",
+            "row_or_locator": "Commitments footnote (1): financing obligations in Other long-term liabilities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=60",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "7.5",
+          "raw_unit": "USD billion",
+          "normalized_value": 7500,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 13,
+            "printed_page": "13",
+            "section": "Note 4, Commitments",
+            "row_or_locator": "Commitments footnote (1): financing obligations in Other long-term liabilities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=13",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "7.1",
+          "raw_unit": "USD billion",
+          "normalized_value": 7100,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 58,
+            "printed_page": "58",
+            "section": "Note 7, Commitments",
+            "row_or_locator": "Commitments footnote (1): financing obligations in Other long-term liabilities",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=58",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "period_end_common_shares",
+      "label_zh": "资产负债表时点普通股股数",
+      "scope": "时点发行在外股数，单位百万股；不同于已发行股数、加权平均股数和封面后续日期股数。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "10,383",
+          "raw_unit": "million shares",
+          "normalized_value": 10383,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Common stock — shares outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "10,511",
+          "raw_unit": "million shares",
+          "normalized_value": 10511,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Common stock — shares outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "10,593",
+          "raw_unit": "million shares",
+          "normalized_value": 10593,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Common stock — shares outstanding",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cover_common_shares",
+      "label_zh": "封面时点普通股股数",
+      "scope": "原文股数精确到单股；转换成百万股保留六位小数。时点日期晚于相应报表期末。",
+      "observations": [
+        {
+          "period": {
+            "label": "2024-01-24",
+            "date": "2024-01-24",
+            "type": "instant"
+          },
+          "raw_value": "10,387,381,291",
+          "raw_unit": "shares",
+          "normalized_value": 10387.381291,
+          "normalized_unit": "million shares",
+          "precision": "individual shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 1,
+            "printed_page": "cover",
+            "section": "Cover",
+            "row_or_locator": "Number of shares of common stock outstanding as of January 24, 2024",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=1",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-10-18",
+            "date": "2024-10-18",
+            "type": "instant"
+          },
+          "raw_value": "10,515,011,008",
+          "raw_unit": "shares",
+          "normalized_value": 10515.011008,
+          "normalized_unit": "million shares",
+          "precision": "individual shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 1,
+            "printed_page": "cover",
+            "section": "Cover",
+            "row_or_locator": "shares of common stock outstanding as of October 18, 2024",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=1",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2025-01-29",
+            "date": "2025-01-29",
+            "type": "instant"
+          },
+          "raw_value": "10,597,729,352",
+          "raw_unit": "shares",
+          "normalized_value": 10597.729352,
+          "normalized_unit": "million shares",
+          "precision": "individual shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 1,
+            "printed_page": "cover",
+            "section": "Cover",
+            "row_or_locator": "Number of shares of common stock outstanding as of January 29, 2025",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=1",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diluted_weighted_average_shares",
+      "label_zh": "稀释加权平均股数",
+      "scope": "用于对应期间 EPS，不是期末普通股股数。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "10,492",
+          "raw_unit": "million shares",
+          "normalized_value": 10492,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 38,
+            "printed_page": "38",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Weighted-average shares used in computation of earnings per share — Diluted",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=38",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "10,452",
+          "raw_unit": "million shares",
+          "normalized_value": 10452,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Weighted-average shares used in computation of earnings per share — Diluted",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "10,705",
+          "raw_unit": "million shares",
+          "normalized_value": 10705,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Weighted-average shares used in computation of earnings per share — Diluted",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "10,721",
+          "raw_unit": "million shares",
+          "normalized_value": 10721,
+          "normalized_unit": "million shares",
+          "precision": "nearest million shares as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Weighted-average shares used in computation of earnings per share — Diluted",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cash_income_taxes",
+      "label_zh": "现金支付所得税",
+      "scope": "集团现金所得税净额；不表示设备寿命变更本身带来的增量现金税。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "11,179",
+          "raw_unit": "USD million",
+          "normalized_value": 11179,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 43,
+            "printed_page": "43",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Cash paid for income taxes, net of refunds",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=43",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "6,982",
+          "raw_unit": "USD million",
+          "normalized_value": 6982,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Cash paid for income taxes, net of refunds",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "8,162",
+          "raw_unit": "USD million",
+          "normalized_value": 8162,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 8,
+            "printed_page": "8",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Cash paid for income taxes, net of refunds",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=8",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "12,308",
+          "raw_unit": "USD million",
+          "normalized_value": 12308,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 42,
+            "printed_page": "42",
+            "section": "Note 1, Supplemental Cash Flow Information",
+            "row_or_locator": "Cash paid for income taxes, net of refunds",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=42",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "income_tax_provision",
+      "label_zh": "账面所得税费用",
+      "scope": "损益表费用保留负号，包含当期与递延所得税影响；不可直接用于变更事件现金税。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(7,120)",
+          "raw_unit": "USD million",
+          "normalized_value": -7120,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 38,
+            "printed_page": "38",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Benefit (provision) for income taxes",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=38",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(4,058)",
+          "raw_unit": "USD million",
+          "normalized_value": -4058,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Provision for income taxes",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(6,940)",
+          "raw_unit": "USD million",
+          "normalized_value": -6940,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 4,
+            "printed_page": "4",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Provision for income taxes",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=4",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(9,265)",
+          "raw_unit": "USD million",
+          "normalized_value": -9265,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Operations",
+            "row_or_locator": "Benefit (provision) for income taxes",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ppe_net",
+      "label_zh": "固定资产净额",
+      "scope": "含融资租赁及适用定制租赁固定资产，经过累计折旧摊销。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "204,177",
+          "raw_unit": "USD million",
+          "normalized_value": 204177,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 40,
+            "printed_page": "40",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Property and equipment, net",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=40",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "237,917",
+          "raw_unit": "USD million",
+          "normalized_value": 237917,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 6,
+            "printed_page": "6",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Property and equipment, net",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=6",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "252,665",
+          "raw_unit": "USD million",
+          "normalized_value": 252665,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 39,
+            "printed_page": "39",
+            "section": "Consolidated Balance Sheets",
+            "row_or_locator": "Property and equipment, net",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=39",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restricted_cash_current",
+      "label_zh": "流动项目内受限现金",
+      "scope": "已包含在相应资产负债表流动混合项目中，不包含在现金及现金等价物内。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "497",
+          "raw_unit": "USD million",
+          "normalized_value": 497,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "333",
+          "raw_unit": "USD million",
+          "normalized_value": 333,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "247",
+          "raw_unit": "USD million",
+          "normalized_value": 247,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 53,
+            "printed_page": "53",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in accounts receivable, net and other",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=53",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restricted_cash_noncurrent",
+      "label_zh": "非流动项目内受限现金",
+      "scope": "已包含在其他资产，使用限制未由本事实包重新估值。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "6",
+          "raw_unit": "USD million",
+          "normalized_value": 6,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 54,
+            "printed_page": "54",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in other assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=54",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-09-30",
+            "date": "2024-09-30",
+            "type": "instant"
+          },
+          "raw_value": "3,253",
+          "raw_unit": "USD million",
+          "normalized_value": 3253,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 12,
+            "printed_page": "12",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in other assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=12",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "3,286",
+          "raw_unit": "USD million",
+          "normalized_value": 3286,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 53,
+            "printed_page": "53",
+            "section": "Consolidated Statements of Cash Flows Reconciliation",
+            "row_or_locator": "Restricted cash included in other assets",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=53",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stock_based_compensation",
+      "label_zh": "股份支付费用",
+      "scope": "经营现金流调节中的股份支付，现金利润率和稀释处理需有一致的任务约定。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "24,023",
+          "raw_unit": "USD million",
+          "normalized_value": 24023,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Stock-based compensation",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "17,704",
+          "raw_unit": "USD million",
+          "normalized_value": 17704,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Stock-based compensation",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "17,016",
+          "raw_unit": "USD million",
+          "normalized_value": 17016,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Stock-based compensation",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "22,011",
+          "raw_unit": "USD million",
+          "normalized_value": 22011,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Stock-based compensation",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finance_lease_principal_repaid",
+      "label_zh": "融资租赁本金偿付",
+      "scope": "现金流表融资活动；与非现金新增资产不同。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(4,384)",
+          "raw_unit": "USD million",
+          "normalized_value": -4384,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of finance leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(3,605)",
+          "raw_unit": "USD million",
+          "normalized_value": -3605,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of finance leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(1,710)",
+          "raw_unit": "USD million",
+          "normalized_value": -1710,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of finance leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(2,043)",
+          "raw_unit": "USD million",
+          "normalized_value": -2043,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of finance leases",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "financing_obligations_principal_repaid",
+      "label_zh": "融资义务本金偿付",
+      "scope": "现金流表融资活动。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(271)",
+          "raw_unit": "USD million",
+          "normalized_value": -271,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K23",
+            "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+            "pdf_page_1based": 37,
+            "printed_page": "37",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of financing obligations",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=37",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+            "local_pdf": "sources/amazon_fy2023_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2023",
+            "start": "2023-01-01",
+            "end": "2023-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(198)",
+          "raw_unit": "USD million",
+          "normalized_value": -198,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of financing obligations",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "9M2024",
+            "start": "2024-01-01",
+            "end": "2024-09-30",
+            "type": "duration"
+          },
+          "raw_value": "(247)",
+          "raw_unit": "USD million",
+          "normalized_value": -247,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "Q24",
+            "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+            "pdf_page_1based": 3,
+            "printed_page": "3",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of financing obligations",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=3",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+            "local_pdf": "sources/amazon_2024q3_10q.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "(669)",
+          "raw_unit": "USD million",
+          "normalized_value": -669,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD million as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 36,
+            "printed_page": "36",
+            "section": "Consolidated Statements of Cash Flows",
+            "row_or_locator": "Principal repayments of financing obligations",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "capitalized_content_balance",
+      "label_zh": "资本化视频及音乐成本",
+      "scope": "净账面资本化成本；不能把当期全部内容费用等同于内容摊销。",
+      "observations": [
+        {
+          "period": {
+            "label": "2023-12-31",
+            "date": "2023-12-31",
+            "type": "instant"
+          },
+          "raw_value": "17.4",
+          "raw_unit": "USD billion",
+          "normalized_value": 17400,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 48,
+            "printed_page": "48",
+            "section": "Note 1, Digital Video and Music Content",
+            "row_or_locator": "total capitalized costs of video and music",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "19.6",
+          "raw_unit": "USD billion",
+          "normalized_value": 19600,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 48,
+            "printed_page": "48",
+            "section": "Note 1, Digital Video and Music Content",
+            "row_or_locator": "total capitalized costs of video and music",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "video_music_expense",
+      "label_zh": "视频及音乐费用",
+      "scope": "包括许可、制作、订阅、销售或租赁内容等费用；不是独立纯摊销披露。",
+      "observations": [
+        {
+          "period": {
+            "label": "FY2023",
+            "start": "2023-01-01",
+            "end": "2023-12-31",
+            "type": "duration"
+          },
+          "raw_value": "18.9",
+          "raw_unit": "USD billion",
+          "normalized_value": 18900,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 48,
+            "printed_page": "48",
+            "section": "Note 1, Digital Video and Music Content",
+            "row_or_locator": "Total video and music expense",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        },
+        {
+          "period": {
+            "label": "FY2024",
+            "start": "2024-01-01",
+            "end": "2024-12-31",
+            "type": "duration"
+          },
+          "raw_value": "20.4",
+          "raw_unit": "USD billion",
+          "normalized_value": 20400,
+          "normalized_unit": "USD million",
+          "precision": "nearest USD 0.1 billion as reported",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 48,
+            "printed_page": "48",
+            "section": "Note 1, Digital Video and Music Content",
+            "row_or_locator": "Total video and music expense",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "software_capitalization",
+      "label_zh": "软件开发成本资本化披露",
+      "scope": "资本化不重大不等于零；本事实包不自行填入零金额。",
+      "observations": [
+        {
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 46,
+            "printed_page": "46",
+            "section": "Note 1",
+            "row_or_locator": "Software Development Costs",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=46",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          },
+          "period": "years presented in FY2024 10-K",
+          "raw_value": "not significant",
+          "normalized_value": null,
+          "fact_type": "qualitative reported",
+          "finding_zh": "用于出售、出租、对外营销、内部使用软件及网站的软件开发成本资本化金额不重大；其余设计或维护等费用发生时列支。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic_investment",
+      "label_zh": "Anthropic 投资披露",
+      "scope": "可转换票据位于其他资产，不是资产负债表市场化证券。公平价值与投资成本不同。此项不作为任何默认权益桥假设。",
+      "observations": [
+        {
+          "period": {
+            "label": "2024-12-31",
+            "date": "2024-12-31",
+            "type": "instant"
+          },
+          "raw_value": "approximately 13.8",
+          "raw_unit": "USD billion",
+          "normalized_value": 13800,
+          "normalized_unit": "USD million",
+          "precision": "approximately USD 0.1 billion",
+          "fact_type": "reported",
+          "sign_convention": "reported sign",
+          "source": {
+            "document_id": "K24",
+            "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+            "pdf_page_1based": 48,
+            "printed_page": "48",
+            "section": "Note 1, Non-Marketable Investments",
+            "row_or_locator": "Anthropic convertible notes estimated fair value",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+            "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+            "local_pdf": "sources/amazon_fy2024_10k.pdf"
+          }
+        }
+      ]
+    }
+  ],
+  "equipment_events": [
+    {
+      "id": "server_life_2024_old_forecast",
+      "label_zh": "旧资料中服务器寿命延长预期",
+      "description_zh": "2023 年第四季度完成研究，服务器寿命自 2024 年 1 月由 5 年延至 6 年。",
+      "measurements": [
+        {
+          "kind": "management forecast",
+          "target_period": "FY2024",
+          "metric": "operating income effect",
+          "raw_value": "3.1",
+          "raw_unit": "USD billion",
+          "normalized_value": 3100,
+          "normalized_unit": "USD million",
+          "direction": "increase",
+          "precision": "USD 0.1 billion as disclosed"
+        }
+      ],
+      "sources": [
+        {
+          "document_id": "K23",
+          "document_title": "Amazon.com, Inc. FY2023 Form 10-K",
+          "pdf_page_1based": 42,
+          "printed_page": "42",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates, server useful life study",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/c7c14359-36fa-40c3-b3ca-5bf7f3fa0b96.pdf#page=42",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "local_pdf": "sources/amazon_fy2023_10k.pdf"
+        }
+      ],
+      "asset_scope": "仅基于 2023-12-31 已包含在 PP&E 的服务器。",
+      "financial_boundary": "这是前瞻估计；不能与包含 2024 新购资产的全年实际效果直接等同。"
+    },
+    {
+      "id": "server_life_2024_observed_effect",
+      "label_zh": "旧资料及新资料中的 2024 寿命变更影响",
+      "description_zh": "Q3 报告给出 9M2024 的当期影响，FY2024 报告给出全年影响；原先的 5→6 年变更已生效。",
+      "measurements": [
+        {
+          "kind": "reported effect of accounting estimate",
+          "target_period": "9M2024",
+          "metric": "D&A reduction",
+          "raw_value": "2.4",
+          "raw_unit": "USD billion",
+          "normalized_value": 2400,
+          "normalized_unit": "USD million"
+        },
+        {
+          "kind": "reported effect of accounting estimate",
+          "target_period": "9M2024",
+          "metric": "net income increase",
+          "raw_value": "1.9",
+          "raw_unit": "USD billion",
+          "normalized_value": 1900,
+          "normalized_unit": "USD million"
+        },
+        {
+          "kind": "reported effect of accounting estimate",
+          "target_period": "FY2024",
+          "metric": "D&A reduction",
+          "raw_value": "3.2",
+          "raw_unit": "USD billion",
+          "normalized_value": 3200,
+          "normalized_unit": "USD million"
+        },
+        {
+          "kind": "reported effect of accounting estimate",
+          "target_period": "FY2024",
+          "metric": "net income increase",
+          "raw_value": "2.5",
+          "raw_unit": "USD billion",
+          "normalized_value": 2500,
+          "normalized_unit": "USD million"
+        }
+      ],
+      "sources": [
+        {
+          "document_id": "Q24",
+          "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+          "pdf_page_1based": 7,
+          "printed_page": "7",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates, nine months ended September 30",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=7",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+          "local_pdf": "sources/amazon_2024q3_10q.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "previously increased useful life; continued on page 42",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 42,
+          "printed_page": "42",
+          "section": "Note 1",
+          "row_or_locator": "reduction in depreciation and amortization expense",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=42",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        },
+        {
+          "document_id": "Q24",
+          "document_title": "Amazon.com, Inc. Q3 2024 Form 10-Q",
+          "pdf_page_1based": 26,
+          "printed_page": "26",
+          "section": "MD&A",
+          "row_or_locator": "AWS operating income discussion",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/76ba648c-eba4-4ec1-b571-4f5993feed2e.pdf#page=26",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000161/amzn-20240930.htm",
+          "local_pdf": "sources/amazon_2024q3_10q.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 27,
+          "printed_page": "27",
+          "section": "MD&A",
+          "row_or_locator": "AWS operating income discussion",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=27",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "asset_scope": "2023 年末存量加相应 2024 期间新增服务器；主要影响 AWS。",
+      "financial_boundary": "净利润效应与 D&A 差额是账面税相关差异，不等于现金税影响；MD&A 重复披露意味着移除单一附注未必删除全部信息。"
+    },
+    {
+      "id": "server_network_life_2025",
+      "label_zh": "部分服务器及网络设备寿命缩短",
+      "description_zh": "2024 年第四季度完成研究，特定子集从 6 年改为 5 年，自 2025-01-01 生效。",
+      "measurements": [
+        {
+          "kind": "management forecast",
+          "target_period": "FY2025",
+          "metric": "operating income effect",
+          "raw_value": "approximately 0.7",
+          "raw_unit": "USD billion",
+          "normalized_value": -700,
+          "normalized_unit": "USD million",
+          "direction": "decrease",
+          "precision": "approximately USD 0.1 billion"
+        }
+      ],
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates, subset of servers and networking equipment",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "asset_scope": "只针对 2024-12-31 已在 PP&E、寿命将由 6 年改为 5 年的资产；公司另预期在 2025 购入更多该类资产。主要影响 AWS。",
+      "financial_boundary": "未来会计估计影响，未提供新增资产的全年影响、逐年后续折旧路径、事件现金税或唯一 FCFF。不能回写为 2024 的同项费用。"
+    },
+    {
+      "id": "early_retirement_2024_2025",
+      "label_zh": "提前退役及加速折旧",
+      "description_zh": "2024 年主要在第四季度决定提前退役部分服务器及网络设备；加速折旧延续至 2025 年。",
+      "measurements": [
+        {
+          "kind": "recorded expense",
+          "target_period": "Q4 2024",
+          "metric": "accelerated depreciation and related charges",
+          "raw_value": "approximately 920",
+          "raw_unit": "USD million",
+          "normalized_value": 920,
+          "normalized_unit": "USD million",
+          "precision": "approximately USD million",
+          "pure_depreciation_amount": null
+        },
+        {
+          "kind": "management forecast",
+          "target_period": "FY2025",
+          "metric": "operating income effect from continuing accelerated depreciation",
+          "raw_value": "approximately 0.6",
+          "raw_unit": "USD billion",
+          "normalized_value": -600,
+          "normalized_unit": "USD million",
+          "direction": "decrease",
+          "precision": "approximately USD 0.1 billion"
+        }
+      ],
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates, retire early certain servers and networking equipment",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "asset_scope": "提前退役的部分服务器及网络设备；披露未逐台列示，也未说明与寿命缩短子集的全部交集。主要影响 AWS。",
+      "financial_boundary": "920 包括 related charges，纯折旧部分无法从该披露单独确定。2024 已入账费用与 2025 预期新增费用属于不同期间。"
+    },
+    {
+      "id": "heavy_equipment_life_2025",
+      "label_zh": "部分重型设备寿命延长",
+      "description_zh": "2024 年第四季度研究后，部分重型设备从 10 年延至 13 年，自 2025-01-01 生效。",
+      "measurements": [
+        {
+          "kind": "management forecast",
+          "target_period": "FY2025",
+          "metric": "operating income effect",
+          "raw_value": "approximately 0.9",
+          "raw_unit": "USD billion",
+          "normalized_value": 900,
+          "normalized_unit": "USD million",
+          "direction": "increase",
+          "precision": "approximately USD 0.1 billion"
+        }
+      ],
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates, heavy equipment",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "asset_scope": "基于 2024-12-31 PP&E 中的重型设备；主要记录于 Fulfillment，影响 North America 和 International。",
+      "financial_boundary": "未提供逐年折旧、事件现金税、现金资本开支或经营现金流增量。属于未来会计估计，不自动给出唯一估值。"
+    }
+  ],
+  "disclosure_gaps": [
+    {
+      "id": "ppe_capital_payables",
+      "status": "not separately established",
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 68,
+          "printed_page": "68",
+          "section": "Note 10",
+          "row_or_locator": "total net additions include property and equipment acquired but not yet paid",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=68",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "finding_zh": "附注说明净新增包含已购置尚未付款等非现金活动，但未从已核查项目取得可直接用于权益桥的完整期末资本性应付款余额。不能用差额倒推出唯一余额。"
+    },
+    {
+      "id": "operating_lease_rou_amortization",
+      "status": "not separately established",
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 36,
+          "printed_page": "36",
+          "section": "Statements of Cash Flows",
+          "row_or_locator": "mixed D&A cash-flow line",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 54,
+          "printed_page": "54",
+          "section": "Note 4",
+          "row_or_locator": "Operating lease cost",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=54",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "finding_zh": "经营租赁费用有单独披露；经营租赁资产摊销与现金流表其他组成的完整独立分拆未建立，不能用租赁费用替代。"
+    },
+    {
+      "id": "event_cash_tax_and_fcff",
+      "status": "not disclosed by selected event text",
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "Use of Estimates",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 42,
+          "printed_page": "42",
+          "section": "Note 1",
+          "row_or_locator": "2024 D&A and net income effects",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=42",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "finding_zh": "事件说明给出营业利润、部分历史净利润影响；未单列事件现金所得税或经营现金流影响。FCFF 是否变化仍需现金税及预测政策条件。"
+    },
+    {
+      "id": "new_equipment_future_paths",
+      "status": "not uniquely determined",
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 41,
+          "printed_page": "41",
+          "section": "Note 1",
+          "row_or_locator": "expect to continue to acquire more in 2025",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=41",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "finding_zh": "未来新增设备数量、购入时点、后续折旧计划及现金支出均不能由存量资产的一年影响唯一推出。"
+    },
+    {
+      "id": "content_da_and_capex_scope",
+      "status": "partial disclosure",
+      "sources": [
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 48,
+          "printed_page": "48",
+          "section": "Note 1",
+          "row_or_locator": "Digital Video and Music Content",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=48",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        },
+        {
+          "document_id": "K24",
+          "document_title": "Amazon.com, Inc. FY2024 Form 10-K",
+          "pdf_page_1based": 36,
+          "printed_page": "36",
+          "section": "Statements of Cash Flows",
+          "row_or_locator": "mixed D&A cash-flow line",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001018724/e42c2068-bad5-4ab6-ae57-36ff8b2aeffd.pdf#page=36",
+          "canonical_filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "local_pdf": "sources/amazon_fy2024_10k.pdf"
+        }
+      ],
+      "finding_zh": "已保存资本化内容净额及总内容费用；总内容费用不等于单独内容摊销，现金购买 PP&E 也不包含所有内容投资。"
+    },
+    {
+      "id": "q3_ppe_da_total",
+      "status": "not found in selected filing",
+      "sources": [
+        {
+          "document_id": "Q24",
+          "local_pdf": "sources/amazon_2024q3_10q.pdf",
+          "printed_page": "3, 7, 12, 19–21, 26, 28",
+          "pdf_page_1based": [
+            3,
+            7,
+            12,
+            19,
+            20,
+            21,
+            26,
+            28
+          ],
+          "section": "cash-flow statement, use of estimates, leases, segment information, MD&A"
+        }
+      ],
+      "finding_zh": "已核查 Q3 10-Q 主文件所有 depreciation/amortization 出现位置及分部附注，未取得 9M2024 独立 PP&E D&A 总额。37,164 是混合现金流项目，2,929 仅融资租赁资产摊销，2.4 billion 是变更的减少额，均不能充当该未知总额。"
+    }
+  ],
+  "duplicate_source_review": {
+    "within_selected_docs": "2024 的服务器 5→6 年变更在 Q3 Note1 和 MD&A、FY2024 Note1 和 MD&A 重复说明；MD&A 重复的是影响方向和原因，不是所有具体数值。三项新设备变化及 700/600/900 数值集中于 FY2024 Note1 p41，未在两份旧 filing 找到。",
+    "html_pdf": "同一 filing 的 HTML/PDF 是同一披露的替代载体，不计独立证据。",
+    "release_boundary": "2025-02-06 业绩公告日期及全文此前已核查，未核实其披露新的设备寿命变更。既有数值报表可能重复；不得据移除单一来源宣称信息已不存在。",
+    "earliest_public_time": "本次可确定的正式 filing 为 SEC accepted 2025-02-06 18:40:29、filing date 2025-02-07。未证明这是任何渠道的最早公开时点。"
+  },
+  "no_future_actuals": "没有引入 FY2025 Q1 或 FY2025 10-K。FY2024 原件本身含截至提交前的后续事项及未来预期，保留其真实披露属性。",
+  "rights": "仅事实摘录和来源定位；原文件完整保存在 sources 供本地研究。未经权利核查不将文件公开再分发。"
+}

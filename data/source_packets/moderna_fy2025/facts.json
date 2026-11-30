@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "family": "moderna_fy2025",
+  "prepared_from": {
+    "path": "data/provenance/moderna_task_fact_candidates.json",
+    "sha256": "f9867c5667e2d3f45cac393c645b1a0c71e27edfe1ce00d4993df33a08b736df"
+  },
+  "review_records": [
+    {
+      "path": "data/provenance/moderna_task_fact_review.json",
+      "sha256": "7a8a1a94f208ff78bbb157ed1f61737ee983e096ec95b0005056df8185da6139"
+    }
+  ],
+  "facts": [
+    {
+      "label_zh": "营业收入",
+      "value": "1944",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "1944000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 104,
+        "printed_page": "104",
+        "row_or_paragraph_search_label": "Total revenue",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "合并收入；未来增长率属于客户条件。",
+      "fact_id": "mrna.fy2025.revenue",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "经营亏损",
+      "value": "-3074",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "-3074000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 104,
+        "printed_page": "104",
+        "row_or_paragraph_search_label": "Loss from operations",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "经营损益与应税亏损分开；年末税损本金已含历史形成结果。",
+      "fact_id": "mrna.fy2025.operating_loss",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "现金流量表折旧摊销",
+      "value": "215",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "215000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 108,
+        "printed_page": "108",
+        "row_or_paragraph_search_label": "Depreciation and amortization",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "合并现金流量表调整项；是否适用于未来现金盈利校准须由政策明确。",
+      "fact_id": "mrna.fy2025.depreciation_amortization",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "股票报酬",
+      "value": "483",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "483000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 108,
+        "printed_page": "108",
+        "row_or_paragraph_search_label": "Stock-based compensation",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "不自动等于可以加回的永久现金利益；未来报酬及存量权益请求权分别规定。",
+      "fact_id": "mrna.fy2025.stock_compensation",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "固定资产现金购置",
+      "value": "-192",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "-192000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 108,
+        "printed_page": "108",
+        "row_or_paragraph_search_label": "Purchases of property, plant and equipment",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "保留支出负号；完整经济投资还涉及资本应付款和非现金取得。",
+      "fact_id": "mrna.fy2025.cash_capex",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "实际所得税净支付",
+      "value": "26",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "26000000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 108,
+        "printed_page": "108",
+        "row_or_paragraph_search_label": "Cash paid (received) for income taxes",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "历史现金支付，与当期税费及可抵扣亏损本金分开。",
+      "fact_id": "mrna.fy2025.cash_income_taxes",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "现金及等价物",
+      "value": "2595",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "2595000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Cash and cash equivalents",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "不含另列受限现金；经营必需与可分配金额由客户条件规定。",
+      "fact_id": "mrna.fy2025.cash_equivalents",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "流动投资",
+      "value": "3204",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "3204000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Investments",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "资产负债表流动项目；不会自动全部视为股东可分配资产。",
+      "fact_id": "mrna.fy2025.current_investments",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "非流动投资",
+      "value": "2336",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "2336000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Investments, non-current",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "资产负债表非流动项目；采用账面额或市场额须公开规定。",
+      "fact_id": "mrna.fy2025.noncurrent_investments",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "应收账款净额",
+      "value": "184",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "184000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Accounts receivable, net",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "营运资本范围需在任务中给定。",
+      "fact_id": "mrna.fy2025.accounts_receivable",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "流动存货",
+      "value": "153",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "153000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Inventory",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "仅流动存货，附注另有非流动存货，不能称全部存货。",
+      "fact_id": "mrna.fy2025.current_inventory",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "应付账款",
+      "value": "317",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "317000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "Accounts payable",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "全部应付账款，不能自动全部归为经营或资本货款。",
+      "fact_id": "mrna.fy2025.accounts_payable",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "已提用定期贷款本金",
+      "value": "600",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "600000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 132,
+        "printed_page": "132",
+        "row_or_paragraph_search_label": "outstanding principal balance of $600 million",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "未提用900百万美元不属于既有借款本金；估值市场额由任务条件规定。",
+      "fact_id": "mrna.fy2025.loan_principal",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "定期贷款账面净额",
+      "value": "590",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "590000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. and consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 132,
+        "printed_page": "132",
+        "row_or_paragraph_search_label": "carrying amount of $590 million",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "扣除未摊销发行折价及费用，与600百万本金分别保存。",
+      "fact_id": "mrna.fy2025.loan_carrying_amount",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "年末已发行在外普通股",
+      "value": "394",
+      "unit": "shares",
+      "scale": "1000000",
+      "normalized_value": "394000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna, Inc. parent common equity; issuer share count",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 103,
+        "printed_page": "103",
+        "row_or_paragraph_search_label": "394 and 386 shares issued and outstanding",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "原表单位百万股；按此披露精度使用，不以全年加权平均389百万股代替。",
+      "fact_id": "mrna.fy2025.common_shares",
+      "sign_convention": "reported_sign"
+    },
+    {
+      "label_zh": "联邦无到期税损本金",
+      "value": "4.1",
+      "unit": "USD",
+      "scale": "1000000000",
+      "normalized_value": "4100000000.0",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Moderna reported US federal tax-loss pool",
+      "tax_jurisdiction": "US federal",
+      "source": {
+        "document_id": "mrna_fy2025_10k_pdf",
+        "sha256": "e7247d8fc8eaf02f03cedcd2c98de01bba1a7758802d8de9f4d2c00f9db9c437",
+        "pdf_page_one_based": 140,
+        "printed_page": "140",
+        "row_or_paragraph_search_label": "$4.1 billion",
+        "column": "2025"
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "100000000.0",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "原件联邦全部余额均不失效；不得合并州税或境外余额，不同于递延税资产。",
+      "fact_id": "mrna.fy2025.federal_nol_indefinite",
+      "sign_convention": "reported_sign"
+    }
+  ]
+}

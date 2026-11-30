@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "family": "roblox_fy2025",
+  "facts": [
+    {
+      "id": "rblx.fy2025.revenue",
+      "label_zh": "营业收入",
+      "value": "4890551",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "4890551000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 91,
+        "printed_page": "F-6",
+        "table_or_paragraph": "营业收入",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Revenue",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "合并口径；不是Robux现金收款或bookings。"
+    },
+    {
+      "id": "rblx.fy2025.operating_loss",
+      "label_zh": "经营亏损",
+      "value": "-1232342",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "-1232342000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 91,
+        "printed_page": "F-6",
+        "table_or_paragraph": "经营亏损",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Loss from operations",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "经营损益；不得直接等同所得税税基。"
+    },
+    {
+      "id": "rblx.fy2025.operating_cash_flow",
+      "label_zh": "经营活动现金净流入",
+      "value": "1796358",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1796358000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "经营活动现金净流入",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Net cash provided by operating activities",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "包含营运资产负债变化；不能直接作为企业自由现金流或持续经营现金利润。"
+    },
+    {
+      "id": "rblx.fy2025.depreciation_amortization",
+      "label_zh": "现金流量表折旧及摊销调整",
+      "value": "225820",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "225820000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "现金流量表折旧及摊销调整",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Depreciation and amortization",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "全部现金流调整范围；不自动认定全部金额均可在指定现金政策加回。"
+    },
+    {
+      "id": "rblx.fy2025.stock_compensation",
+      "label_zh": "股份支付费用现金流调整",
+      "value": "1129004",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1129004000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "股份支付费用现金流调整",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Stock-based compensation expense",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "未来报酬成本与存量奖励价值须分别给定，不能无条件当作免费资金。"
+    },
+    {
+      "id": "rblx.fy2025.ppe_cash_acquisition",
+      "label_zh": "固定资产购置现金流",
+      "value": "-440978",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "-440978000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "固定资产购置现金流",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Acquisition of property and equipment",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "保留原表支出负号；不是完整经济投资或营运资本。"
+    },
+    {
+      "id": "rblx.fy2025.intangible_cash_purchases",
+      "label_zh": "无形资产购买现金流",
+      "value": "-2500",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "-2500000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "无形资产购买现金流",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Purchases of intangible assets",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "与固定资产购置分列；未来政策须声明包含哪些投入。"
+    },
+    {
+      "id": "rblx.fy2025.ppe_non_cash_additions_disclosure",
+      "label_zh": "应付及其他负债中固定资产增加的非现金披露",
+      "value": "16460",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "16460000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "应付及其他负债中固定资产增加的非现金披露",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Property and equipment additions in accounts payable, accrued expenses and other current liabilities, and other long-term liabilities",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "按补充披露原标签记录；不单独推断经济投资净增或融资请求权。"
+    },
+    {
+      "id": "rblx.fy2025.equipment_construction_prepayments",
+      "label_zh": "设备及在建工程预付款",
+      "value": "168914",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "168914000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 110,
+        "printed_page": "F-25",
+        "table_or_paragraph": "设备及在建工程预付款",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Prepayments for equipment and construction",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "列入固定资产净额附注；禁止忽略预付与已投入使用资产的区别。"
+    },
+    {
+      "id": "rblx.fy2025.deferred_revenue_cash_flow_change",
+      "label_zh": "递延收入现金流调整",
+      "value": "1935318",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1935318000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 94,
+        "printed_page": "F-9",
+        "table_or_paragraph": "递延收入现金流调整",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Deferred revenue",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "解释收入、亏损与现金差异；不得作为永续固定流入直接外推。"
+    },
+    {
+      "id": "rblx.fy2025.cash_equivalents",
+      "label_zh": "现金及现金等价物",
+      "value": "1205319",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1205319000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "现金及现金等价物",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Cash and cash equivalents",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "尚未指定全部可作为非经营现金加入股权桥。"
+    },
+    {
+      "id": "rblx.fy2025.short_term_investments",
+      "label_zh": "短期投资",
+      "value": "1849823",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1849823000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "短期投资",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Short-term investments",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          106,
+          107
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "包含3887千美元员工递延报酬计划信托持有的共同基金。可分配非经营资产须按明确客户政策确定。"
+    },
+    {
+      "id": "rblx.fy2025.long_term_investments",
+      "label_zh": "长期投资",
+      "value": "2492593",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "2492593000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "长期投资",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Long-term investments",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "与现金及短期投资分别记录；是否纳入非经营资产须明示。"
+    },
+    {
+      "id": "rblx.fy2025.long_term_debt_net",
+      "label_zh": "长期债务账面净额",
+      "value": "993098",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "993098000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "长期债务账面净额",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Long-term debt, net",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "2025不含另列流动负债的合资公司外部票据；不是全部债务本金或市值。"
+    },
+    {
+      "id": "rblx.fy2025.notes_2030_principal",
+      "label_zh": "2030年票据本金",
+      "value": "1000000",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "1000000000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation as 2030 Notes issuer; included in consolidated financial statements",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 112,
+        "printed_page": "F-27",
+        "table_or_paragraph": "2030年票据本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Principal",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "与未摊销发行费用后的993098千美元分别记录。"
+    },
+    {
+      "id": "rblx.fy2025.short_term_debt",
+      "label_zh": "流动债务本金",
+      "value": "14700",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "14700000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox China Holding Corp. external obligation to Songhua; included in Roblox consolidated financial statements",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 110,
+        "printed_page": "F-25",
+        "table_or_paragraph": "流动债务本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Short-term debt",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          121
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "Songhua提供的中国合资公司外部票据；在应计费用及其他流动负债中，母公司内部15300千美元已合并抵销。"
+    },
+    {
+      "id": "rblx.fy2025.notes_2030_accrued_interest",
+      "label_zh": "2030年票据应付利息",
+      "value": "6458",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "6458000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation as 2030 Notes issuer; included in consolidated financial statements",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 110,
+        "printed_page": "F-25",
+        "table_or_paragraph": "2030年票据应付利息",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Accrued interest related to the 2030 Notes",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "与票据本金分列；估值日是否单独扣除须与利息现金政策相符。"
+    },
+    {
+      "id": "rblx.fy2025.lease_liabilities_current",
+      "label_zh": "流动经营租赁负债",
+      "value": "151550",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "151550000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 110,
+        "printed_page": "F-25",
+        "table_or_paragraph": "流动经营租赁负债",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Operating lease liabilities, current",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "含于应计费用及其他流动负债，不能与该总额重复计算。"
+    },
+    {
+      "id": "rblx.fy2025.lease_liabilities_noncurrent",
+      "label_zh": "非流动经营租赁负债",
+      "value": "643356",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "643356000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "非流动经营租赁负债",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Operating lease liabilities, non-current",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "租赁费用化与融资化政策须成组规定。"
+    },
+    {
+      "id": "rblx.fy2025.noncontrolling_interest_book",
+      "label_zh": "非控制权益账面余额",
+      "value": "-19504",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "-19504000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Songhua 49% ownership interest in Roblox China Holding Corp.; consolidated noncontrolling equity presentation",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "非控制权益账面余额",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Noncontrolling interest",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          121
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "中国合资公司49%外部权益；负账面值不是外部权益估值，不能直接加入母公司价值。"
+    },
+    {
+      "id": "rblx.fy2025.class_a_shares_outstanding",
+      "label_zh": "A类已发行及流通股数",
+      "value": "661289",
+      "unit": "shares",
+      "scale": "1000",
+      "normalized_value": "661289000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation parent common equity; issuer share count",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "A类已发行及流通股数",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Class A common stock",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "期末数按千股披露；不等同2026-01-30精确股数或加权平均股数。"
+    },
+    {
+      "id": "rblx.fy2025.class_b_shares_outstanding",
+      "label_zh": "B类已发行及流通股数",
+      "value": "47070",
+      "unit": "shares",
+      "scale": "1000",
+      "normalized_value": "47070000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation parent common equity; issuer share count",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "B类已发行及流通股数",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Class B common stock",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "期末数按千股披露；每股20票不能作为经济收益的20倍权重。"
+    },
+    {
+      "id": "rblx.fy2025.total_shares_outstanding",
+      "label_zh": "普通股已发行及流通总数",
+      "value": "708359",
+      "unit": "shares",
+      "scale": "1000",
+      "normalized_value": "708359000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation parent common equity; issuer share count",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 90,
+        "printed_page": "F-5",
+        "table_or_paragraph": "普通股已发行及流通总数",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Common stock",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          114
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "公开模型若按A+B同等经济权益合计，须声明沿用该日期和披露精度；未来稀释另行给定。"
+    },
+    {
+      "id": "rblx.fy2025.net_cash_income_tax",
+      "label_zh": "所得税净现金支付",
+      "value": "3118",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "3118000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 123,
+        "printed_page": "F-38",
+        "table_or_paragraph": "所得税净现金支付",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Total cash paid for income taxes, net of refunds",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "扣除退税后的真实现金；不同于3593千美元所得税费用。"
+    },
+    {
+      "id": "rblx.fy2025.current_income_tax_provision",
+      "label_zh": "当期所得税费用",
+      "value": "4933",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "4933000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 122,
+        "printed_page": "F-37",
+        "table_or_paragraph": "当期所得税费用",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Total current",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "会计费用；不能替代现金税3118千美元。"
+    },
+    {
+      "id": "rblx.fy2025.income_tax_provision_total",
+      "label_zh": "当期及递延所得税费用合计",
+      "value": "3593",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "3593000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 122,
+        "printed_page": "F-37",
+        "table_or_paragraph": "当期及递延所得税费用合计",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Total provision for income taxes",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "含递延收益-1340千美元；不是税损本金或现金税。"
+    },
+    {
+      "id": "rblx.fy2025.domestic_pretax_loss",
+      "label_zh": "美国税前会计亏损",
+      "value": "-1068357",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "-1068357000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Domestic component of Roblox consolidated accounting loss before tax",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 121,
+        "printed_page": "F-36",
+        "table_or_paragraph": "美国税前会计亏损",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Domestic",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "地域会计口径；不能直接作为联邦NOL当年新增。"
+    },
+    {
+      "id": "rblx.fy2025.foreign_pretax_income",
+      "label_zh": "境外税前会计利润",
+      "value": "332",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "332000",
+      "period": {
+        "kind": "flow",
+        "end": "2025-12-31",
+        "start": "2025-01-01"
+      },
+      "entity_scope": "Foreign component of Roblox consolidated accounting loss before tax; countries aggregated as disclosed",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 121,
+        "printed_page": "F-36",
+        "table_or_paragraph": "境外税前会计利润",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Foreign",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "境外合计会计口径；不揭示各纳税主体未来税基。"
+    },
+    {
+      "id": "rblx.fy2025.nol_federal_indefinite",
+      "label_zh": "美国联邦不失效税损本金",
+      "value": "3241.5",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "3241500000.0",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": "US federal",
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 124,
+        "printed_page": "F-39",
+        "table_or_paragraph": "美国联邦不失效税损本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Federal net operating loss carryforwards which do not expire",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          45
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "100000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "原件另明示一般80%抵扣限制；本值不能据此视为可当期全额使用。"
+    },
+    {
+      "id": "rblx.fy2025.nol_federal_expiring",
+      "label_zh": "美国联邦有限期税损本金",
+      "value": "32.8",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "32800000.0",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": "US federal",
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 124,
+        "printed_page": "F-39",
+        "table_or_paragraph": "美国联邦有限期税损本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Federal net operating loss carryforwards which begin to expire in 2037",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "100000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "2037年起开始到期；逐年金额和形成年度未提供，不能全部指定2037年失效。"
+    },
+    {
+      "id": "rblx.fy2025.nol_state",
+      "label_zh": "美国州税损本金",
+      "value": "1717.7",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "1717700000.0",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": "US state jurisdictions, aggregated as disclosed",
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 124,
+        "printed_page": "F-39",
+        "table_or_paragraph": "美国州税损本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "State net operating loss carryforwards which begin to expire in 2028",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "100000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "2028年起开始到期；没有逐州、逐年度清单。不得与联邦余额相加为统一税池。"
+    },
+    {
+      "id": "rblx.fy2025.nol_foreign",
+      "label_zh": "境外税损本金",
+      "value": "61.9",
+      "unit": "USD",
+      "scale": "1000000",
+      "normalized_value": "61900000.0",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": "Foreign jurisdictions, aggregated as disclosed",
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 124,
+        "printed_page": "F-39",
+        "table_or_paragraph": "境外税损本金",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Foreign net operating loss carryforwards which begin to expire in 2026",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "100000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "2026年起开始到期；没有逐国家及年度清单。不得与美国余额相加。"
+    },
+    {
+      "id": "rblx.fy2025.nol_deferred_tax_asset",
+      "label_zh": "税损对应递延税资产",
+      "value": "800321",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "800321000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 123,
+        "printed_page": "F-38",
+        "table_or_paragraph": "税损对应递延税资产",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Net operating loss carryforwards",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table."
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "会计税额；不是可抵扣亏损本金，不能用此数代替上述四项NOL。"
+    },
+    {
+      "id": "rblx.fy2025.deferred_compensation_plan_mutual_funds",
+      "label_zh": "员工递延报酬计划信托共同基金",
+      "value": "3887",
+      "unit": "USD",
+      "scale": "1000",
+      "normalized_value": "3887000",
+      "period": {
+        "kind": "instant",
+        "end": "2025-12-31"
+      },
+      "entity_scope": "Roblox Corporation and controlled consolidated subsidiaries",
+      "tax_jurisdiction": null,
+      "source": {
+        "document_id": "rblx_fy2025_10k_pdf",
+        "sha256": "7ab42f7d8e524da90927c14eae1f6436c47b6829c8a237e4d026ed8fa054060f",
+        "pdf_page_one_based": 106,
+        "printed_page": "F-21",
+        "table_or_paragraph": "Cash Equivalents and Investments; Mutual funds",
+        "column": "2025",
+        "row_or_paragraph_search_label": "Mutual funds; footnote on following page",
+        "search_label_policy": "Locator aid; punctuation and abbreviated wording may differ from original table.",
+        "supporting_pdf_pages_one_based": [
+          107
+        ]
+      },
+      "precision": {
+        "as_disclosed": true,
+        "normalized_display_step": "1000",
+        "exact_to_currency_unit_or_individual_share": false
+      },
+      "status": "observed_historical_fact",
+      "use_constraints": "已含在短期投资1849823千美元内；应与计划义务一起规定估值处理，不直接认定可分配给股东。"
+    }
+  ]
+}
