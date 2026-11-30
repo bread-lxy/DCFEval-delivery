@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="DCF 智能体评测系统技术汇报页" />
+  <title>DCF 智能体评测系统 · 技术汇报</title>
+  <style>
+    :root {
+      --ink: #142231;
+      --muted: #65717e;
+      --paper: #f5f7f8;
+      --surface: #ffffff;
+      --line: #dbe2e7;
+      --navy: #102333;
+      --navy-2: #17354b;
+      --teal: #0c8f85;
+      --teal-soft: #e4f4f1;
+      --amber: #b47419;
+      --amber-soft: #fff1da;
+      --red: #b8453c;
+      --red-soft: #fbe9e7;
+      --blue: #2d6fa8;
+      --shadow: 0 16px 50px rgba(20,34,49,.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    :focus-visible { outline: 3px solid #70d5cd; outline-offset: 3px; }
+    .wrap { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(16,35,51,.94);
+      backdrop-filter: blur(16px);
+      color: #dce9ee;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .topbar-inner { height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; letter-spacing: .02em; }
+    .brand-mark { width: 28px; height: 28px; border: 2px solid #7ddbd4; border-radius: 9px; position: relative; }
+    .brand-mark::after { content: ""; position: absolute; width: 8px; height: 8px; border-radius: 50%; background: #7ddbd4; right: 4px; top: 4px; box-shadow: -10px 11px 0 #e6b86d; }
+    .nav { display: flex; gap: 20px; font-size: 13px; color: #a8bdc7; }
+    .nav a { text-decoration: none; }
+    .nav a:hover { color: #fff; }
+
+    .hero {
+      background: var(--navy);
+      color: #f1f7f7;
+      padding: 76px 0 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before { content: ""; position: absolute; inset: 0; opacity: .24; background-image: linear-gradient(rgba(125,219,212,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(125,219,212,.12) 1px, transparent 1px); background-size: 42px 42px; mask-image: linear-gradient(90deg, black, transparent 84%); }
+    .hero::after { content: "DCF"; position: absolute; right: -20px; bottom: -68px; font-size: clamp(150px, 22vw, 300px); font-weight: 800; letter-spacing: -.1em; color: rgba(255,255,255,.035); pointer-events: none; }
+    .hero-content { position: relative; display: grid; grid-template-columns: 1.12fr .88fr; gap: 72px; align-items: end; }
+    .eyebrow { color: #7ddbd4; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 14px 0 18px; max-width: 730px; font-size: clamp(40px, 5.3vw, 76px); line-height: 1.03; letter-spacing: -.055em; font-weight: 740; }
+    .hero-copy { max-width: 640px; color: #b8cbd2; font-size: 18px; }
+    .hero-actions { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 999px; text-decoration: none; border: 1px solid rgba(255,255,255,.24); font-weight: 650; font-size: 14px; transition: transform .2s ease, background .2s ease; }
+    .btn:hover { transform: translateY(-2px); background: rgba(255,255,255,.1); }
+    .btn.primary { color: var(--navy); background: #7ddbd4; border-color: #7ddbd4; }
+    .hero-side { border-left: 1px solid rgba(255,255,255,.19); padding-left: 26px; }
+    .hero-side p { color: #a8bdc7; margin: 0 0 14px; font-size: 14px; }
+    .hero-side strong { display: block; color: #fff; font-size: 19px; margin-bottom: 4px; }
+
+    .metric-strip { background: #fff; border-bottom: 1px solid var(--line); }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .metric { padding: 24px 22px 22px; border-right: 1px solid var(--line); }
+    .metric:last-child { border-right: 0; }
+    .metric-value { font-size: 34px; line-height: 1; font-weight: 780; letter-spacing: -.04em; }
+    .metric-label { margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .metric-note { margin-top: 5px; color: var(--teal); font-size: 12px; font-weight: 700; }
+
+    main { padding: 64px 0 90px; }
+    section { scroll-margin-top: 90px; margin-bottom: 82px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 28px; }
+    .section-kicker { color: var(--teal); font-size: 12px; font-weight: 760; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { margin: 8px 0 0; font-size: clamp(27px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -.045em; }
+    .section-intro { max-width: 560px; margin: 0; color: var(--muted); }
+    .signal { border-left: 4px solid var(--teal); padding: 16px 18px; background: var(--teal-soft); border-radius: 0 12px 12px 0; color: #154d49; font-weight: 650; }
+
+    .architecture { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .arch-step { position: relative; padding: 24px 17px 26px; min-height: 148px; border-right: 1px solid var(--line); cursor: pointer; transition: background .2s ease; }
+    .arch-step:last-child { border-right: 0; }
+    .arch-step:hover, .arch-step.active { background: #fff; }
+    .arch-index { font-size: 12px; color: var(--teal); font-weight: 750; }
+    .arch-step h3 { margin: 20px 0 7px; font-size: 17px; letter-spacing: -.02em; }
+    .arch-step p { margin: 0; color: var(--muted); font-size: 13px; }
+    .arch-step:not(:last-child)::after { content: "→"; position: absolute; right: -10px; top: 69px; z-index: 2; width: 20px; height: 20px; display: grid; place-items: center; background: var(--paper); color: var(--teal); font-weight: 800; }
+    .arch-detail { min-height: 68px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 14px 14px; color: var(--muted); font-size: 14px; }
+
+    .systems { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .system { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 23px; min-height: 218px; box-shadow: 0 5px 22px rgba(20,34,49,.03); }
+    .system-number { color: var(--teal); font-weight: 760; font-size: 12px; }
+    .system h3 { margin: 25px 0 9px; font-size: 18px; }
+    .system p { color: var(--muted); font-size: 14px; margin: 0; }
+    .system code { color: var(--blue); font-size: 12px; }
+
+    .case-tools { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .filter { border: 1px solid var(--line); background: transparent; color: var(--muted); padding: 8px 12px; border-radius: 999px; cursor: pointer; font-size: 13px; }
+    .filter.active, .filter:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .case-list { border-top: 1px solid var(--line); }
+    .case-row { display: grid; grid-template-columns: 62px 1.05fr 1.18fr .8fr 36px; gap: 16px; align-items: center; padding: 17px 0; border-bottom: 1px solid var(--line); }
+    .case-id { color: var(--teal); font-weight: 800; font-size: 13px; }
+    .case-title { font-weight: 700; }
+    .case-family { color: var(--muted); font-size: 13px; }
+    .case-focus { color: var(--muted); font-size: 13px; }
+    .case-toggle { width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--teal); cursor: pointer; font-weight: 800; }
+    .case-detail { grid-column: 2 / -1; display: none; padding: 4px 0 18px; color: var(--muted); font-size: 14px; }
+    .case-detail.open { display: block; animation: reveal .22s ease both; }
+    .case-detail strong { color: var(--ink); }
+    @keyframes reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .result-layout { display: grid; grid-template-columns: .86fr 1.14fr; gap: 18px; align-items: stretch; }
+    .result-panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .result-panel h3 { margin: 0 0 18px; font-size: 18px; }
+    .bar-row { display: grid; grid-template-columns: 112px 1fr 48px; gap: 12px; align-items: center; margin: 15px 0; font-size: 13px; }
+    .bar-label { color: var(--muted); }
+    .bar-track { height: 10px; border-radius: 99px; background: #eaf0f2; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; background: var(--teal); }
+    .bar-fill.warn { background: #d59b43; }
+    .bar-fill.fail { background: var(--red); }
+    .bar-value { text-align: right; font-weight: 760; }
+    .mini-note { font-size: 12px; color: var(--muted); margin-top: 20px; }
+    .result-table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 0 10px 11px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    td { padding: 12px 10px; border-bottom: 1px solid #edf1f3; vertical-align: top; }
+    tr:last-child td { border-bottom: 0; }
+    .status { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 760; white-space: nowrap; }
+    .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .status.pass { color: var(--teal); }
+    .status.warn { color: var(--amber); }
+    .status.fail { color: var(--red); }
+    .status.info { color: var(--blue); }
+    .result-filter { display: flex; gap: 8px; margin-bottom: 17px; flex-wrap: wrap; }
+
+    .evidence-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .evidence { display: flex; flex-direction: column; gap: 12px; padding: 21px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
+    .evidence:hover { transform: translateY(-3px); border-color: var(--teal); }
+    .evidence-type { color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .evidence h3 { margin: 0; font-size: 16px; }
+    .evidence p { margin: 0; color: var(--muted); font-size: 13px; }
+    .evidence-arrow { margin-top: auto; color: var(--teal); font-weight: 800; }
+
+    .limits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .limit { padding: 23px; border-top: 3px solid var(--line); background: #fff; }
+    .limit.verified { border-top-color: var(--teal); }
+    .limit.early { border-top-color: #d59b43; }
+    .limit.open { border-top-color: var(--blue); }
+    .limit h3 { margin: 0 0 10px; font-size: 17px; }
+    .limit p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    footer { border-top: 1px solid var(--line); padding: 30px 0 48px; color: var(--muted); font-size: 13px; }
+    .footer-line { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .footer-line a { color: var(--teal); text-decoration: none; font-weight: 700; }
+
+    @media (max-width: 900px) {
+      .hero-content, .result-layout { grid-template-columns: 1fr; gap: 30px; }
+      .hero-side { border-left: 0; border-top: 1px solid rgba(255,255,255,.18); padding: 22px 0 0; }
+      .architecture { grid-template-columns: repeat(3, 1fr); }
+      .arch-step:nth-child(3) { border-right: 0; }
+      .arch-step:nth-child(3)::after, .arch-step:nth-child(6)::after { display: none; }
+      .arch-step:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+      .systems, .evidence-grid, .limits { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 30px, 1180px); }
+      .nav { display: none; }
+      .hero { padding-top: 55px; }
+      h1 { font-size: 45px; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+      .metric:nth-child(2) { border-right: 0; }
+      .metric:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .architecture, .systems, .evidence-grid, .limits { grid-template-columns: 1fr; }
+      .arch-step { border-right: 0; border-bottom: 1px solid var(--line); min-height: auto; }
+      .arch-step:last-child { border-bottom: 0; }
+      .arch-step::after { display: none !important; }
+      .case-row { grid-template-columns: 44px 1fr 32px; gap: 10px; }
+      .case-family, .case-focus { grid-column: 2; }
+      .case-toggle { grid-column: 3; grid-row: 1; }
+      .case-detail { grid-column: 2 / -1; }
+      .section-head { display: block; }
+      .section-intro { margin-top: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="返回页面顶部"><span class="brand-mark" aria-hidden="true"></span><span>DCF / Agent Evaluation</span></a>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#architecture">运行结构</a>
+        <a href="#cases">案例设计</a>
+        <a href="#results">运行结果</a>
+        <a href="#limits">适用边界</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="top" class="hero">
+    <div class="wrap hero-content">
+      <div>
+        <div class="eyebrow">Technical overview · v1.2.0</div>
+        <h1>让一套财务模型<br />真正可验证。</h1>
+        <p class="hero-copy">这是一套让金融智能体从原始披露和客户条件建立可重算 DCF 工作簿的评测系统。页面把系统如何构建、如何运行、如何判定和当前结果放在一条可检查的链路上。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#architecture">查看运行结构 <span>↓</span></a>
+          <a class="btn" href="#results">查看结果</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <p><strong>可观察的核心行为</strong>从空白工作簿开始，读取资料，建立公式依赖，修改输入后重新计算，并在独立环境中逐项验证。</p>
+        <p><strong>判断口径</strong>Oracle 证明验证链路可运行；模型运行证明系统能暴露能力差异；两者共同构成工程证据。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="metric-strip" aria-label="关键指标">
+    <div class="wrap metrics">
+      <div class="metric"><div class="metric-value">12</div><div class="metric-label">可运行案例</div><div class="metric-note">四个能力族</div></div>
+      <div class="metric"><div class="metric-value">1,616</div><div class="metric-label">输入变化条件</div><div class="metric-note">逐场景重新计算</div></div>
+      <div class="metric"><div class="metric-value">12/12</div><div class="metric-label">参考结果通过</div><div class="metric-note">593,652 个检查位置</div></div>
+      <div class="metric"><div class="metric-value">8/12</div><div class="metric-label">主模型官方 reward</div><div class="metric-note">完整结束率 6/12</div></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="wrap">
+      <section id="architecture">
+        <div class="section-head">
+          <div><div class="section-kicker">01 · How it runs</div><h2>一条从资料到证据的运行链</h2></div>
+          <p class="section-intro">每一层都有明确输入和输出。点击节点，查看它在系统中负责什么。</p>
+        </div>
+        <div class="architecture" role="tablist" aria-label="运行结构">
+          <button class="arch-step active" data-detail="source" role="tab" aria-selected="true"><span class="arch-index">01</span><h3>原始资料</h3><p>披露、期间、单位和定位</p></button>
+          <button class="arch-step" data-detail="generation" role="tab" aria-selected="false"><span class="arch-index">02</span><h3>条件生成</h3><p>客户委托和财务政策</p></button>
+          <button class="arch-step" data-detail="packet" role="tab" aria-selected="false"><span class="arch-index">03</span><h3>案例材料</h3><p>公开输入和输出规范</p></button>
+          <button class="arch-step" data-detail="agent" role="tab" aria-selected="false"><span class="arch-index">04</span><h3>智能体建模</h3><p>空白工作簿和自由布局</p></button>
+          <button class="arch-step" data-detail="recalc" role="tab" aria-selected="false"><span class="arch-index">05</span><h3>独立重算</h3><p>输入变化和真实引擎</p></button>
+          <button class="arch-step" data-detail="evidence" role="tab" aria-selected="false"><span class="arch-index">06</span><h3>结果证据</h3><p>字段、场景、reward 和诊断</p></button>
+        </div>
+        <div id="arch-detail" class="arch-detail">原始披露被固定成带来源、期间、单位和摘要的资料包；后续生成和验证都使用这份可核查输入。</div>
+      </section>
+
+      <section id="system">
+        <div class="section-head">
+          <div><div class="section-kicker">02 · System design</div><h2>四个职责层，组成一套完整系统</h2></div>
+          <p class="section-intro">财务规则、案例生成、工作簿验证和运行证据彼此分离，又通过明确接口连接。</p>
+        </div>
+        <div class="systems">
+          <article class="system"><div class="system-number">01 / DOMAIN</div><h3>财务规则</h3><p>预测现金流、折现、终值、税损结转、业务价值和权益桥接。规则接收明确条件，不读取工作簿。</p><p><code>financial_policies · tax_losses · valuation</code></p></article>
+          <article class="system"><div class="system-number">02 / GENERATION</div><h3>案例生成</h3><p>把来源事实和客户委托组合成公开材料、输入清单、输出合同、参考计算和干预条件。</p><p><code>task_generation · task_build · task_packaging</code></p></article>
+          <article class="system"><div class="system-number">03 / WORKBOOK</div><h3>工作簿验证</h3><p>读取候选输入登记，修改输入，使用真实计算引擎重算，并接受满足同一经济条件的等价布局。</p><p><code>workbook_bindings · native_workbook · scoring</code></p></article>
+          <article class="system"><div class="system-number">04 / EVIDENCE</div><h3>运行与证据</h3><p>Harbor 提供隔离运行环境，CI 和运行档案保存版本、条件、异常和逐题结果。</p><p><code>harbor_verifier · Actions · Releases</code></p></article>
+        </div>
+      </section>
+
+      <section id="cases">
+        <div class="section-head">
+          <div><div class="section-kicker">03 · Case design</div><h2>案例不是堆数量，而是控制变化</h2></div>
+          <p class="section-intro">同一资料族内逐步增加财务机制，让结果可以解释模型在哪个能力环节出现变化。</p>
+        </div>
+        <div class="case-tools" role="toolbar" aria-label="筛选案例族">
+          <button class="filter active" data-filter="all">全部 12</button>
+          <button class="filter" data-filter="usd">美元平台 G01–G03</button>
+          <button class="filter" data-filter="siemens">Siemens 组合 G04–G06</button>
+          <button class="filter" data-filter="controls">税组与资本 G07–G10</button>
+          <button class="filter" data-filter="loss">税损结转 G11–G12</button>
+        </div>
+        <div id="case-list" class="case-list"></div>
+      </section>
+
+      <section id="results">
+        <div class="section-head">
+          <div><div class="section-kicker">04 · Evidence</div><h2>结果显示能力差异，也显示运行边界</h2></div>
+          <p class="section-intro">reward 和完整结束率分开报告，避免把超时、有效工作簿和财务错误混成一个数字。</p>
+        </div>
+        <div class="result-layout">
+          <div class="result-panel">
+            <h3>主实验状态</h3>
+            <div class="bar-row"><span class="bar-label">官方 reward</span><span class="bar-track"><span class="bar-fill" style="width:66.67%"></span></span><strong class="bar-value">8/12</strong></div>
+            <div class="bar-row"><span class="bar-label">完整结束</span><span class="bar-track"><span class="bar-fill" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
+            <div class="bar-row"><span class="bar-label">超时</span><span class="bar-track"><span class="bar-fill warn" style="width:50%"></span></span><strong class="bar-value">6/12</strong></div>
+            <div class="bar-row"><span class="bar-label">参考结果</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><strong class="bar-value">12/12</strong></div>
+            <p class="mini-note">参考结果的 1,616 个条件和 593,652 个检查位置全部通过。模型结果保留一次运行、零自动重试和完整分母。</p>
+          </div>
+          <div class="result-panel">
+            <h3>逐题运行结果</h3>
+            <div class="result-filter" role="toolbar" aria-label="筛选运行结果">
+              <button class="filter active" data-model="all">全部</button>
+              <button class="filter" data-model="gpt-6.2-astra">gpt-6.2-astra</button>
+              <button class="filter" data-model="gpt-6-astra">gpt-6-astra</button>
+              <button class="filter" data-model="gpt-6.2-sol">gpt-6.2-sol</button>
+            </div>
+            <div class="result-table-wrap"><table><thead><tr><th>模型 / 案例</th><th>reward</th><th>完整</th><th>场景</th><th>诊断</th></tr></thead><tbody id="result-body"></tbody></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="evidence">
+        <div class="section-head">
+          <div><div class="section-kicker">05 · Inspectable proof</div><h2>每个结论都有可进入的证据入口</h2></div>
+          <p class="section-intro">页面只展示判断所需信息，详细运行记录通过稳定链接展开。</p>
+        </div>
+        <div class="evidence-grid">
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval" target="_blank" rel="noreferrer"><span class="evidence-type">SYSTEM</span><h3>系统入口</h3><p>查看说明、数据定义、运行方式和当前版本。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/blob/master/docs/generated_dcfeval.md" target="_blank" rel="noreferrer"><span class="evidence-type">BUILD</span><h3>生成与运行说明</h3><p>查看案例生成、参考工作簿和运行协议。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46108882443" target="_blank" rel="noreferrer"><span class="evidence-type">ORACLE</span><h3>参考结果记录</h3><p>12 道案例全部 reward=1.0 的官方运行。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/actions/runs/46265248262" target="_blank" rel="noreferrer"><span class="evidence-type">CI</span><h3>持续集成记录</h3><p>核心财务、生成、评分和运行合同检查。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-oracle-20261129" target="_blank" rel="noreferrer"><span class="evidence-type">ARCHIVE</span><h3>参考证据归档</h3><p>原始运行附件和恢复核验记录。</p><span class="evidence-arrow">打开 →</span></a>
+          <a class="evidence" href="https://github.com/bread-lxy/DCFEval/releases/tag/evidence-dcfeval-1.2.0-models-20261129" target="_blank" rel="noreferrer"><span class="evidence-type">MODELS</span><h3>模型结果归档</h3><p>主实验、补充实验和逐题运行记录。</p><span class="evidence-arrow">打开 →</span></a>
+        </div>
+      </section>
+
+      <section id="limits">
+        <div class="section-head">
+          <div><div class="section-kicker">06 · Decision boundary</div><h2>当前结果应该怎样被解释</h2></div>
+          <p class="section-intro">把已证实的工程事实、初步能力证据和仍需验证的范围分开。</p>
+        </div>
+        <div class="limits">
+          <article class="limit verified"><h3>已经证实</h3><p>案例包能够运行；参考工作簿通过全部声明条件；真实引擎能够重算；评分器能够定位输入、输出和场景级错误；运行记录可恢复。</p></article>
+          <article class="limit early"><h3>已有初步证据</h3><p>模型在基础估值、股份分配、独立税组、金融资本和税损结转上的表现出现差异；错误集中在可解释的财务和运行环节。</p></article>
+          <article class="limit open"><h3>仍需验证</h3><p>留出公司泛化、重复运行稳定性、人工建模基线、独立财务复核和更广泛的模型比较。</p></article>
+        </div>
+        <div class="signal" style="margin-top:18px">当前最准确的判断：系统已经具备可运行、可复核和可继续扩展的工程能力；模型分数仍应理解为当前模型、当前资源和当前运行协议下的观察结果。</div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-line"><span>DCF Agent Evaluation · Technical overview · v1.2.0</span><a href="#top">回到顶部 ↑</a></div>
+  </footer>
+
+  <script>
+    const cases = [
+      {id:'G01', family:'usd', familyLabel:'美元双公司平台', title:'美元持股平台完整估值', focus:'Microsoft + Amazon · 经营现金流 · 权益桥接', detail:'基础组合案例。模型需要处理两个财年、不同现金流政策、持股比例、平台现金与债务，并输出母公司权益价值和每股价值。'},
+      {id:'G02', family:'usd', familyLabel:'美元双公司平台', title:'Microsoft 股份分配', focus:'G01 + Microsoft 15% 分配事件', detail:'在基础平台估值上增加 Microsoft 股份分配和交易费用，检查模型能否抽取业务权益并完成分配后的平台与原股东价值计算。'},
+      {id:'G03', family:'usd', familyLabel:'美元双公司平台', title:'Amazon 股份分配', focus:'G01 + Amazon 10% 分配事件', detail:'与 G02 保持同一基础估值，改变分配目标和条件，检查模型是否使用业务标识驱动计算，而不是复用固定结果。'},
+      {id:'G04', family:'siemens', familyLabel:'Siemens 多业务', title:'欧元工业与金融业务完整估值', focus:'四个工业业务 + SFS + 集团权益桥接', detail:'集团组合基础案例。工业业务、金融业务和其他经营活动采用不同估值政策，集团债务、现金、养老金和外部股东权益需要分别处理。'},
+      {id:'G05', family:'siemens', familyLabel:'Siemens 多业务', title:'Healthineers 股份分配', focus:'G04 + Healthineers 30% 分配事件', detail:'在集团估值基础上增加 Healthineers 分配，检查模型能否从集团价值中抽取目标业务的权益价值并计算分配后的价值。'},
+      {id:'G06', family:'siemens', familyLabel:'Siemens 多业务', title:'SFS 股份分配', focus:'G04 + SFS 20% 分配事件', detail:'分配对象换成金融业务 SFS，要求同时保持金融业务资本估值和分配后的权益计算一致。'},
+      {id:'G07', family:'controls', familyLabel:'税组与资本', title:'工业亏损与独立税组', focus:'Digital Industries 独立税组 · 中央费用分配', detail:'把工业业务拆成独立税组，要求处理亏损期现金税、中央费用分配和不同税组的估值边界。'},
+      {id:'G08', family:'controls', familyLabel:'税组与资本', title:'独立税组下的 Healthineers 分配', focus:'G07 + Healthineers 分配事件', detail:'把独立税组和业务权益分配组合起来，测试复杂依赖下的业务归属和母公司桥接。'},
+      {id:'G09', family:'controls', familyLabel:'税组与资本', title:'金融资本补充', focus:'SFS 所需权益资本 · 资本回报率', detail:'金融业务使用所需权益资本和资本回报率路径估值，不能直接套用工业企业现金流公式。'},
+      {id:'G10', family:'controls', familyLabel:'税组与资本', title:'资本补充条件下的 SFS 分配', focus:'G09 + SFS 20% 分配事件', detail:'组合金融资本补充和股份分配，观察模型能否同时保持资本需求、业务权益和分配费用的依赖关系。'},
+      {id:'G11', family:'loss', familyLabel:'税损结转', title:'Moderna 经营恢复与亏损结转', focus:'六年预算 · 80% 抵扣上限 · 末期税损价值', detail:'要求逐年计算新增亏损、使用亏损、现金税和剩余税损，并把税损价值连接到企业价值和普通股权益。'},
+      {id:'G12', family:'loss', familyLabel:'税损结转', title:'Roblox 预收资金与亏损结转', focus:'负营运资本 · 双类别股份 · 票据和合资债务', detail:'在同一税损政策上加入不同公司的营运资本、股份和权益请求权结构，检查能力是否能迁移到另一套披露口径。'}
+    ];
+
+    const results = [
+      ['gpt-6.2-astra','G01','1.0','通过','127/127','无失败','pass'],
+      ['gpt-6.2-astra','G02','1.0','通过','129/129','无失败','pass'],
+      ['gpt-6.2-astra','G03','1.0','通过','129/129','无失败','pass'],
+      ['gpt-6.2-astra','G04','1.0','通过','160/160','无失败','pass'],
+      ['gpt-6.2-astra','G05','1.0','通过','162/162','无失败','pass'],
+      ['gpt-6.2-astra','G06','1.0','超时','162/162','工作簿通过，AgentTimeoutError','warn'],
+      ['gpt-6.2-astra','G07','1.0','通过','161/161','无失败','pass'],
+      ['gpt-6.2-astra','G08','0.0','超时','0/163','other_operations 价值链数值失败','fail'],
+      ['gpt-6.2-astra','G09','0.0','超时','0/160','sfs_debt 输入不一致，多个业务输出失败','fail'],
+      ['gpt-6.2-astra','G10','0.0','超时','161/162','1 个组合条件数值失败','fail'],
+      ['gpt-6.2-astra','G11','0.0','超时','0/0','无有效提交','fail'],
+      ['gpt-6.2-astra','G12','1.0','超时','53/53','工作簿通过，AgentTimeoutError','warn'],
+      ['gpt-6-astra','G11','1.0','通过','48/48','无失败','pass'],
+      ['gpt-6-astra','G12','1.0','通过','53/53','无失败','pass'],
+      ['gpt-6.2-sol','G11','0.0','超时','0/48','税损、现金税和现金流数值失败','fail'],
+      ['gpt-6.2-sol','G12','1.0','超时','53/53','工作簿通过，AgentTimeoutError','warn']
+    ];
+
+    const archDetails = {
+      source:'原始披露被固定成带来源、期间、单位和摘要的资料包；后续生成和验证都使用这份可核查输入。',
+      generation:'委托配置选择资料家族、预测政策、税务条件和权益事件；统一生成器把这些条件编译成可验证的计算规范。',
+      packet:'公开材料包含原始文件、客户条件、输入字段和输出规范；参考工作簿和私有验证合同只进入独立验证区域。',
+      agent:'智能体从空白工作簿开始，自由组织工作表和公式，并提交工作簿与输入位置登记。',
+      recalc:'验证器修改登记输入，使用真实计算引擎重算，检查公式依赖、有限数值、终值、权益桥接和允许的等价表达。',
+      evidence:'每道案例产生 reward、场景级通过状态、字段级失败记录、异常类型和运行档案，结果可以回到具体验证条件。'
+    };
+
+    function renderCases(filter='all') {
+      const list = document.getElementById('case-list');
+      const visible = cases.filter(item => filter === 'all' || item.family === filter);
+      list.innerHTML = visible.map(item => `
+        <div class="case-row" data-case="${item.id}">
+          <div class="case-id">${item.id}</div>
+          <div><div class="case-title">${item.title}</div><div class="case-family">${item.familyLabel}</div></div>
+          <div class="case-focus">${item.focus}</div>
+          <button class="case-toggle" aria-label="展开 ${item.id} 详情" aria-expanded="false">+</button>
+          <div class="case-detail"><strong>它在测什么：</strong>${item.detail}</div>
+        </div>`).join('');
+      list.querySelectorAll('.case-toggle').forEach(button => button.addEventListener('click', () => {
+        const detail = button.parentElement.querySelector('.case-detail');
+        const open = detail.classList.toggle('open');
+        button.textContent = open ? '−' : '+';
+        button.setAttribute('aria-expanded', String(open));
+      }));
+    }
+
+    function renderResults(model='all') {
+      const body = document.getElementById('result-body');
+      const visible = results.filter(row => model === 'all' || row[0] === model);
+      body.innerHTML = visible.map(row => {
+        const statusClass = row[6] === 'pass' ? 'pass' : row[6] === 'warn' ? 'warn' : 'fail';
+        return `<tr><td><strong>${row[1]}</strong><br><span style="color:var(--muted)">${row[0]}</span></td><td><strong>${row[2]}</strong></td><td><span class="status ${statusClass}">${row[3]}</span></td><td>${row[4]}</td><td>${row[5]}</td></tr>`;
+      }).join('');
+    }
+
+    document.querySelectorAll('.arch-step').forEach(step => step.addEventListener('click', () => {
+      document.querySelectorAll('.arch-step').forEach(item => { item.classList.remove('active'); item.setAttribute('aria-selected','false'); });
+      step.classList.add('active'); step.setAttribute('aria-selected','true');
+      document.getElementById('arch-detail').textContent = archDetails[step.dataset.detail];
+    }));
+    document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-filter]').forEach(item => item.classList.remove('active'));
+      button.classList.add('active'); renderCases(button.dataset.filter);
+    }));
+    document.querySelectorAll('[data-model]').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-model]').forEach(item => item.classList.remove('active'));
+      button.classList.add('active'); renderResults(button.dataset.model);
+    }));
+    renderCases(); renderResults();
+  </script>
+</body>
+</html>
